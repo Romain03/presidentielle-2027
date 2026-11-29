@@ -212,7 +212,7 @@
   "https://letempsduprojet.fr": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-11-28"
+    "vu": "2026-11-29"
   },
   "https://marinetondelier.fr/le-programme": {
     "hachage": "decouvert",
@@ -347,7 +347,7 @@
   "https://projet-socialiste.fr": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-11-28"
+    "vu": "2026-11-29"
   },
   "https://rassemblementnational.fr/22-mesures": {
     "hachage": "decouvert",
@@ -527,7 +527,12 @@
   "https://www.npolony.fr/projet": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-10-29"
+    "vu": "2026-11-29"
+  },
+  "https://www.npolony.fr/projet/outre-mer": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-11-29"
   },
   "https://www.npolony.fr/vision": {
     "hachage": "2c49bde0be8e0d6a6ff6d9f996a47d32acdda96a83ea6c492b293ffe94622cb0",
