@@ -384,6 +384,23 @@
     "derniere_verification": "2026-10-26"
   },
   {
+    "id": "polony-outre-mer",
+    "candidat_id": "natacha-polony",
+    "titre": "Outre-mer : aux avant-postes",
+    "nature": "programme",
+    "format": "page",
+    "publie_par": "candidat",
+    "editeur": "Natacha Polony 2027",
+    "url": "https://www.npolony.fr/projet/outre-mer",
+    "page_source": null,
+    "pages": null,
+    "poids_ko": null,
+    "date_document": "2026-11-29",
+    "origine_date": "page-de-publication",
+    "themes": [],
+    "derniere_verification": "2026-11-29"
+  },
+  {
     "id": "ruffin-programme",
     "candidat_id": "francois-ruffin",
     "titre": "Notre programme - les cahiers de campagne",

@@ -212,7 +212,7 @@
   "https://letempsduprojet.fr": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-11-28"
+    "vu": "2026-11-29"
   },
   "https://marinetondelier.fr/le-programme": {
     "hachage": "decouvert",
@@ -237,7 +237,7 @@
   "https://melenchon2027.fr/programme/decouvrir/": {
     "hachage": "8ae920a9a421cbbffced96275b929fd46a06fcdaed5b6ebe5d9a5745cc08fe30",
     "caracteres": 6378,
-    "vu": "2026-11-23"
+    "vu": "2026-11-29"
   },
   "https://melenchon2027.fr/programme/laec": {
     "hachage": "decouvert",
@@ -327,7 +327,7 @@
   "https://pcf.fr/le_programme": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-11-23"
+    "vu": "2026-11-29"
   },
   "https://place-publique.eu/pages/69jA2SKIG5udlNX7wI3dmc/le-projet": {
     "hachage": "decouvert",
@@ -347,7 +347,7 @@
   "https://projet-socialiste.fr": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-11-28"
+    "vu": "2026-11-29"
   },
   "https://rassemblementnational.fr/22-mesures": {
     "hachage": "decouvert",
@@ -527,7 +527,12 @@
   "https://www.npolony.fr/projet": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-10-29"
+    "vu": "2026-11-29"
+  },
+  "https://www.npolony.fr/projet/outre-mer": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-11-29"
   },
   "https://www.npolony.fr/vision": {
     "hachage": "2c49bde0be8e0d6a6ff6d9f996a47d32acdda96a83ea6c492b293ffe94622cb0",
