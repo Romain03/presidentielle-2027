@@ -250,9 +250,9 @@
     "vu": "2026-12-02"
   },
   "https://melenchon2027.fr/programme/decouvrir/": {
-    "hachage": "8ae920a9a421cbbffced96275b929fd46a06fcdaed5b6ebe5d9a5745cc08fe30",
-    "caracteres": 6378,
-    "vu": "2026-11-23"
+    "hachage": "621b1f4173e545fa90ed118ec5bfde311e20996654e5cb1d68a4446942bd94a1",
+    "caracteres": 6453,
+    "vu": "2026-12-02"
   },
   "https://melenchon2027.fr/programme/laec": {
     "hachage": "decouvert",
@@ -347,7 +347,7 @@
   "https://pcf.fr/le_programme": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-11-23"
+    "vu": "2026-12-02"
   },
   "https://place-publique.eu/pages/69jA2SKIG5udlNX7wI3dmc/le-projet": {
     "hachage": "decouvert",
@@ -435,6 +435,11 @@
     "vu": "2026-12-02"
   },
   "https://upr.fr/notre-programme": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-12-02"
+  },
+  "https://www.agra.fr/lives/presidentielle-esquisse-du-programme-agricole-de-natacha-polony": {
     "hachage": "decouvert",
     "caracteres": 0,
     "vu": "2026-12-02"
@@ -585,8 +590,8 @@
     "vu": "2026-12-02"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/": {
-    "hachage": "908f768f60685562a19e82dd63008c214e43d05d37c1f12a79d64ddb17052dec",
-    "caracteres": 9661,
+    "hachage": "5981e8158ca508a2cc988c06c6d7914757d9c8913addc207f2808e783687a9ce",
+    "caracteres": 9634,
     "vu": "2026-12-02"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/pole-de-travail-et-didees": {
