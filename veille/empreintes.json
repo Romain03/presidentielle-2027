@@ -184,6 +184,11 @@
     "caracteres": 8371,
     "vu": "2026-12-09"
   },
+  "https://debout.fr/notre-programme": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-12-09"
+  },
   "https://generationecologie.fr/a-propos/generation-ecologie/notre-projet": {
     "hachage": "decouvert",
     "caracteres": 0,
@@ -255,9 +260,9 @@
     "vu": "2026-12-09"
   },
   "https://melenchon2027.fr/programme/decouvrir/": {
-    "hachage": "8ae920a9a421cbbffced96275b929fd46a06fcdaed5b6ebe5d9a5745cc08fe30",
-    "caracteres": 6378,
-    "vu": "2026-11-23"
+    "hachage": "621b1f4173e545fa90ed118ec5bfde311e20996654e5cb1d68a4446942bd94a1",
+    "caracteres": 6453,
+    "vu": "2026-12-09"
   },
   "https://melenchon2027.fr/programme/laec": {
     "hachage": "decouvert",
@@ -554,10 +559,25 @@
     "caracteres": 0,
     "vu": "2026-12-09"
   },
+  "https://www.leparisien.fr/elections/presidentielle/hausse-du-salaire-net-suppression-du-bac-fonds-souverain-natacha-polony-devoile-ses-mesures-phares-pour-la-presidentielle-2027-09-12-2026-PZ5JNCFULFAJBCSNSQG6QDGUV4.php": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-12-09"
+  },
   "https://www.lequotidien.re/article/politique/2026/11/15/vie-chere-production-ecole-les-propositions-de-natacha-polony-pour-la-reunion": {
     "hachage": "decouvert",
     "caracteres": 0,
     "vu": "2026-11-20"
+  },
+  "https://www.marianne.net/politique/exclusif-natacha-polony-devoile-les-10-mesures-phares-en-vue-de-la-presidentielle": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-12-09"
+  },
+  "https://www.marianne.net/politique/natacha-polony-mon-programme-est-le-seul-qui-puisse-empecher-le-chaos-donc-il-faut-se-retrousser-les-manches": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-12-09"
   },
   "https://www.npolony.fr/projet": {
     "hachage": "decouvert",
@@ -605,8 +625,8 @@
     "vu": "2026-12-09"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/": {
-    "hachage": "767cbfa95adaa8a49387e69bd52fc03bdeecf60658377102d1b1fe0c754265c5",
-    "caracteres": 10155,
+    "hachage": "346ba77bca13128987f0669fef706fa1b0aaaa910839fc5f345963a21c5d8717",
+    "caracteres": 10157,
     "vu": "2026-12-09"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin": {
