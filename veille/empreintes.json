@@ -740,8 +740,8 @@
     "vu": "2026-12-18"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/": {
-    "hachage": "1634c158eb7206af0b0f027fd1e2a529c2e4d7ae21fa9e4507c8163a6339a897",
-    "caracteres": 10050,
+    "hachage": "eb51216e7aae05178af113e0d92e7e2a10829d796b81eefb01188257848e755d",
+    "caracteres": 10063,
     "vu": "2026-12-18"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin": {
@@ -773,5 +773,10 @@
     "hachage": "decouvert",
     "caracteres": 0,
     "vu": "2026-12-09"
+  },
+  "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-12-18"
   }
 }
