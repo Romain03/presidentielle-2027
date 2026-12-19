@@ -25,8 +25,8 @@
     "vu": "2026-12-19"
   },
   "https://attalpresident.fr/programme": {
-    "hachage": "fd83acfb43ade28f4aa93608a5c07d5f143a7e80edfdb2beca10e8dda0796909",
-    "caracteres": 36350,
+    "hachage": "871397b65fd21afda0cc010eda6cdaa57e9fd833cda4612363ff00a33ad25f0a",
+    "caracteres": 36371,
     "vu": "2026-12-19"
   },
   "https://attalpresident.fr/programme/autre-presidence": {
@@ -40,13 +40,13 @@
     "vu": "2026-12-09"
   },
   "https://attalpresident.fr/programme/dette-ecologique": {
-    "hachage": "a34cdca8738ed8ced969d1a29711ae4124a92f735a43574cc6f8b12416b8801a",
-    "caracteres": 5293,
+    "hachage": "449dcf9859efcfbcf62f1f5fedfba79bb58565c8804e857daef3faa1fbe5946f",
+    "caracteres": 5314,
     "vu": "2026-12-19"
   },
   "https://attalpresident.fr/programme/education": {
-    "hachage": "1ed1f16a31031148b155581d1ae5bfc4c0bcaf301f2a424e26dfe34c6cf927ba",
-    "caracteres": 8237,
+    "hachage": "192fa92163b9635aa07f3cadacccbca9f0f14d6e3e6bfac0d7d44dd817e9de38",
+    "caracteres": 8258,
     "vu": "2026-12-19"
   },
   "https://attalpresident.fr/programme/france-puissante": {
@@ -55,8 +55,8 @@
     "vu": "2026-12-19"
   },
   "https://attalpresident.fr/programme/frontieres": {
-    "hachage": "c8250523b58ef70590b76367a6d850120fe7c0cfed2cc4fcab5b8c486bd6e4d5",
-    "caracteres": 5970,
+    "hachage": "07e6267770a3b96d24a7f75ad86dae471199e70522eab73858bc30994286585b",
+    "caracteres": 5991,
     "vu": "2026-12-19"
   },
   "https://attalpresident.fr/programme/intelligence-artificielle": {
@@ -200,8 +200,8 @@
     "vu": "2026-12-09"
   },
   "https://attalpresident.fr/programme/travail-salaires": {
-    "hachage": "f3d1bb9fdfe9815a74854f4604b89ab5d2bb385c4e93b4224b5bffcff20f0261",
-    "caracteres": 4852,
+    "hachage": "0e8ca978400cbb11bcca04873170395178cd37ca64cb60814b2766439a82ba46",
+    "caracteres": 4873,
     "vu": "2026-12-19"
   },
   "https://attalpresident.fr/programme/urgences": {
@@ -242,7 +242,7 @@
   "https://lafranceinsoumise.fr/question-programme": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://leprogrammepourlafrance.fr": {
     "hachage": "decouvert",
@@ -252,12 +252,12 @@
   "https://les-patriotes.fr/projet-pour-la-france": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://les-patriotes.fr/projetpourlafrance": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://lesecologistes.fr/share/page/6BkNh32UpuAxDgZo6N6Rf6/projet-2027": {
     "hachage": "decouvert",
@@ -272,7 +272,7 @@
   "https://letempsduprojet.fr": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://marinetondelier.fr/le-programme": {
     "hachage": "decouvert",
@@ -422,17 +422,17 @@
   "https://programme.lafranceinsoumise.fr": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://programme.lafranceinsoumise.fr/programme/livre": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://projet-socialiste.fr": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://rassemblementnational.fr/22-mesures": {
     "hachage": "decouvert",
@@ -502,7 +502,7 @@
   "https://udb.bzh/qui-sommes-nous/nos-idees": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://upr.fr/notre-programme": {
     "hachage": "decouvert",
@@ -705,24 +705,24 @@
     "vu": "2026-12-19"
   },
   "https://www.npolony.fr/vision": {
-    "hachage": "882560e74baa0dabab992dcf1c4c97bdf06e49f31083efd99222d06842fe6b17",
-    "caracteres": 19163,
+    "hachage": "77bfd3e9121569081ceaeb0631ac464e671c78c8987b92e5618a65ee007c2594",
+    "caracteres": 19847,
     "vu": "2026-12-19"
   },
   "https://www.udb.bzh/non-classifiee/communiques/referendum-local-sur-le-projet-de-videoprotection-pour-ludb-bro-an-aven-ce-sera-non": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://www.udb.bzh/nos-valeurs/nos-idees": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://www.udb.bzh/qui-sommes-nous/nos-idees": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-12-18"
+    "vu": "2026-12-19"
   },
   "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle": {
     "hachage": "decouvert",
@@ -740,8 +740,8 @@
     "vu": "2026-12-19"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/": {
-    "hachage": "83829dd825d1aad76ef3122241facc1876f9770e7b11b13192b23c9bff778040",
-    "caracteres": 10037,
+    "hachage": "4209a289a2d1acc9575deedcec6ed18eea7ad7b93ddee5b7447a3d9e8d4d63e3",
+    "caracteres": 10044,
     "vu": "2026-12-19"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin": {
