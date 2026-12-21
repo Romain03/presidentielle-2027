@@ -547,7 +547,7 @@
   "https://www.debout-la-france.fr/projet/agriculture": {
     "hachage": "decouvert",
     "caracteres": 0,
-    "vu": "2026-11-30"
+    "vu": "2026-12-21"
   },
   "https://www.debout-la-france.fr/projet/combat-pour-les-femmes": {
     "hachage": "decouvert",
@@ -679,6 +679,16 @@
     "caracteres": 0,
     "vu": "2026-12-21"
   },
+  "https://www.npolony.fr/projet/ecole": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-12-21"
+  },
+  "https://www.npolony.fr/projet/ecole/liseuse": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-12-21"
+  },
   "https://www.npolony.fr/projet/handicap": {
     "hachage": "decouvert",
     "caracteres": 0,
@@ -710,8 +720,8 @@
     "vu": "2026-12-21"
   },
   "https://www.npolony.fr/vision": {
-    "hachage": "77bfd3e9121569081ceaeb0631ac464e671c78c8987b92e5618a65ee007c2594",
-    "caracteres": 19847,
+    "hachage": "f19459e26df4b76c5e9b480bc165173f47875dda351bb33b461ea54c81c3f4c4",
+    "caracteres": 20074,
     "vu": "2026-12-21"
   },
   "https://www.udb.bzh/non-classifiee/communiques/referendum-local-sur-le-projet-de-videoprotection-pour-ludb-bro-an-aven-ce-sera-non": {
@@ -745,8 +755,8 @@
     "vu": "2026-12-21"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/": {
-    "hachage": "020e8f6714a6fb7c36717542983cff8b417942f0bab24b91fcc638e3cf05430f",
-    "caracteres": 10040,
+    "hachage": "8bc7860694cb9a4df86bed3347b168cf7853941210092bcdee3885dfa2c41eee",
+    "caracteres": 10053,
     "vu": "2026-12-21"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin": {
