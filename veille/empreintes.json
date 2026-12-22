@@ -25,8 +25,8 @@
     "vu": "2026-12-22"
   },
   "https://attalpresident.fr/programme": {
-    "hachage": "43479aca0989fd277ac24f27bd8d7e22c7d871a09c826207bdaf733d833a71dc",
-    "caracteres": 36371,
+    "hachage": "896cecb667272ddcefd668b0183263b3487048280663ea87e468432780c7b2b2",
+    "caracteres": 37586,
     "vu": "2026-12-22"
   },
   "https://attalpresident.fr/programme/autre-presidence": {
@@ -40,13 +40,13 @@
     "vu": "2026-12-09"
   },
   "https://attalpresident.fr/programme/dette-ecologique": {
-    "hachage": "449dcf9859efcfbcf62f1f5fedfba79bb58565c8804e857daef3faa1fbe5946f",
-    "caracteres": 5314,
+    "hachage": "799c53fc83f6a07a85c15243da724ca11dd2cc1c9d645826a967f6f1ab0cf4f5",
+    "caracteres": 5572,
     "vu": "2026-12-22"
   },
   "https://attalpresident.fr/programme/education": {
-    "hachage": "192fa92163b9635aa07f3cadacccbca9f0f14d6e3e6bfac0d7d44dd817e9de38",
-    "caracteres": 8258,
+    "hachage": "274cf64d0fa9a3076bae8355d57edb347ae14f056ee84c6fb61d625e4bc7609c",
+    "caracteres": 8516,
     "vu": "2026-12-22"
   },
   "https://attalpresident.fr/programme/france-puissante": {
@@ -55,8 +55,8 @@
     "vu": "2026-12-22"
   },
   "https://attalpresident.fr/programme/frontieres": {
-    "hachage": "07e6267770a3b96d24a7f75ad86dae471199e70522eab73858bc30994286585b",
-    "caracteres": 5991,
+    "hachage": "868cb0bd7efd5ebf90f54f1cdb85f8dbc4530e895152ec8f24af85a6a6115e4d",
+    "caracteres": 6249,
     "vu": "2026-12-22"
   },
   "https://attalpresident.fr/programme/intelligence-artificielle": {
@@ -200,8 +200,8 @@
     "vu": "2026-12-09"
   },
   "https://attalpresident.fr/programme/travail-salaires": {
-    "hachage": "0e8ca978400cbb11bcca04873170395178cd37ca64cb60814b2766439a82ba46",
-    "caracteres": 4873,
+    "hachage": "1960af546891f251b29672133ed6090e18e00a79f4ea0030aa0b6759b04fa203",
+    "caracteres": 5131,
     "vu": "2026-12-22"
   },
   "https://attalpresident.fr/programme/urgences": {
@@ -383,6 +383,11 @@
     "hachage": "decouvert",
     "caracteres": 0,
     "vu": "2026-11-23"
+  },
+  "https://npa-revolutionnaires.org/articles/projet-dattentat-contre-le-siege-de-lfi-le-ministre-de-linterieur-a-oublie-de-prevenir-les-interesses": {
+    "hachage": "decouvert",
+    "caracteres": 0,
+    "vu": "2026-12-22"
   },
   "https://npa-revolutionnaires.org/articles/un-programme-de-lutte-pour-la-jeunesse-ouvriere-et-les-travailleurs-reunion-publique-du-npa-r": {
     "hachage": "decouvert",
@@ -755,8 +760,8 @@
     "vu": "2026-12-22"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/": {
-    "hachage": "7c8dba227f894b16f4b8ebd4a1a827c1a3f4aeeb7e3cf5f2ea6f8bb124f641e8",
-    "caracteres": 10053,
+    "hachage": "f4ce9e618ab86e890dd51c799253236ee4c90d9af59cabce8d36d5481a47d9ea",
+    "caracteres": 10063,
     "vu": "2026-12-22"
   },
   "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin": {
