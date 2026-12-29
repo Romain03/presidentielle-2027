@@ -19,7 +19,7 @@ const LIBELLES_FICHIER: Record<string, string> = {
   'themes.json': 'Thèmes',
   'documents.json': 'Programmes en PDF',
   'calendrier.json': 'Calendrier',
-  'questions.json': 'Questions du test',
+  'questions.json': 'Questionnaire',
   'journal.json': 'Journal',
 };
 

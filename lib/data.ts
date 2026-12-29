@@ -163,17 +163,14 @@ function verifierIntegrite(): void {
 
   doublons(questions.map((q) => q.id), 'questions.json');
 
-  const libellesIndicateurs = new Set(
-    propositions.flatMap((p) => p.indicateurs.map((i) => i.libelle)),
-  );
   for (const q of questions) {
     if (!idsThemes.has(q.theme_id)) {
       erreurs.push(`questions.json : « ${q.id} » référence un thème inconnu « ${q.theme_id} »`);
     }
-    if (!libellesIndicateurs.has(q.indicateur)) {
-      erreurs.push(
-        `questions.json : « ${q.id} » porte sur l'indicateur « ${q.indicateur} », qui n'apparaît dans aucune proposition`,
-      );
+    for (const p of q.positions) {
+      if (!candidats.some((c) => c.id === p.candidat_id)) {
+        erreurs.push(`questions.json : « ${q.id} » cite un candidat inconnu « ${p.candidat_id} »`);
+      }
     }
   }
 

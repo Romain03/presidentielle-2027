@@ -71,6 +71,20 @@ jamais l'inverse.
 
 ---
 
+### Les positions du questionnaire (`data/questions.json`)
+
+Elles influencent un résultat affiché au lecteur : la règle est plus stricte.
+
+- **Permis seul** : ajouter ou corriger la position d'un candidat sur une question
+  existante, avec un extrait recopié mot pour mot et une source lue en entier.
+- **Interdit seul** : ajouter, retirer ou reformuler une question ; changer un
+  seuil ou le calcul de `lib/test-calcul.ts`.
+- Un extrait qui demande une explication pour devenir « pour » ou « contre »
+  n'est pas assez clair : ne rien écrire.
+- La phrase d'un autre candidat, d'un parti ou d'un comparateur ne prouve rien.
+- Si une proposition change dans `data/propositions.json`, vérifier que la
+  position correspondante du questionnaire dit toujours la même chose.
+
 ## 3. Le test de véracité
 
 Un titre n'est pas une information. Avant de changer un statut :

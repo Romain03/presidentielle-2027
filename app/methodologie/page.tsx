@@ -71,8 +71,8 @@ export default function PageMethodologie() {
         <DerniereMiseAJour date={derniereMiseAJour} />
         <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Méthodologie</h1>
         <p className="max-w-2xl text-sm text-stone-700 dark:text-stone-300">
-          Ce site décrit des positions publiques. Il ne les évalue pas, ne les classe pas et ne
-          recommande aucun vote.
+          Comment nous choisissons, vérifions et présentons les positions. Le site ne juge aucune
+          mesure et ne recommande aucun vote.
         </p>
       </header>
 
@@ -81,106 +81,65 @@ export default function PageMethodologie() {
           Sources
         </h2>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Chaque information publiée ici porte une source, un type de source et une date de
-          publication, et <strong className="font-semibold">une proposition peut en porter
-          plusieurs</strong> : la première établit l’essentiel de la mesure, les suivantes la
-          corroborent ou apportent un détail qu’elle ne donne pas.
+          Chaque position porte une source et une date. Sans elles, le site ne se construit pas. Nous cherchons dans cet ordre :
+        </p>
+        <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          <li><strong className="font-semibold">les mots du candidat</strong> : son programme, son site de campagne, le site de son parti quand il le dirige ou qu’il en est le candidat ;</li>
+          <li><strong className="font-semibold">le service public, les chaînes parlementaires et les agences de presse</strong> ;</li>
+          <li><strong className="font-semibold">les autres titres de presse</strong>, s’ils rapportent une déclaration identifiable.</li>
+        </ul>
+        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          Chaque article est lu en entier. Un changement de statut demande deux rédactions indépendantes. Un article payant ne sert jamais de source unique, car vous ne pourriez pas le vérifier.
         </p>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          L’ordre de préférence est le suivant, et il repose sur ce qui est vérifiable, non sur
-          une appréciation de la qualité des rédactions :
+          Nous écartons les agrégateurs de programmes, les autres comparateurs et les documents de campagnes passées. La position d’un parti n’est pas attribuée à son candidat sans preuve qu’il la porte.
         </p>
-        <ol className="list-decimal space-y-1.5 pl-5 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          <li>
-            <strong className="font-semibold">les mots du candidat</strong> : programme publié,
-            site de campagne, site du parti. Rien n’est alors interprété.
-          </li>
-          <li>
-            <strong className="font-semibold">les médias à indépendance statutaire</strong> -
-            service public et chaînes parlementaires - et les agences de presse. Le critère est
-            juridique, pas éditorial : leur indépendance est inscrite dans un texte, ce qui se
-            vérifie, là où « média objectif » ne se vérifie pas.
-          </li>
-          <li>
-            <strong className="font-semibold">tout autre titre de presse daté</strong>, sans
-            exclusive, à condition qu’il rapporte une déclaration identifiable.
-          </li>
-        </ol>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Deux limites de ce procédé doivent être dites. D’abord, ne sont retenus que des
-          articles qui ont pu être ouverts et lus de bout en bout : renvoyer vers un texte sans
-          l’avoir lu reviendrait à affirmer sans vérifier. L’absence d’un titre ici ne dit donc
-          rien de sa valeur, elle dit seulement ce qui a pu être contrôlé.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Ensuite, certains articles ne sont lisibles que sur abonnement. Un tel article pose un
-          problème propre à ce site :{' '}
-          <strong className="font-semibold">une source que vous ne pouvez pas ouvrir ne vous
-          permet pas de vérifier</strong>, et vous demande de nous croire sur parole - l’inverse
-          de ce que ce site cherche à faire. Un article payant ne sert donc jamais de source
-          unique : il vient confirmer une source librement accessible. C’est le cas du
-          recensement des candidatures publié par <i>Le Monde</i>, qui corrobore des statuts
-          également sourcés ailleurs.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Une source n’est jamais remplacée par une autre sans que l’article ait été lu et
-          vérifié : échanger une adresse contre une autre sans la lire reviendrait à inventer la
-          provenance d’une information. Et une source d’origine n’est pas retirée lorsqu’une
-          meilleure est trouvée : elle porte souvent un détail que la nouvelle ne donne pas, et
-          savoir qui a rapporté quoi fait partie de ce que le lecteur doit pouvoir juger.
-        </p>
-
-        {/*
-          Le décompte est calculé sur les données publiées, jamais saisi : il ne
-          peut pas devenir faux sans que le site change avec lui.
-        */}
-        <div className="space-y-2 rounded-xl border border-amber-700/20 bg-amber-50/70 p-4 text-sm leading-relaxed text-stone-700 dark:border-amber-500/20 dark:bg-amber-950/20 dark:text-stone-300">
+        <div className="note space-y-2 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
           <p>
-            <strong className="font-semibold">En pratique, presque tout vient encore de la
-            presse.</strong>{' '}
-            Aucun programme complet n’est publié :{' '}
-            {sourcesDesPropositions.auxMotsDuCandidat} proposition
-            {sourcesDesPropositions.auxMotsDuCandidat > 1 ? 's' : ''} sur{' '}
-            {statistiques.propositions} s’appuie
-            {sourcesDesPropositions.auxMotsDuCandidat > 1 ? 'nt' : ''} sur les mots du candidat -
-            un site de campagne -, les autres sur des comptes rendus de presse. Au total{' '}
-            {sourcesDesPropositions.citations} citations réparties sur{' '}
-            {sourcesDesPropositions.articles} documents de{' '}
-            {sourcesDesPropositions.medias.length} sources.
+            {sourcesDesPropositions.auxMotsDuCandidat} propositions sur {statistiques.propositions}{' '}
+            viennent directement des mots du candidat. Les autres passent par la presse.{' '}
+            {sourcesDesPropositions.sourceUnique} n’ont qu’une seule source.
           </p>
-          <ul className="space-y-0.5">
-            {sourcesDesPropositions.medias.map((media) => (
-              <li key={media.hote} className="flex items-baseline gap-2">
-                <span className="w-32 shrink-0 font-medium">{media.hote}</span>
-                {/* Le dénominateur est le nombre de citations, pas celui des
-                    propositions : une proposition peut en porter plusieurs. */}
-                <span className="tabular-nums">
-                  {media.nombre} citation{media.nombre > 1 ? 's' : ''} ·{' '}
-                  {Math.round((media.nombre / sourcesDesPropositions.citations) * 100)} %
-                </span>
-              </li>
-            ))}
-          </ul>
-          <p>
-            La conséquence est à connaître : ce que le site montre dépend de ce que ces articles
-            ont choisi de couvrir. Un thème peu traité par eux paraîtra déserté par les candidats,
-            ce qui n’est pas la même chose.
-          </p>
-          <p>
-            {sourcesDesPropositions.sourceUnique} propositions sur {statistiques.propositions} ne
-            reposent encore que sur une seule rédaction. Elles sont reconnaissables : leur fiche
-            ne porte qu’un seul lien de source. Les corroborer, puis les re-sourcer aux programmes
-            quand ils paraîtront, est la première des corrections à venir.
-          </p>
+          <details>
+            <summary className="cursor-pointer font-medium">
+              Voir les {sourcesDesPropositions.medias.length} sources utilisées
+            </summary>
+            <ul className="mt-2 space-y-0.5">
+              {sourcesDesPropositions.medias.map((media) => (
+                <li key={media.hote} className="flex justify-between gap-3">
+                  <span className="min-w-0 break-words">{media.hote}</span>
+                  <span className="shrink-0 tabular-nums">{media.nombre}</span>
+                </li>
+              ))}
+            </ul>
+          </details>
         </div>
+      </section>
+
+      <section aria-labelledby="test" className="max-w-2xl space-y-3">
+        <h2 id="test" className="text-lg font-semibold">
+          Le questionnaire et « Pour ou contre »
+        </h2>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Les sites agrégateurs de programmes, souvent générés automatiquement et sans source
-          vérifiable, sont exclus : plusieurs d’entre eux attribuaient à des candidats des
-          positions que leurs déclarations récentes contredisent.
+          <strong className="font-semibold">Les questions.</strong> Chacune porte sur une mesure concrète. Elle est posée si au moins quatre candidats ont une position connue, avec au moins un pour et un contre.
         </p>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Une proposition sans URL de source et sans date de source ne peut pas être enregistrée :
-          la validation des données échoue et le site ne se construit pas.
+          <strong className="font-semibold">Les positions.</strong> Un candidat est classé « pour », « contre » ou « position intermédiaire » à partir d’un extrait recopié mot pour mot, affiché avec sa source. Rien n’est déduit de son parti ou de sa réputation. Sans phrase claire, il est « non communiqué ».
+        </p>
+        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          <strong className="font-semibold">Le calcul.</strong> Si le candidat est pour, « tout à fait d’accord » vaut 100 %, « plutôt d’accord » 75 %, « plutôt pas d’accord » 25 % et « pas du tout d’accord » 0 %. C’est l’inverse s’il est contre. Le score est la moyenne de ces valeurs. Un thème prioritaire compte double.
+        </p>
+        <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          <li>« Sans avis » et les positions manquantes ne comptent ni pour ni contre personne.</li>
+          <li>Une position intermédiaire est affichée, mais pas comptée : la compter au milieu avantagerait les candidats nuancés.</li>
+          <li>Un candidat a un score s’il est comparable sur au moins un tiers de vos réponses, et sur cinq au minimum. Les autres sont listés à part.</li>
+          <li>À score égal, les candidats partagent le même rang et suivent l’ordre alphabétique.</li>
+        </ul>
+        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          <strong className="font-semibold">Vérification.</strong> Nous avons simulé 20 000 personnes répondant au hasard : chaque candidat obtient 50 % en moyenne. Une limite demeure : un candidat comparé sur peu de questions obtient plus souvent un score très haut ou très bas. Regardez toujours le nombre de questions comparées.
+        </p>
+        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          <strong className="font-semibold">Vie privée.</strong> Le calcul se fait dans votre navigateur. Vos réponses ne sont ni envoyées, ni enregistrées, ni placées dans l’adresse de la page.
         </p>
       </section>
 
@@ -189,9 +148,7 @@ export default function PageMethodologie() {
           Ce qu’une proposition engage
         </h2>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Trois statuts, distingués partout par une forme, une bordure et un libellé. Le statut
-          n’est pas saisi : il est déduit de la nature de la mesure et du type de sa source, de
-          sorte qu’il ne peut pas affirmer davantage que ce que la source établit.
+          Un repère indique d’où vient chaque position. Il est calculé d’après la source, jamais choisi à la main.
         </p>
         <ul className="space-y-2 text-sm text-stone-700 dark:text-stone-300">
           <li className="flex flex-wrap items-center gap-2">
@@ -201,9 +158,7 @@ export default function PageMethodologie() {
           <li className="flex flex-wrap items-center gap-2">
             <BadgeNature proposition={EXEMPLES.rapporte} />
             <span>
-              mesure présentée comme figurant au programme, mais connue par un article de presse.
-              C’est aujourd’hui le cas des {statistiques.propositionsDeProgramme} mesures de
-              programme du site : aucune n’est sourcée au programme lui-même.
+              mesure annoncée comme figurant au programme, mais connue par la presse.
             </span>
           </li>
           <li className="flex flex-wrap items-center gap-2">
@@ -215,132 +170,37 @@ export default function PageMethodologie() {
           </li>
         </ul>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Un quatrième repère s’ajoute lorsque la mesure est reprise d’un scrutin antérieur, faute
-          de programme 2027 publié : il nomme le scrutin et son année.
+          Un autre repère signale une mesure reprise d’un scrutin antérieur, avec son année.
         </p>
       </section>
 
       <section aria-labelledby="documents" className="max-w-2xl space-y-3">
         <h2 id="documents" className="text-lg font-semibold">
-          Les programmes officiels, et ceux qui ont été écartés
+          Programmes officiels
         </h2>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          La page{' '}
-          <Link href="/programmes/" className="lien">
-            Les programmes officiels
-          </Link>{' '}
-          réunit les programmes publiés par les candidats et leurs partis, en lien direct.
+          La page <Link href="/programmes/" className="lien">Programmes publiés</Link> mène aux documents des candidats, sans copie. Chaque document est ouvert et daté. Quand la date manque, nous le disons.
         </p>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          <strong className="font-semibold">Correction du 26 octobre 2026.</strong> Cette page a
-          d’abord affirmé que plusieurs candidats ne donnaient leur programme qu’en échange d’une
-          adresse électronique. C’était repris sans vérification. Le contrôle a été fait : sur
-          l’ensemble des sites officiels suivis, tous les formulaires qui demandent une adresse
-          sont des inscriptions à une lettre d’information, des bulletins d’adhésion ou des
-          formulaires de don - <strong className="font-semibold">aucun ne conditionne l’accès à un
-          programme</strong>. Les deux « kits militants » qui existent (Nouvelle Énergie, Debout la
-          France) ne contiennent que des logos, des tracts et des affiches, en téléchargement
-          libre. L’affirmation a été retirée partout.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Les obstacles réellement rencontrés sont ailleurs, et ils sont documentés : un programme
-          rangé dans une page de matériel militant entre deux autocollants ; six programmes en
-          ligne sans aucune date de publication ; seize livrets fabriqués en 2022 toujours offerts
-          sous le bouton « Découvrez le programme » ; un hébergeur qui refuse les requêtes
-          automatiques ; et un PDF dont les polices ne livrent pas tout leur texte.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Cette page ne listait d’abord que des PDF, et c’était un critère de format déguisé en
-          critère de fond : les chantiers de Gabriel Attal, « L’Avenir en commun » de Jean-Luc
-          Mélenchon et les cahiers de campagne de François Ruffin sont des programmes officiels
-          publiés, mais en pages web. Une page qui prétend réunir les programmes et les écarte
-          parce que ce ne sont pas des fichiers trompe son lecteur. Les deux supports y figurent
-          donc, distingués par leur icône et par ce qui est annoncé : un PDF porte sa pagination
-          et son poids, une page n’en a pas.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          La distinction n’est pas cosmétique. Un fichier est figé : il peut être remplacé sous la
-          même adresse, et c’est sa taille qui le révèle. Une page est vivante : elle peut être
-          réécrite sans préavis sous un lien qui ne bouge pas, et c’est l’empreinte de son texte
-          qui le révèle. La veille applique donc à chacun le contrôle qui lui convient.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Chaque document a été ouvert, et daté avant d’être retenu. C’est indispensable : un PDF
-          n’affiche presque jamais sa date, et un document d’une campagne précédente reste
-          consultable sous le même intitulé, à la même adresse. La date affichée indique au survol
-          d’où elle vient - métadonnées du fichier, page de publication, ou texte du document.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Les documents suivants ont été trouvés, vérifiés, puis écartés. Ils sont nommés ici parce
-          qu’un lecteur qui les trouverait de lui-même, sur ces mêmes sites officiels, pourrait les
-          prendre pour des programmes de 2027.
-        </p>
-        <ul className="space-y-2 text-sm text-stone-700 dark:text-stone-300">
-          <li>
-            Les seize livrets thématiques du Rassemblement national, dont la santé et l’écologie,
-            toujours en ligne sous le bouton « Découvrez le programme » : leurs fichiers ont été
-            fabriqués en janvier et février 2022. Le document que la page d’accueil présente comme
-            « le programme » est celui des législatives de 2024.
-          </li>
-          <li>
-            Le PDF publié sur le site de campagne de Jean-Luc Mélenchon : c’est le contrat de
-            législature du Nouveau Front populaire, qui appelle à voter les 30 juin et 7 juillet
-            2024.
-          </li>
-          <li>
-            Le programme national du Parti animaliste (2022) et son livret des européennes (2024).
-          </li>
-          <li>
-            Les programmes de l’Union populaire républicaine, qui n’existent que pour 2012, 2017 et
-            2022.
-          </li>
-        </ul>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Les affiches, tracts et autocollants ne sont pas des documents de programme et ne
-          figurent pas dans cette liste. Un discours non plus : il est traité comme une déclaration
-          publique, et peut à ce titre servir de source à une proposition.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Aucun fichier n’est recopié sur ce site. Le lien mène au document tel que le candidat le
-          publie, et la veille interroge chaque fichier deux fois par jour : un lien qui tombe, ou
-          un document remplacé sous la même adresse, ouvre un signalement.
+          Certains documents encore en ligne datent d’anciennes campagnes et sont écartés : les livrets du Rassemblement national (2022) et son programme des législatives (2024), le contrat du Nouveau Front populaire (2024), les programmes de l’UPR (2012, 2017, 2022) et du Parti animaliste (2022, 2024).
         </p>
       </section>
 
       <section aria-labelledby="absence" className="max-w-2xl space-y-3">
         <h2 id="absence" className="text-lg font-semibold">
-          « Rien relevé par ce site »
+          Quand une position manque
         </h2>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Lorsqu’aucune proposition sourcée n’existe pour un couple candidat / thème, le site
-          affiche « Rien relevé par ce site ». Cette mention est calculée à l’affichage : l’absence
-          n’est jamais stockée comme une donnée, ce qui évite d’affirmer qu’un candidat « n’a rien
-          dit » alors que nous n’avons simplement rien trouvé de sourçable. Elle ne signifie donc
-          pas que le candidat refuse de se prononcer.
+          Nous affichons « Rien relevé par ce site » ou « Non communiqué ». Cela veut dire que nous n’avons pas trouvé de source claire. Cela ne veut pas dire que le candidat n’a pas d’avis.
         </p>
       </section>
 
       <section aria-labelledby="inclusion" className="max-w-2xl space-y-3">
         <h2 id="inclusion" className="text-lg font-semibold">
-          Qui figure dans la liste
+          Qui figure sur le site
         </h2>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Toute candidature publiquement annoncée est recensée, sans seuil de sondage ni
-          appréciation de son « poids politique ». Comme la liste comporte un grand nombre de
-          candidatures dont certaines ne sont documentées par aucune proposition, la vue Candidats
-          applique par défaut un filtre factuel : <em>au moins une proposition sourcée</em>. Ce
-          filtre se désactive d’un clic et n’exclut personne des données.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Un candidat <em>pressenti</em> n’est recensé que s’il exerce ou a exercé un mandat
-          électif ou une fonction gouvernementale. Ce critère est factuel et évite de présenter
-          comme candidate une personnalité qui ne s’est jamais exprimée sur le sujet et n’a aucune
-          activité politique - plusieurs noms circulant dans la presse sont dans ce cas et ne
-          figurent pas ici.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Les parrainages n’étant pas encore déposés auprès du Conseil constitutionnel, aucune
-          candidature n’est officiellement validée. Les statuts utilisés sont :
+          Toutes les candidatures annoncées publiquement, sans seuil de sondage. Une personne « pressentie » n’est listée que si elle a exercé un mandat ou une fonction au gouvernement. Aucune candidature n’est encore validée par le Conseil constitutionnel.
         </p>
         <ul className="flex flex-wrap gap-2">
           {STATUTS.map((statut) => (
@@ -353,46 +213,10 @@ export default function PageMethodologie() {
 
       <section aria-labelledby="familles" className="max-w-3xl space-y-3">
         <h2 id="familles" className="text-lg font-semibold">
-          Famille politique
+          Familles politiques
         </h2>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          C’est le champ le plus discutable de ce site, parce que tout regroupement est une
-          convention. Nous en publions donc la règle plutôt que de la laisser implicite. Chaque
-          parti porte deux informations distinctes : la <strong>nuance du ministère de
-          l’Intérieur</strong>, qui est une donnée officielle, et son <strong>positionnement
-          déclaré</strong>, formulé par le parti lui-même. La famille, utilisée uniquement pour le
-          filtre, regroupe les nuances ainsi :
-        </p>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          La nuance n’est renseignée que lorsque son code officiel est certain ; elle s’affiche
-          « Non renseignée » dans le cas contraire, plutôt que d’être devinée.
-        </p>
-        <div className="max-w-2xl space-y-2 rounded-xl border border-amber-700/20 bg-amber-50/70 p-4 text-sm leading-relaxed text-stone-700 dark:border-amber-500/20 dark:bg-amber-950/20 dark:text-stone-300">
-          <p>
-            <strong className="font-semibold">En pratique, la règle ci-dessus ne s’applique
-            qu’à une minorité des partis.</strong>{' '}
-            {statistiques.partisSansNuance} des {statistiques.partis} formations recensées n’ont
-            pas de nuance ministérielle établie - les nuances sont publiées à l’occasion des
-            scrutins, et plusieurs de ces formations n’en ont pas encore disputé. Leur famille est
-            donc attribuée à la main, d’après leur dénomination et leurs déclarations.
-          </p>
-          <p>
-            C’est un classement éditorial, et il est présenté comme tel : la fiche de chaque parti
-            indique si sa nuance est connue, et la famille ne sert qu’au filtre. Les
-            incohérences apparentes - deux formations souverainistes rangées différemment, par
-            exemple - viennent de là.
-          </p>
-        </div>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Chaque famille dispose d’une{' '}
-          <Link href="/familles/" className="lien">
-            page dédiée
-          </Link>
-          . Elle indique qui la compose et rapproche ce que ses candidats ont déclaré, en
-          regroupant les valeurs chiffrées identiques. Elle ne formule aucune définition de ce que
-          la famille « pense » : appartenir à la même famille n’implique aucun accord, et deux
-          candidats peuvent avancer le même chiffre pour des raisons opposées. Un indicateur
-          énoncé par un seul candidat n’y figure pas, puisqu’il n’apprend rien sur la famille.
+        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          Ce classement sert à filtrer. Il part des nuances du ministère de l’Intérieur. {statistiques.partisSansNuance} partis sur {statistiques.partis} n’en ont pas : nous les classons alors nous-mêmes, d’après leur nom et leurs déclarations. Être dans la même famille ne veut pas dire être d’accord.
         </p>
         {/* Deux colonnes dans 340 pixels : empilées sous 640, comme ailleurs. */}
         <div className="carte sm:overflow-x-auto">
@@ -433,207 +257,40 @@ export default function PageMethodologie() {
 
       <section aria-labelledby="comparateur" className="max-w-2xl space-y-3">
         <h2 id="comparateur" className="text-lg font-semibold">
-          Ce que fait - et ne fait pas - le comparateur
+          Le comparateur
         </h2>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          La mise en évidence est structurelle. Le comparateur aligne les indicateurs chiffrés que
-          les candidats ont eux-mêmes énoncés, et marque ceux dont les valeurs diffèrent. Il ne
-          déclare un thème comparable que si deux candidats au moins ont avancé un chiffre sur la
-          même grandeur ; sinon il annonce qu’il juxtapose deux textes, et c’est au lecteur de les
-          lire.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          <strong className="font-semibold">
-            À ce jour, {statistiques.themesComparables} des {statistiques.themes} thèmes sont
-            réellement comparables
-          </strong>{' '}
-          - les retraites et l’éducation. C’est la mesure honnête de ce que cet outil peut faire,
-          et elle était jusqu’ici masquée : chaque ligne renseignée portait la mention
-          « positions formulées différemment », vraie partout et donc sans valeur, puisque deux
-          résumés rédigés séparément diffèrent toujours. Ce repère ne constatait pas une
-          divergence, il constatait que deux textes ne sont pas le même texte.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Les libellés et les unités de ces indicateurs sont harmonisés d’un candidat à l’autre
-          pour que la comparaison porte sur la même notion - « 40 années de cotisation » et
-          « 40 annuités » sont ramenés à une même unité. Le résumé et le détail de la proposition
-          conservent, eux, les termes employés par le candidat. Lorsqu’un candidat n’a pas chiffré
-          un indicateur, la cellule reste vide : une absence n’est jamais comptée comme une valeur
-          différente.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          <strong className="font-semibold">Le comparateur</strong> ne calcule aucun score de
-          proximité, ne place aucun candidat sur un axe et ne qualifie jamais une position de plus
-          ou moins radicale, réaliste ou coûteuse. Deux chiffres différents sur une même grandeur
-          ne disent pas lequel est préférable : seuls les chiffres sont alignés. Cet
-          engagement vaut pour le comparateur et pour lui seul ; le{' '}
-          <Link href="/test/" className="lien">
-            test de proximité
-          </Link>{' '}
-          est un outil distinct, dont la méthode et les limites sont décrites ci-dessous.
-        </p>
-      </section>
-
-      <section aria-labelledby="test" className="max-w-2xl space-y-3">
-        <h2 id="test" className="text-lg font-semibold">
-          Le test de proximité
-        </h2>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Le test compare vos réponses aux chiffres que les candidats ont annoncés. C'est le seul
-          endroit du site qui produit un pourcentage, et il obéit à des règles strictes, parce
-          qu'un score de proximité mal construit est plus trompeur qu'une absence de score.
-        </p>
-        <p className="rounded-xl border border-amber-700/20 bg-amber-50/70 p-4 text-sm leading-relaxed text-stone-700 dark:border-amber-500/20 dark:bg-amber-950/20 dark:text-stone-300">
-          <strong className="font-semibold">Il n'est pas encore en service</strong>, faute
-          d'indicateurs comparables en nombre suffisant. C'est pourquoi il ne figure ni dans le
-          menu ni dans le plan du site : référencer une page qui annonce son propre report
-          n'aiderait personne. La page existe, décrit ce qui manque et{' '}
-          <Link href="/test/" className="lien">
-            peut être consultée
-          </Link>{' '}
-          ; elle s'activera d'elle-même quand les données le permettront.
-        </p>
-        <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          <li>
-            <strong className="font-semibold">Aucune question n'est inventée.</strong> Chacune
-            porte sur un indicateur chiffré qu'au moins quatre candidats ont énoncé eux-mêmes -
-            un âge de départ, une durée de cotisation. Leur position est reprise telle quelle,
-            sans qu'on ait à deviner s'ils seraient « pour » ou « contre » une formulation
-            abstraite. C'est ce qui distingue ce test de la plupart des questionnaires du genre,
-            où le rédacteur des questions décide du résultat.
-          </li>
-          <li>
-            <strong className="font-semibold">Certaines valeurs ne sont pas comparables</strong> et
-            sont écartées plutôt que converties : « 2 000 euros bruts » et « 1 700 euros nets » ne
-            se comparent pas en l'état, pas plus que « 3 % par an » et « 20 % sur le quinquennat ».
-          </li>
-          <li>
-            <strong className="font-semibold">Le dénominateur est toujours affiché.</strong> Un
-            candidat comparé sur deux questions n'est pas comparable à un candidat comparé sur
-            dix, et le site le montre au lieu de le masquer derrière un pourcentage unique.
-          </li>
-          <li>
-            <strong className="font-semibold">Le test reste éteint tant que les données ne
-            suivent pas.</strong> Il faut au moins huit questions retenues et six candidats ayant
-            une position sur la moitié d'entre elles. Ces seuils sont dans le code, pas dans une
-            appréciation, et le test s'allumera de lui-même quand ils seront franchis.
-          </li>
-          <li>
-            <strong className="font-semibold">Aucun axe gauche-droite n'est calculé.</strong> Une
-            version antérieure plaçait le lecteur sur un axe allant de -2 à +2, déduit de ses
-            affinités avec chaque famille. C'était contradictoire deux fois : le site promet de ne
-            placer personne sur un axe, et cet axe reposait sur le classement en familles, qui est
-            une convention de ce site et non une donnée. Il a été retiré.
-          </li>
-        </ul>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Ce que le test ne mesure pas : les raisons qui conduisent un candidat à son chiffre, sa
-          crédibilité, sa capacité à l'appliquer, et tous les sujets sur lesquels il ne s'est pas
-          exprimé. Un test de proximité ne dit pas pour qui voter.
+          Il place les positions côte à côte, sans score ni commentaire. Quand plusieurs candidats donnent un chiffre sur le même sujet, les chiffres sont alignés. C’est le cas dans {statistiques.themesComparables} thèmes sur {statistiques.themes}.
         </p>
       </section>
 
       <section aria-labelledby="redaction" className="max-w-2xl space-y-3">
         <h2 id="redaction" className="text-lg font-semibold">
-          Règles de rédaction
+          Égalité de traitement
         </h2>
         <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          <li>
-            Même structure, même niveau de détail et même ton factuel pour tous les candidats.
-          </li>
-          <li>
-            Les propositions sont résumées dans les termes du candidat ; les verbatim sont entre
-            guillemets.
-          </li>
-          <li>Ordre alphabétique partout : candidats par nom de famille, partis et thèmes par libellé.</li>
-          <li>
-            Les couleurs de parti sont un repère ; une forme et un libellé portent toujours la même
-            information, pour rester lisible sans distinguer les couleurs.
-          </li>
-          <li>
-            Les portraits proviennent de Wikimedia Commons et sont librement réutilisables. Leur
-            choix est mécanique - c’est l’image principale de l’article Wikipédia en français -
-            pour ne pas décider quelle photographie avantage ou dessert qui.
-          </li>
-          <li>
-            Les couleurs attribuées aux partis suivent les conventions habituelles de la presse ;
-            elles n’ont aucun caractère officiel.
-          </li>
+          <li>Même structure, même ton et même niveau de détail pour tous.</li>
+          <li>Ordre alphabétique partout, sauf dans votre résultat au questionnaire.</li>
+          <li>Aucune couleur ne porte seule une information. La couleur d’un parti n’est qu’un repère à côté de son nom.</li>
+          <li>Le portrait est l’image principale de l’article Wikipédia en français. Nous ne la choisissons pas.</li>
         </ul>
       </section>
 
       <section aria-labelledby="positionnements" className="max-w-2xl space-y-3">
         <h2 id="positionnements" className="text-lg font-semibold">
-          Ce que les partis disent d’eux-mêmes
+          Présentation des partis
         </h2>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Chaque fiche de parti porte un extrait de la façon dont la formation se présente
-          elle-même, relevé sur son site officiel - page « Qui sommes-nous », manifeste, charte ou
-          statuts - et accompagné du lien. L’extrait n’est jamais reformulé : il est au besoin
-          raccourci, par suppression de phrases entières, jamais par réécriture.
-        </p>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          C’est la seule manière que nous ayons trouvée de répondre à une question légitime - « en
-          quoi croit ce parti ? » - sans y répondre à sa place. Les caractérisations par des tiers
-          sont écartées : ni les étiquettes de la presse, ni la propriété « idéologie » de
-          Wikidata, qui engagent leur auteur et non la formation. Un parti est décrit ici par ses
-          mots, ou n’est pas décrit.
-        </p>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          La page d’une famille politique rassemble ces extraits pour les formations qui la
-          composent. Elle ne les résume pas en une doctrine commune : les rapprochements que l’on
-          peut y lire sont ceux du lecteur. Sept formations sur trente-trois n’ont pas de site
-          officiel identifié et restent sans formulation.
-        </p>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Ces pages ne portent pas de date de publication. La date affichée est donc celle de la
-          consultation, comme pour les relevés Wikidata, et non celle d’une mise en ligne.
+        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          Chaque parti est décrit par un extrait de son propre site, parfois raccourci, jamais réécrit. Nous ne reprenons pas les étiquettes données par d’autres.
         </p>
       </section>
 
       <section aria-labelledby="parcours" className="max-w-2xl space-y-3">
         <h2 id="parcours" className="text-lg font-semibold">
-          Repères biographiques et parcours
+          Parcours des candidats
         </h2>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Chaque fiche de candidat ouvre sur les mêmes quatre repères - naissance, études
-          supérieures, métiers exercés, fonction du moment - puis sur la liste des mandats et
-          fonctions, du plus récent au plus ancien. Les cases vides restent affichées : une
-          biographie mal documentée ne doit pas ressembler à une biographie courte.
-        </p>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Ces faits sont repris de Wikidata, de façon automatique et reproductible, par un script
-          publié avec le code. Quatre règles le gouvernent :
-        </p>
-        <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          <li>
-            les métiers sont retenus par liste blanche. Wikidata range parmi les professions des
-            catégories statistiques de l’INSEE et des qualificatifs d’opinion comme
-            « polémiste » ou « théoricien du complot » : ce sont des caractérisations par des
-            tiers, le site n’en reprend aucune, pour personne. Tout libellé inconnu est écarté et
-            signalé plutôt que publié ;
-          </li>
-          <li>
-            l’enseignement secondaire est écarté. Le lycée ne dit rien d’un parcours d’adulte, et
-            sa présence dépend surtout de l’assiduité des contributeurs ;
-          </li>
-          <li>
-            une fonction dont l’intitulé reste vague faute d’organisation ou de territoire
-            rattaché n’est pas affichée. Les périodes successives d’une même fonction sont
-            réunies en une seule ligne ;
-          </li>
-          <li>
-            les intitulés sont accordés au genre déclaré de la personne sur sa fiche Wikidata :
-            une députée n’est pas désignée comme député. L’accord porte sur le nom de la fonction
-            et sur ce qui le suit immédiatement, jamais au-delà.
-          </li>
-        </ul>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Wikidata est une source encyclopédique, donc secondaire : les dates y sont parfois
-          incomplètes et les mandats les plus anciens lacunaires. Elles ont vocation à être
-          reprises du Journal officiel et des sites des assemblées. La fonction du moment, elle,
-          est saisie à la main à partir d’une source datée, car c’est celle que Wikidata met à
-          jour le plus tard.
+        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          Naissance, études, métiers et mandats viennent de Wikidata, par un script publié avec le code. Des dates peuvent manquer. La fonction actuelle est vérifiée à la main.
         </p>
       </section>
 
@@ -676,58 +333,11 @@ export default function PageMethodologie() {
           Limites connues
         </h2>
         <ul className="list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          <li>
-            Le site compte {statistiques.propositions} propositions, dont{' '}
-            {statistiques.propositionsEnLice} portées par l’une des {statistiques.enLice}{' '}
-            candidatures engagées. Les {statistiques.propositionsHorsLice} autres appartiennent à
-            des candidats retirés - les quatre battus de la primaire du pôle socialiste, pour
-            l’essentiel - ou pressentis : elles restent publiées, parce qu’effacer ce qu’un
-            candidat a défendu pendant sa campagne reviendrait à la réécrire, mais elles sont
-            comptées à part partout où un total est affiché. La couverture reste très inégale d’un
-            candidat et d’un thème à l’autre, parce que la plupart des programmes ne sont pas
-            publiés et parce que les articles dépouillés n’ont pas traité tous les sujets.
-          </li>
-          <li>
-            Une position rapportée par la presse peut être résumée ou tronquée par rapport à ce que
-            le candidat a dit. Le lien vers la source permet de le vérifier.
-          </li>
-          <li>
-            Les positions évoluent. La date de la source et la date du dernier relevé sont
-            affichées pour que l’ancienneté d’une information soit visible.
-          </li>
-          <li>
-            <strong className="font-semibold">Une seule proposition par couple candidat / thème,
-            c’est trop grossier pour comparer.</strong> Chaque résumé condense trois à cinq
-            mesures, et le comparateur ne peut alors conclure qu’à des formulations différentes,
-            ce qui est toujours vrai. Seuls les indicateurs chiffrés - âge de départ, durée de
-            cotisation, montant - sont réellement comparables, et ce sont eux qu’il faudra
-            prendre comme grille : trois à cinq sous-questions fixes par thème, plutôt qu’un
-            résumé par thème. C’est la refonte la plus utile qui reste à faire, et elle suppose
-            de reprendre les sources une par une.
-          </li>
-          <li>
-            <strong className="font-semibold">{statistiques.propositionsSansCitation} propositions
-            sur {statistiques.propositions} ne portent aucune citation</strong>, alors que la règle
-            de rédaction en fait un appui. Un résumé sans verbatim est une paraphrase de
-            paraphrase : le lien vers la source reste le seul recours.
-          </li>
-          <li>
-            <strong className="font-semibold">Les portraits ne sont pas homogènes.</strong> Ils
-            sont choisis mécaniquement sur Wikimedia Commons, ce qui garantit l’égalité de
-            traitement mais pas l’égalité de rendu : certains datent de 2010, d’autres de 2026,
-            l’un est détouré sur fond blanc, un autre pris sous un éclairage de scène. Un choix
-            mécanique n’est pas un traitement égal, et une harmonisation supposerait un jugement
-            esthétique que ce site s’interdit par ailleurs.
-          </li>
-          <li>
-            Les informations incertaines, contradictoires ou non sourçables sont consignées dans le
-            fichier <code className="rounded bg-stone-100 px-1 py-0.5 text-xs dark:bg-stone-800">DONNEES_A_VERIFIER.md</code>{' '}
-            du dépôt plutôt que publiées ici, et chaque modification des données figure au{' '}
-            <Link href="/journal/" className="lien">
-              journal
-            </Link>
-            .
-          </li>
+          <li>{statistiques.propositionsHorsLice} propositions sur {statistiques.propositions} appartiennent à des personnes qui ne sont pas ou plus candidates. Elles restent visibles et sont comptées à part.</li>
+          <li>Tous les programmes ne sont pas publiés. Les candidats les plus présents dans la presse sont mieux documentés.</li>
+          <li>Un article peut résumer ou raccourcir ce qu’a dit un candidat. Le lien permet de vérifier.</li>
+          <li>Les positions changent. La date de la source et celle de notre relevé sont toujours affichées.</li>
+          <li>Les points incertains sont consignés dans le fichier DONNEES_A_VERIFIER.md du dépôt, et les changements dans le <Link href="/journal/" className="lien">journal des données</Link>.</li>
         </ul>
       </section>
 

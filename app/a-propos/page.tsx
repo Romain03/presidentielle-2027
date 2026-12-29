@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
-import { derniereMiseAJour, sourcesDesPropositions, statistiques } from '@/lib/data';
+import { derniereMiseAJour } from '@/lib/data';
 
 export const metadata: Metadata = {
   title: 'À propos',
@@ -18,8 +18,7 @@ export default function PageAPropos() {
         <DerniereMiseAJour date={derniereMiseAJour} />
         <h1 className="text-3xl font-semibold">À propos</h1>
         <p className="max-w-2xl text-lg leading-relaxed text-stone-700 dark:text-stone-300">
-          Un site politique sans auteur identifié ni moyen de le corriger ne mérite pas qu’on lui
-          fasse confiance. Voici l’un et l’autre.
+          Un site pour comparer ce que proposent les candidats, sources à l’appui.
         </p>
       </header>
 
@@ -93,24 +92,7 @@ export default function PageAPropos() {
           Comment les données sont collectées
         </h2>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Les propositions sont relevées et résumées à la main à partir d’articles de presse, puis
-          saisies avec leur source. Les éléments factuels et répétitifs - portraits, dates de
-          naissance, mandats, fondation des partis - sont récupérés par des scripts publiés avec
-          le code, depuis Wikidata et Wikimedia Commons. Ce que chaque parti dit de lui-même est
-          relevé à la main sur son site.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Quelques sites refusent les requêtes automatiques : leurs pages ont été lues dans un
-          navigateur ordinaire, et la source est la même que pour les autres.
-        </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Les {statistiques.propositions} propositions portent toutes la même date de relevé :
-          c’est celle de la passe de collecte, pas d’une vérification individuelle. Le mot employé
-          est donc « relevé le », et non « vérifié le ».{' '}
-          <Link href="/methodologie/#sources" className="lien">
-            D’où viennent les {sourcesDesPropositions.articles} articles
-          </Link>
-          .
+          Les positions sont relevées dans les programmes, sur les sites de campagne et dans la presse, puis résumées avec l’aide d’une intelligence artificielle (Claude). Chaque position garde le lien vers sa source. Le détail est dans la <Link href="/methodologie/" className="lien">méthodologie</Link>.
         </p>
       </section>
 
@@ -119,19 +101,13 @@ export default function PageAPropos() {
           Vie privée et hébergement
         </h2>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Le site est entièrement statique. Il ne dépose aucun cookie, n’utilise aucun outil de
-          mesure d’audience et ne transmet rien à personne. Le choix du thème clair ou sombre est
-          conservé dans le navigateur, sur l’appareil, et n’en sort pas.
+          Le site ne dépose aucun cookie et ne mesure pas son audience. Vos réponses au questionnaire restent dans votre navigateur et disparaissent quand vous quittez la page. Seul votre choix de thème clair ou sombre est conservé sur votre appareil.
         </p>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco,
-          CA 94107, États-Unis). Les journaux de connexion éventuels relèvent de l’hébergeur.
+          Hébergement : GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis). L’hébergeur peut tenir des journaux de connexion.
         </p>
         <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
-          Les portraits proviennent de Wikimedia Commons et sont repris avec leur auteur et leur
-          licence. Les extraits de programmes et de sites de partis sont cités à des fins
-          d’information, avec le lien vers la source. Toute demande de retrait peut passer par le
-          dépôt.
+          Les portraits viennent de Wikimedia Commons, avec leur auteur et leur licence. Pour une demande de retrait, passez par le dépôt.
         </p>
       </section>
     </div>

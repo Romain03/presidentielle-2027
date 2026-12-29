@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-29",
+    "resume": "89 propositions ajoutées · 5 candidatures ajoutées · 2 partis ajoutés · 5 documents de programme ajoutés — entrée de Teddy Riner, Augustin Billetdoux, Joël Chevé, Christian Collovati et Erwan Rohou ; Dominique de Villepin et Jean Lassalle passent à « Candidature déclarée »",
+    "fichiers": [
+      "candidats.json",
+      "documents.json",
+      "partis.json",
+      "propositions.json"
+    ],
+    "commit": "6365b7c01d"
+  },
+  {
     "date": "2026-11-07",
     "resume": "1 candidature modifiée · 1 document de programme modifié · 1 proposition modifiée — 1 position gagne une source",
     "fichiers": [

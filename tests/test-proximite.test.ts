@@ -1,127 +1,171 @@
 import { describe, expect, it } from 'vitest';
-import { candidats, propositions, questions } from '@/lib/data';
+import { candidats, questions } from '@/lib/data';
+import { enLice } from '@/lib/schemas';
 import {
-  MIN_CANDIDATS_ELIGIBLES,
   MIN_CANDIDATS_PAR_QUESTION,
   MIN_QUESTIONS_ACTIVES,
   calculerResultats,
-  etatDuTest,
-  positionsPourQuestion,
+  idsEnLice,
+  questionnaireActif,
   questionsActives,
+  questionsPourCalcul,
   toutesLesQuestions,
 } from '@/lib/test';
+import {
+  MIN_COMPARAISONS,
+  REPONSES,
+  accord,
+  agreger,
+  seuilDeClassement,
+  type QuestionCalcul,
+  type Reponses,
+} from '@/lib/test-calcul';
 
-const question = (id: string) => questions.find((q) => q.id === id)!;
+/** Six questions fictives : A et B opposés partout, C ne parle que d'une. */
+const fictives: QuestionCalcul[] = Array.from({ length: 6 }, (_, i) => ({
+  id: `q${i}`,
+  themeId: i < 2 ? 'sante' : 'logement',
+  positions: [
+    { candidatId: 'a', avis: 'favorable' as const },
+    { candidatId: 'b', avis: 'oppose' as const },
+    ...(i === 0 ? [{ candidatId: 'c', avis: 'favorable' as const }] : []),
+  ],
+}));
+const toutes = (valeur: number | null): Reponses =>
+  Object.fromEntries(fictives.map((q) => [q.id, valeur]));
 
-describe('positions déduites des indicateurs', () => {
-  it('reprend la valeur comparable annoncée par chaque candidat', () => {
-    const positions = positionsPourQuestion(question('age-depart-retraite'));
-    const parCandidat = new Map(positions.map((p) => [p.candidatId, p.valeur]));
-    expect(parCandidat.get('jean-luc-melenchon')).toBe(60);
-    expect(parCandidat.get('marine-le-pen')).toBe(62);
-    expect(parCandidat.get('bruno-retailleau')).toBe(63);
-    expect(parCandidat.get('edouard-philippe')).toBe(65);
-  });
-
-  it('écarte les candidats dont la valeur n’est pas réductible à un nombre', () => {
-    const positions = positionsPourQuestion(question('age-depart-retraite'));
-    // Gabriel Attal veut supprimer l'âge légal : rien à comparer.
-    expect(positions.some((p) => p.candidatId === 'gabriel-attal')).toBe(false);
-  });
-
-  it('ne retient qu’une position par candidat', () => {
-    for (const { positions } of toutesLesQuestions()) {
-      const ids = positions.map((p) => p.candidatId);
-      expect(new Set(ids).size).toBe(ids.length);
+describe('questions', () => {
+  it('ne pose que des questions documentées et qui départagent', () => {
+    for (const { positions } of questionsActives()) {
+      expect(positions.length).toBeGreaterThanOrEqual(MIN_CANDIDATS_PAR_QUESTION);
+      expect(positions.some((p) => p.avis === 'favorable')).toBe(true);
+      expect(positions.some((p) => p.avis === 'oppose')).toBe(true);
     }
   });
 
-  it('renvoie toujours à une proposition réelle, donc sourcée', () => {
-    const idsPropositions = new Set(propositions.map((p) => p.id));
-    for (const { positions } of toutesLesQuestions()) {
-      for (const position of positions) {
-        expect(idsPropositions.has(position.propositionId)).toBe(true);
+  it('s’allume à partir du seuil, et couvre les douze thèmes', () => {
+    expect(questionnaireActif()).toBe(questionsActives().length >= MIN_QUESTIONS_ACTIVES);
+    expect(new Set(questionsActives().map((q) => q.question.theme_id)).size).toBe(12);
+  });
+
+  it('ne cite ni candidat ni parti dans l’énoncé ou le contexte', () => {
+    for (const q of questions) {
+      for (const c of candidats) {
+        expect(`${q.intitule} ${q.contexte}`).not.toContain(c.nom);
       }
     }
   });
 
-  it('classe les positions dans l’ordre alphabétique des candidats', () => {
+  it('n’affiche que des candidats en lice, par ordre alphabétique', () => {
     const rang = new Map(candidats.map((c, i) => [c.id, i]));
     for (const { positions } of toutesLesQuestions()) {
-      const rangs = positions.map((p) => rang.get(p.candidatId)!);
+      const rangs = positions.map((p) => rang.get(p.candidat_id)!);
       expect(rangs).toEqual([...rangs].sort((a, b) => a - b));
+      for (const p of positions) {
+        expect(enLice(candidats.find((c) => c.id === p.candidat_id)!.statut)).toBe(true);
+      }
     }
   });
 });
 
-describe('seuils d’activation', () => {
-  it('n’active que les questions documentées par assez de candidats', () => {
-    for (const { positions } of questionsActives()) {
-      expect(positions.length).toBeGreaterThanOrEqual(MIN_CANDIDATS_PAR_QUESTION);
+describe('calcul', () => {
+  it('donne 100 % à des réponses identiques et 0 % à des réponses opposées', () => {
+    const { classes } = agreger(fictives, ['a', 'b'], toutes(1));
+    expect(classes).toEqual([
+      { id: 'a', score: 100, comparees: 6, rang: 1 },
+      { id: 'b', score: 0, comparees: 6, rang: 2 },
+    ]);
+  });
+
+  it('donne 100 % à chaque candidat classable dont on reprend les positions', () => {
+    for (const id of idsEnLice()) {
+      const reponses: Reponses = {};
+      for (const q of questionsPourCalcul()) {
+        const avis = q.positions.find((p) => p.candidatId === id)?.avis;
+        if (avis === 'favorable') reponses[q.id] = 1;
+        if (avis === 'oppose') reponses[q.id] = -1;
+      }
+      const resultat = calculerResultats(reponses).classes.find((c) => c.id === id);
+      if (Object.keys(reponses).length >= MIN_COMPARAISONS) expect(resultat?.score).toBe(100);
+      else expect(resultat).toBeUndefined();
     }
   });
 
-  it('reste éteint tant que les données ne suivent pas, en disant pourquoi', () => {
-    const etat = etatDuTest();
-    const assezDeQuestions = etat.questionsActives.length >= MIN_QUESTIONS_ACTIVES;
-    const assezDeCandidats = etat.candidatsEligibles.length >= MIN_CANDIDATS_ELIGIBLES;
-    expect(etat.actif).toBe(assezDeQuestions && assezDeCandidats);
-    if (!etat.actif) expect(etat.manques.length).toBeGreaterThan(0);
+  it('gradue l’accord selon l’intensité, de façon symétrique', () => {
+    expect(REPONSES.map((r) => accord(r.valeur, 'favorable'))).toEqual([1, 0.75, 0.25, 0]);
+    expect(REPONSES.map((r) => accord(r.valeur, 'oppose'))).toEqual([0, 0.25, 0.75, 1]);
   });
 
-  it('répartit toutes les questions entre actives et écartées', () => {
-    const etat = etatDuTest();
-    expect(etat.questionsActives.length + etat.questionsEcartees.length).toBe(questions.length);
+  it('ignore « sans avis »', () => {
+    const resultats = agreger(fictives, ['a'], toutes(null));
+    expect(resultats.questionsRepondues).toBe(0);
+    expect(resultats.classes).toEqual([]);
+    const cinq = agreger(fictives, ['a'], { ...toutes(1), q0: null });
+    expect(cinq.classes[0]).toMatchObject({ score: 100, comparees: 5 });
+  });
+
+  it('fait compter double un thème prioritaire', () => {
+    // D'accord avec A sur la santé (2 questions), en désaccord ailleurs (4).
+    const reponses = { ...toutes(-1), q0: 1, q1: 1 };
+    const sans = agreger(fictives, ['a'], reponses).classes[0].score;
+    const avec = agreger(fictives, ['a'], reponses, ['sante']).classes[0].score;
+    expect(sans).toBe(33);
+    expect(avec).toBe(50);
+  });
+
+  it('ne compte une position manquante ni pour ni contre', () => {
+    const trouees = fictives.map((q, i) =>
+      i === 5 ? { ...q, positions: q.positions.filter((p) => p.candidatId !== 'a') } : q,
+    );
+    expect(agreger(trouees, ['a'], toutes(1)).classes[0]).toMatchObject({
+      score: 100,
+      comparees: 5,
+    });
+  });
+
+  it('montre une position intermédiaire sans la compter', () => {
+    expect(accord(1, 'nuance')).toBeNull();
+  });
+
+  it('liste à part, sans score, un candidat trop peu documenté', () => {
+    const { classes, nonClasses } = agreger(fictives, ['a', 'b', 'c'], toutes(1));
+    expect(classes.map((c) => c.id)).not.toContain('c');
+    expect(nonClasses).toEqual([{ id: 'c', comparees: 1 }]);
+    expect(seuilDeClassement(24)).toBe(8);
+  });
+
+  it('donne le même rang aux ex æquo et garde l’ordre alphabétique', () => {
+    const reponses = { q0: 1, q1: 1, q2: 1, q3: -1, q4: -1, q5: -1 };
+    const { classes } = agreger(fictives, ['a', 'b'], reponses);
+    expect(classes.map((c) => [c.id, c.score, c.rang])).toEqual([
+      ['a', 50, 1],
+      ['b', 50, 1],
+    ]);
   });
 });
 
-describe('calcul des affinités', () => {
-  const q = 'age-depart-retraite';
-
-  it('donne 100 à qui annonce exactement la même valeur', () => {
-    const resultats = calculerResultats({ [q]: 60 });
-    const melenchon = resultats.candidats.find((c) => c.id === 'jean-luc-melenchon');
-    expect(melenchon?.score).toBe(100);
-  });
-
-  it('donne 0 à la valeur la plus éloignée de l’échelle', () => {
-    const resultats = calculerResultats({ [q]: 60 });
-    // L'échelle va de 60 à 65 ans : Édouard Philippe est à l'autre extrémité.
-    expect(resultats.candidats.find((c) => c.id === 'edouard-philippe')?.score).toBe(0);
-  });
-
-  it('décroît avec l’écart', () => {
-    const resultats = calculerResultats({ [q]: 60 });
-    const score = (id: string) => resultats.candidats.find((c) => c.id === id)!.score;
-    expect(score('jean-luc-melenchon')).toBeGreaterThan(score('marine-le-pen'));
-    expect(score('marine-le-pen')).toBeGreaterThan(score('bruno-retailleau'));
-    expect(score('bruno-retailleau')).toBeGreaterThan(score('edouard-philippe'));
-  });
-
-  it('classe du plus proche au plus éloigné', () => {
-    const scores = calculerResultats({ [q]: 65 }).candidats.map((c) => c.score);
-    expect(scores).toEqual([...scores].sort((a, b) => b - a));
-  });
-
-  it('expose le dénominateur, jamais un pourcentage seul', () => {
-    const resultats = calculerResultats({ [q]: 62 });
-    for (const affinite of resultats.candidats) {
-      expect(affinite.comparees).toBeGreaterThan(0);
-      expect(affinite.comparees).toBeLessThanOrEqual(affinite.total);
-      expect(affinite.total).toBe(resultats.questionsRepondues);
+describe('absence de biais', () => {
+  it('donne en moyenne 50 % à chaque candidat quand on répond au hasard', () => {
+    // Générateur à graine fixe : le résultat est le même à chaque exécution.
+    let graine = 2027;
+    const hasard = () => {
+      graine = (graine * 1664525 + 1013904223) >>> 0;
+      return graine / 2 ** 32;
+    };
+    const sommes = new Map<string, number>();
+    const tirages = 4000;
+    const posees = questionsPourCalcul();
+    for (let i = 0; i < tirages; i++) {
+      const reponses = Object.fromEntries(
+        posees.map((q) => [q.id, REPONSES[Math.floor(hasard() * 4)].valeur]),
+      );
+      for (const c of calculerResultats(reponses).classes) {
+        sommes.set(c.id, (sommes.get(c.id) ?? 0) + c.score);
+      }
+    }
+    expect(sommes.size).toBeGreaterThan(6);
+    for (const somme of sommes.values()) {
+      expect(Math.abs(somme / tirages - 50)).toBeLessThan(1.5);
     }
   });
-
-  it('ignore les questions sans réponse et le refus de se prononcer', () => {
-    expect(calculerResultats({}).questionsRepondues).toBe(0);
-    expect(calculerResultats({}).candidats).toEqual([]);
-    expect(calculerResultats({ [q]: null }).questionsRepondues).toBe(0);
-  });
-
-  it('ignore une réponse à une question écartée', () => {
-    const ecartee = etatDuTest().questionsEcartees[0];
-    if (!ecartee) return;
-    expect(calculerResultats({ [ecartee.question.id]: 60 }).questionsRepondues).toBe(0);
-  });
 });
-

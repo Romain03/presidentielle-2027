@@ -55,7 +55,7 @@ for (const c of candidats) {
   }
 }
 for (const p of propositions) {
-  if (!idsCandidats.has(p.candidat_id)) {
+  if (!candidats.some((c) => c.id === p.candidat_id)) {
     erreurs.push(`propositions.json → ${p.id} : candidat inconnu « ${p.candidat_id} »`);
   }
   if (!idsThemes.has(p.theme_id)) {
@@ -103,32 +103,32 @@ for (const t of themes) {
   if (nombre === 0) avertissements.push(`themes.json → ${t.id} : aucun candidat ne s'est exprimé`);
 }
 
-/* ------------------------------------------------- état du test de proximité */
+/* ------------------------------------------------------ état du questionnaire */
 
-// Mêmes seuils que lib/test.ts. Permet de suivre, à chaque exécution, ce qui
-// manque encore pour que le test s'active.
+// Mêmes règles que lib/test.ts : quatre positions, dont une pour et une contre.
 const MIN_CANDIDATS_PAR_QUESTION = 4;
 const MIN_QUESTIONS_ACTIVES = 8;
-const MIN_CANDIDATS_ELIGIBLES = 6;
 
 const couvertureTest = questionsTest.map((q) => {
-  const vus = new Set<string>();
-  for (const p of propositions) {
-    if (p.theme_id !== q.theme_id) continue;
-    for (const i of p.indicateurs) {
-      if (i.libelle === q.indicateur && i.valeur_comparable !== null) vus.add(p.candidat_id);
+  const n = (avis: string) => q.positions.filter((p: any) => p.avis === avis).length;
+  for (const p of q.positions) {
+    if (!idsCandidats.has(p.candidat_id)) {
+      erreurs.push(`questions.json → ${q.id} : candidat inconnu « ${p.candidat_id} »`);
     }
   }
-  return { id: q.id, candidats: vus, retenue: vus.size >= MIN_CANDIDATS_PAR_QUESTION };
+  if (!themes.some((t) => t.id === q.theme_id)) {
+    erreurs.push(`questions.json → ${q.id} : thème inconnu « ${q.theme_id} »`);
+  }
+  const [pour, nuance, contre] = [n('favorable'), n('nuance'), n('oppose')];
+  return {
+    id: q.id,
+    pour,
+    nuance,
+    contre,
+    retenue: q.positions.length >= MIN_CANDIDATS_PAR_QUESTION && pour > 0 && contre > 0,
+  };
 });
-
 const retenues = couvertureTest.filter((c) => c.retenue);
-const requises = Math.max(1, Math.ceil(retenues.length * 0.5));
-const eligibles = candidats.filter(
-  (c) => retenues.length > 0 && retenues.filter((q) => q.candidats.has(c.id)).length >= requises,
-);
-const testActif =
-  retenues.length >= MIN_QUESTIONS_ACTIVES && eligibles.length >= MIN_CANDIDATS_ELIGIBLES;
 
 /* ------------------------------------------------------------------- rapport */
 
@@ -143,11 +143,11 @@ console.log(
 console.log('');
 
 console.log(
-  `  Test de proximité : ${testActif ? 'ACTIF' : 'éteint'} - ${retenues.length}/${MIN_QUESTIONS_ACTIVES} questions retenues, ${eligibles.length}/${MIN_CANDIDATS_ELIGIBLES} candidats classables`,
+  `  Questionnaire : ${retenues.length >= MIN_QUESTIONS_ACTIVES ? 'ACTIF' : 'éteint'} - ${retenues.length} questions retenues sur ${couvertureTest.length}`,
 );
-for (const c of couvertureTest.sort((a, b) => b.candidats.size - a.candidats.size)) {
+for (const c of couvertureTest) {
   console.log(
-    `     ${c.retenue ? 'retenue ' : 'écartée '} ${String(c.candidats.size).padStart(2)} candidats  ${c.id}`,
+    `     ${c.retenue ? 'retenue ' : 'écartée '} ${c.pour} pour, ${c.contre} contre, ${c.nuance} entre les deux  ${c.id}`,
   );
 }
 console.log('');

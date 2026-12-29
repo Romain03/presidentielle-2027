@@ -191,6 +191,141 @@
       0 4px 14px --alpha(#000 / 45%);
   }
 
+  /* ---------------------------------------------- boutons, choix et notes */
+
+  .bouton {
+    display: inline-flex;
+    min-height: 3rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.625rem;
+    border: 1px solid var(--color-stone-900);
+    background-color: var(--color-stone-900);
+    padding: 0.625rem 1.375rem;
+    font-weight: 600;
+    color: var(--color-creme);
+    cursor: pointer;
+    transition: background-color 150ms ease;
+  }
+
+  .bouton:hover {
+    background-color: var(--color-stone-700);
+  }
+
+  .bouton-secondaire {
+    background-color: transparent;
+    color: inherit;
+  }
+
+  .bouton-secondaire:hover {
+    background-color: --alpha(var(--color-stone-900) / 7%);
+  }
+
+  [data-theme='sombre'] .bouton {
+    border-color: var(--color-stone-100);
+    background-color: var(--color-stone-100);
+    color: var(--color-nuit);
+  }
+
+  [data-theme='sombre'] .bouton:hover {
+    background-color: var(--color-stone-300);
+  }
+
+  [data-theme='sombre'] .bouton-secondaire {
+    background-color: transparent;
+    color: inherit;
+  }
+
+  [data-theme='sombre'] .bouton-secondaire:hover {
+    background-color: --alpha(#fff / 10%);
+  }
+
+  /* Réponse du questionnaire. L'état choisi s'inverse et porte une coche. */
+  .choix {
+    display: flex;
+    min-height: 3.25rem;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    border-radius: 0.625rem;
+    border: 1px solid --alpha(var(--color-stone-900) / 50%);
+    background-color: #fff;
+    padding: 0.75rem 1.125rem;
+    text-align: left;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 120ms ease;
+  }
+
+  .choix-discret {
+    border-style: dashed;
+    background-color: transparent;
+    font-weight: 400;
+  }
+
+  @media (hover: hover) {
+    .choix:hover {
+      background-color: var(--color-creme-ombre);
+    }
+  }
+
+  .choix[aria-pressed='true'] {
+    border-style: solid;
+    border-color: var(--color-stone-900);
+    background-color: var(--color-stone-900);
+    color: var(--color-creme);
+  }
+
+  .choix[aria-pressed='true']::after {
+    content: '✓' / '';
+  }
+
+  [data-theme='sombre'] .choix {
+    border-color: #a08f78;
+    background-color: var(--color-nuit-clair);
+  }
+
+  [data-theme='sombre'] .choix-discret {
+    background-color: transparent;
+  }
+
+  @media (hover: hover) {
+    [data-theme='sombre'] .choix:hover {
+      background-color: #40382d;
+    }
+  }
+
+  [data-theme='sombre'] .choix[aria-pressed='true'] {
+    border-color: var(--color-stone-100);
+    background-color: var(--color-stone-100);
+    color: var(--color-nuit);
+  }
+
+  /* Précision ou mise en garde : même encadré partout, sans couleur. */
+  .note {
+    border-left: 3px solid --alpha(var(--color-stone-900) / 35%);
+    background-color: var(--color-creme-ombre);
+    padding: 0.875rem 1.125rem;
+  }
+
+  [data-theme='sombre'] .note {
+    border-left-color: var(--color-stone-400);
+    background-color: var(--color-nuit-clair);
+  }
+
+  .signe-avis {
+    display: inline-grid;
+    place-items: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 999px;
+    border: 1.5px solid currentColor;
+    font-family: var(--font-sans);
+    font-size: 1.125rem;
+    line-height: 1;
+  }
+
   /* ---------------------------------------------------------------- liens */
 
   .lien {

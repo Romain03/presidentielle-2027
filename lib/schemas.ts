@@ -432,41 +432,48 @@ export type Proposition = z.infer<typeof Proposition>;
 /* ----------------------------------------------------- questions du test */
 
 /**
- * Question du test de proximité.
+ * Question du questionnaire et de la vue « Pour ou contre ».
  *
- * Une question n'est jamais inventée : elle porte sur un indicateur chiffré
- * que des candidats ont eux-mêmes énoncé. Leur position est donc déduite de
- * leurs propres déclarations, sans qu'on ait à interpréter s'ils seraient
- * « pour » ou « contre » une formulation abstraite.
+ * Chaque question porte sur une mesure concrète (« Faut-il… ? »). La position
+ * d'un candidat n'est jamais déduite de son parti ni de sa réputation : elle
+ * exige un extrait recopié mot pour mot et la source où il se trouve. Un
+ * candidat absent de `positions` est « non communiqué ».
  */
-export const DIMENSIONS = ['economique', 'societal'] as const;
-export const Dimension = z.enum(DIMENSIONS);
-export type Dimension = z.infer<typeof Dimension>;
+export const AVIS = ['favorable', 'nuance', 'oppose'] as const;
+export const Avis = z.enum(AVIS);
+export type Avis = z.infer<typeof Avis>;
 
-export const LIBELLES_DIMENSION: Record<Dimension, string> = {
-  economique: 'Économie',
-  societal: 'Société',
+export const LIBELLES_AVIS: Record<Avis, string> = {
+  favorable: 'Pour',
+  nuance: 'Position intermédiaire',
+  oppose: 'Contre',
 };
+
+export const PositionQuestion = z
+  .object({
+    candidat_id: Slug,
+    avis: Avis,
+    /** Extrait recopié mot pour mot de la source. */
+    extrait: z.string().min(5).max(240),
+    source: Source,
+  })
+  .strict();
+
+export type PositionQuestion = z.infer<typeof PositionQuestion>;
 
 export const Question = z
   .object({
     id: Slug,
     theme_id: Slug,
-    dimension: Dimension,
-    intitule: z.string().min(10),
-    precision: z.string().min(10).nullable(),
-    /** Libellé exact de l'indicateur dont les positions sont déduites. */
-    indicateur: z.string().min(2),
-    unite: z.string().nullable(),
-    /** Réponses proposées, de la plus basse à la plus haute. */
-    options: z
-      .array(z.object({ valeur: z.number(), libelle: z.string().min(1) }).strict())
-      .min(2),
+    intitule: z.string().min(10).max(140).endsWith('?'),
+    /** Une ou deux phrases de contexte, neutres, sans nom de candidat. */
+    contexte: z.string().min(10).max(260),
+    positions: z.array(PositionQuestion).min(1),
   })
   .strict()
   .refine(
-    (q) => q.options.every((o, i) => i === 0 || o.valeur > q.options[i - 1].valeur),
-    'Les options doivent être strictement croissantes',
+    (q) => new Set(q.positions.map((p) => p.candidat_id)).size === q.positions.length,
+    'Un candidat ne peut avoir qu’une position par question',
   );
 
 export type Question = z.infer<typeof Question>;

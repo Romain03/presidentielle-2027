@@ -1,151 +1,1964 @@
 [
   {
-    "id": "age-depart-retraite",
+    "id": "retraite-62-ans",
     "theme_id": "retraites",
-    "dimension": "economique",
-    "intitule": "À quel âge faut-il pouvoir partir à la retraite ?",
-    "precision": "Âge légal de départ, hors départs anticipés pour carrière longue ou pénibilité.",
-    "indicateur": "Âge légal de départ",
-    "unite": "ans",
-    "options": [
+    "intitule": "Faut-il ramener l’âge légal de la retraite à 62 ans ou moins ?",
+    "contexte": "L’âge légal est aujourd’hui de 62 ans et 9 mois pour la plupart des salariés, après la suspension de la réforme de 2023.",
+    "positions": [
       {
-        "valeur": 60,
-        "libelle": "60 ans"
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "Nous avons l’ambition de revenir à la retraite à 60 ans avec 40 annuités",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+          "titre": "Les accords de coalition",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 62,
-        "libelle": "62 ans"
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "Retraite à 60 ans",
+        "source": {
+          "url": "https://www.fabienroussel2027.fr/",
+          "titre": "Fabien Roussel 2027 - accueil",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 63,
-        "libelle": "63 ans"
+        "candidat_id": "marine-le-pen",
+        "avis": "favorable",
+        "extrait": "le retour à un âge légal à 62 ans",
+        "source": {
+          "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
+          "titre": "Présidentielle: que proposent les candidats à l'Élysée sur les retraites?",
+          "type": "article-de-presse",
+          "date": "2026-09-16"
+        }
       },
       {
-        "valeur": 65,
-        "libelle": "65 ans"
+        "candidat_id": "raphael-glucksmann",
+        "avis": "favorable",
+        "extrait": "S’il a plusieurs fois fait le vœux de ramener l'âge légal à 62 ans",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-26/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-jean-luc",
+          "titre": "Présidentielle 2027 : quelles sont les 5 principales différences entre Jean-Luc Mélenchon et Raphaël Glusckmann ?",
+          "type": "article-de-presse",
+          "date": "2026-12-26"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "Départ à 65 ans, 45 ans de cotisation",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme",
+          "titre": "Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "Il souhaite instaurer un âge de départ minimal à 63 ans",
+        "source": {
+          "url": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65",
+          "titre": "Retraites : Bruno Retailleau veut un âge minimal de départ à 63 ans et un taux plein à 65 ans",
+          "type": "article-de-presse",
+          "date": "2026-09-23"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "oppose",
+        "extrait": "L'âge de départ à la retraite restera au niveau actuel de 62 ans et 9 mois.",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "titre": "Économie et finances - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "oppose",
+        "extrait": "propose de repousser l'âge légal de départ à la retraite à \"64 voire 65 ans\"",
+        "source": {
+          "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
+          "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ?",
+          "type": "article-de-presse",
+          "date": "2026-09-30"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "la norme de l’âge légal de 65 ans est un impératif national urgent",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+          "titre": "L'ambition française : le programme | Nouvelle Énergie",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
   {
-    "id": "duree-cotisation",
+    "id": "capitalisation",
     "theme_id": "retraites",
-    "dimension": "economique",
-    "intitule": "Combien d'années faut-il cotiser pour une retraite complète ?",
-    "precision": null,
-    "indicateur": "Durée de cotisation annoncée",
-    "unite": "annuités",
-    "options": [
+    "intitule": "Faut-il ajouter une part de capitalisation au système de retraite ?",
+    "contexte": "Aujourd’hui, les cotisations des actifs paient les pensions des retraités : c’est la répartition. Avec la capitalisation, une partie de l’argent est placée pour financer les pensions futures.",
+    "positions": [
       {
-        "valeur": 40,
-        "libelle": "40 annuités"
+        "candidat_id": "edouard-philippe",
+        "avis": "favorable",
+        "extrait": "Capitalisation collective pour tous",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme",
+          "titre": "Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 43,
-        "libelle": "43 annuités"
+        "candidat_id": "david-lisnard",
+        "avis": "favorable",
+        "extrait": "Un étage de capitalisation \"obligatoire et individuel, adossé à la croissance\"",
+        "source": {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
+          "type": "article-de-presse",
+          "date": "2026-12-14"
+        }
       },
       {
-        "valeur": 45,
-        "libelle": "45 annuités"
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "l'introduction d'une part de capitalisation \"pour les jeunes\"",
+        "source": {
+          "url": "https://lcp.fr/actualites/retraites-bruno-retailleau-veut-un-age-minimal-de-depart-a-63-ans-et-un-taux-plein-a-65",
+          "titre": "Retraites : Bruno Retailleau veut un âge minimal de départ à 63 ans et un taux plein à 65 ans",
+          "type": "article-de-presse",
+          "date": "2026-09-23"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "ajouter un pilier de capitalisation à notre système",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/mille-euros-par-nouveau-ne",
+          "titre": "1 000 € à la naissance : l'épargne retraite dès 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "favorable",
+        "extrait": "une retraite par capitalisation publique à rendement fixe",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+          "titre": "La démocratie du travail — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "tout en jugeant la capitalisation « un piège »",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+          "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur",
+          "type": "article-de-presse",
+          "date": "2026-11-16"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "un socle de retraite par capitalisation, qui viendrait en complément de la retraite par répartition",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "titre": "Économie et finances - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "favorable",
+        "extrait": "On va progressivement mettre de la capitalisation et on va progressivement sortir de la répartition",
+        "source": {
+          "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
+          "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ?",
+          "type": "article-de-presse",
+          "date": "2026-09-30"
+        }
       }
     ]
   },
   {
-    "id": "depart-anticipe-penibilite",
-    "theme_id": "retraites",
-    "dimension": "economique",
-    "intitule": "À partir de quel âge autoriser un départ anticipé pour les métiers pénibles ?",
-    "precision": null,
-    "indicateur": "Départ anticipé possible dès",
-    "unite": "ans",
-    "options": [
+    "id": "droit-du-sol",
+    "theme_id": "immigration",
+    "intitule": "Faut-il supprimer le droit du sol ?",
+    "contexte": "Un enfant né en France de parents étrangers peut devenir français à sa majorité, ou avant, s’il a vécu assez longtemps dans le pays.",
+    "positions": [
       {
-        "valeur": 55,
-        "libelle": "55 ans"
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Supprimer le droit du sol via un référendum",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "titre": "Immigration et assimilation - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 57,
-        "libelle": "57 ans"
+        "candidat_id": "marine-le-pen",
+        "avis": "favorable",
+        "extrait": "la \"priorité nationale\" et la fin du droit du sol",
+        "source": {
+          "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
+          "titre": "Le Pen toujours pour le \"référendum d'initiative populaire\", mais à partir de 2 millions de signatures | La Gazette France",
+          "type": "article-de-presse",
+          "date": "2026-12-09"
+        }
       },
       {
-        "valeur": 60,
-        "libelle": "60 ans"
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "des candidats comme Marine Le Pen ou Bruno Retailleau veulent abroger le droit du sol",
+        "source": {
+          "url": "https://la1ere.franceinfo.fr/presidentielle-2027-ce-que-l-on-sait-des-promesses-des-candidats-pour-les-outre-mer-1762205.html",
+          "titre": "INFOGRAPHIE. Présidentielle 2027 : ce que l'on sait des promesses des candidats pour les Outre-mer - Outre-mer La 1ère",
+          "type": "article-de-presse",
+          "date": "2026-11-28"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "nuance",
+        "extrait": "Mettre fin à l’automaticité du droit du sol",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+          "titre": "Immigration : le programme pour 2027 | Nouvelle Énergie",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "Sans revenir sur le droit du sol",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/immigration",
+          "titre": "Immigration — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "rétablirons le droit du sol",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+          "titre": "Les accords de coalition",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
   {
-    "id": "capital-naissance",
-    "theme_id": "retraites",
-    "dimension": "economique",
-    "intitule": "Quel capital l'État doit-il placer à la naissance de chaque Français pour sa retraite ?",
-    "precision": "Somme versée dans un fonds public, accessible à l'âge de la retraite.",
-    "indicateur": "Versement public à la naissance",
-    "unite": "euros",
-    "options": [
+    "id": "regularisation",
+    "theme_id": "immigration",
+    "intitule": "Faut-il régulariser largement les travailleurs sans papiers ?",
+    "contexte": "Régulariser, c’est accorder un titre de séjour à une personne étrangère qui vit et travaille en France sans autorisation.",
+    "positions": [
       {
-        "valeur": 0,
-        "libelle": "Aucun versement"
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "Régulariser les travailleurs, étudiants, parents d’enfants scolarisés sans papiers",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+          "titre": "L'Avenir en commun - Chapitre 3 : Les nouvelles coopérations de la diplomatie altermondialiste",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 1000,
-        "libelle": "1 000 euros"
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "oppose",
+        "extrait": "supprimer la régularisation pour les étrangers en situation irrégulière",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "titre": "Immigration et assimilation - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 10000,
-        "libelle": "10 000 euros"
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "Pas de régularisation massive",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/immigration",
+          "titre": "Immigration — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "oppose",
+        "extrait": "Aucune régularisation massive",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/immigration-systeme-a-points",
+          "titre": "Immigration à points : critères et quotas | Gabriel Attal 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
   {
-    "id": "eleves-par-classe",
+    "id": "aide-medicale-etat",
+    "theme_id": "sante",
+    "intitule": "Faut-il supprimer l’aide médicale d’État (AME) ?",
+    "contexte": "L’AME prend en charge les soins des étrangers sans papiers qui vivent en France depuis plus de trois mois et ont de faibles ressources.",
+    "positions": [
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Supprimer l’Aide Médicale d’État (AME)",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "titre": "Immigration et assimilation - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "favorable",
+        "extrait": "Supprimer l’Aide Médicale d’État (AME) et la remplacer par une aide d’urgence",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+          "titre": "Immigration : le programme pour 2027 | Nouvelle Énergie",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "favorable",
+        "extrait": "Supprimer l’AME qui soigne les clandestins avec votre argent",
+        "source": {
+          "url": "https://www.ericzemmour.fr/",
+          "titre": "Éric Zemmour : notre avenir sera français",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "Intégrer l’aide médicale d’État (AME) au régime général de la Sécurité sociale",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+          "titre": "L'Avenir en commun - Chapitre 1 : À chacun selon ses besoins",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aide-a-mourir",
+    "theme_id": "sante",
+    "intitule": "Faut-il conserver la loi qui autorise l’aide à mourir ?",
+    "contexte": "Adoptée définitivement le 15 juillet 2026, elle permet à des malades incurables, sous conditions, de demander une aide pour mettre fin à leur vie.",
+    "positions": [
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "Ajouter dans la Constitution le droit de mourir dans la dignité",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+          "titre": "L'Avenir en commun - Chapitre 2 : Une République de l’égalité réelle et des droits nouveaux",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "oppose",
+        "extrait": "Nous sommes opposés à la légalisation de l’euthanasie et du suicide assisté, qui sera abolie",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/sante/",
+          "titre": "Santé - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "nuance",
+        "extrait": "Marine Le Pen ne prévoit pas de revenir sur la loi votée",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html",
+          "titre": "Présidentielle 2027 : les candidats hostiles à la loi sur la fin de vie vont-ils promettre de l'abroger ?",
+          "type": "article-de-presse",
+          "date": "2026-07-17"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "oppose",
+        "extrait": "J'abrogerai cette loi",
+        "source": {
+          "url": "https://www.franceinfo.fr/societe/euthanasie/presidentielle-2027-les-candidats-hostiles-a-la-loi-sur-la-fin-de-vie-vont-ils-promettre-de-l-abroger_8108582.html",
+          "titre": "Présidentielle 2027 : les candidats hostiles à la loi sur la fin de vie vont-ils promettre de l'abroger ?",
+          "type": "article-de-presse",
+          "date": "2026-07-17"
+        }
+      }
+    ]
+  },
+  {
+    "id": "impot-fortune",
+    "theme_id": "fiscalite",
+    "intitule": "Faut-il rétablir un impôt sur l’ensemble de la fortune (ISF) ?",
+    "contexte": "Depuis 2018, l’impôt sur la fortune ne porte plus que sur les biens immobiliers.",
+    "positions": [
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "le retour et le renforcement de l’ISF transformé en ISF climatique",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+          "titre": "Les accords de coalition",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "favorable",
+        "extrait": "En rétablissant l’Impôt sur la Fortune",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+          "titre": "Et si on se disait tout ? — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "le remplacement de l’IFI par un ISF renforcé",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "nuance",
+        "extrait": "remplacer l’impôt sur la fortune immobilière (IFI) par un impôt sur la fortune financière",
+        "source": {
+          "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+          "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "oppose",
+        "extrait": "la fin des droits de succession et de l’impôt sur la fortune",
+        "source": {
+          "url": "https://www.ericzemmour.fr/",
+          "titre": "Éric Zemmour : notre avenir sera français",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "défend la suppression de l’IFI",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "oppose",
+        "extrait": "Gabriel Attal s'engage à n'augmenter aucun impôt pendant le quinquennat",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+          "titre": "Zéro hausse d'impôts pendant 5 ans | Gabriel Attal 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "Ne créer aucun nouvel impôt pendant cinq ans",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "titre": "Finances publiques — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "gros-heritages",
+    "theme_id": "fiscalite",
+    "intitule": "Faut-il taxer davantage les très gros héritages ?",
+    "contexte": "Entre un parent et son enfant, l’impôt ne s’applique aujourd’hui qu’au-delà de 100 000 euros, avec des taux de 5 à 45 %.",
+    "positions": [
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "créer un héritage maximal de 12 millions d’euros",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+          "titre": "L'Avenir en commun - Chapitre 2 : Partager les richesses",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "favorable",
+        "extrait": "il voulait \"taxer les méga-héritages\"",
+        "source": {
+          "url": "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election",
+          "titre": "Héritages et droits de succession: que proposent les candidats à l'élection présidentielle?",
+          "type": "article-de-presse",
+          "date": "2026-08-27"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "favorable",
+        "extrait": "l’ancien Premier ministre veut instaurer une forte progressivité, avec des taux de 50 à 60 %",
+        "source": {
+          "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+          "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "oppose",
+        "extrait": "prône la suppression pure et simple des droits de succession des parents aux enfants",
+        "source": {
+          "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+          "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "vouloir supprimer ces droits en ligne directe",
+        "source": {
+          "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+          "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "oppose",
+        "extrait": "s’engage à n’augmenter aucun impôt pendant son mandat, y compris sur l’héritage",
+        "source": {
+          "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+          "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "s'est lui aussi dit \"en désaccord frontal\" avec ces propositions",
+        "source": {
+          "url": "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election",
+          "titre": "Héritages et droits de succession: que proposent les candidats à l'élection présidentielle?",
+          "type": "article-de-presse",
+          "date": "2026-08-27"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "Je ne serai pas le président qui augmentera les droits de succession mais celui qui les baissera",
+        "source": {
+          "url": "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election",
+          "titre": "Héritages et droits de succession: que proposent les candidats à l'élection présidentielle?",
+          "type": "article-de-presse",
+          "date": "2026-08-27"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "Marine Le Pen entend alléger la fiscalité des donations et des successions",
+        "source": {
+          "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+          "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-21"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "oppose",
+        "extrait": "Supprimer les droits de succession sur la résidence principale",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "titre": "Économie et finances - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "smic",
+    "theme_id": "pouvoir-d-achat",
+    "intitule": "Faut-il augmenter le SMIC plus vite que les prix ?",
+    "contexte": "Le SMIC suit déjà la hausse des prix. L’État peut décider d’aller au-delà : on parle alors de « coup de pouce ».",
+    "positions": [
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "Nous augmenterons le SMIC à 1700 euros net",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+          "titre": "Les accords de coalition",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "favorable",
+        "extrait": "Raphaël Glucksmann promet lui aussi une revalorisation du SMIC à 1 700 euros net par mois",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+          "titre": "Présidentielle : que proposent les candidats pour augmenter les salaires ?",
+          "type": "article-de-presse",
+          "date": "2026-10-30"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "SMIC à 2 200 € brut par mois",
+        "source": {
+          "url": "https://www.fabienroussel2027.fr/",
+          "titre": "Fabien Roussel 2027 - accueil",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nathalie-arthaud",
+        "avis": "favorable",
+        "extrait": "plaidé pour un Smic à 2.200 euros net",
+        "source": {
+          "url": "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo",
+          "titre": "\"Plus Léon Trotski que Léon XIV\": premier meeting de campagne pour Arthaud et LO | La Gazette France",
+          "type": "article-de-presse",
+          "date": "2026-09-26"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Augmenter le SMIC à 1600 euros net",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "titre": "Économie et finances - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "Marine Le Pen n’a jamais été favorable à une augmentation du SMIC",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+          "titre": "Présidentielle : que proposent les candidats pour augmenter les salaires ?",
+          "type": "article-de-presse",
+          "date": "2026-10-30"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nouveaux-reacteurs",
+    "theme_id": "ecologie",
+    "intitule": "Faut-il construire de nouveaux réacteurs nucléaires ?",
+    "contexte": "La France compte 57 réacteurs, qui produisent plus des deux tiers de son électricité. Six nouveaux sont prévus, huit autres sont en discussion.",
+    "positions": [
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "Bruno Retailleau souhaite également construire de nouveaux réacteurs",
+        "source": {
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+          "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+          "type": "article-de-presse",
+          "date": "2026-12-08"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "avec la construction de 20 EPR2 et de 12 petits réacteurs",
+        "source": {
+          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+          "titre": "Fabien Roussel 2027 - les 20 mesures",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "favorable",
+        "extrait": "construction d’EPR de nouvelle génération",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+          "titre": "Le renouveau civique : le programme | Nouvelle Énergie",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "favorable",
+        "extrait": "Investir massivement dans le nucléaire",
+        "source": {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "nuance",
+        "extrait": "On va pérenniser cette filière qui est clé pour la souveraineté française, mais on ne va pas faire n'importe quoi",
+        "source": {
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+          "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+          "type": "article-de-presse",
+          "date": "2026-12-08"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "arrêter le programme de nouveau nucléaire (EPR2)",
+        "source": {
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+          "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+          "type": "article-de-presse",
+          "date": "2026-12-08"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "favorable",
+        "extrait": "avec le lancement de 8 réacteurs EPR",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "titre": "Énergie — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "Gabriel Attal veut confirmer la commande des 14 EPR",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+          "titre": "Indépendance énergétique : plan Messmer II | Gabriel Attal 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "nuance",
+        "extrait": "Il faudra poursuivre le programme des six EPR2 mais prendre en compte l’ensemble des coûts et options",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+          "titre": "Et si on se disait tout ? — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Les programmes de construction des EPR2 et de déploiement des petits réacteurs modulaires français pour remplacer nos centrales en fin de vie seront accélérés",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "titre": "Économie et finances - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "renouvelables",
+    "theme_id": "ecologie",
+    "intitule": "Faut-il accélérer le développement des énergies renouvelables, comme l’éolien et le solaire ?",
+    "contexte": "Ces installations bénéficient d’aides publiques. Leur place à côté du nucléaire est discutée.",
+    "positions": [
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "nous devons atteindre 100% d'énergies renouvelables",
+        "source": {
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+          "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+          "type": "article-de-presse",
+          "date": "2026-12-08"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "L'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/plan-messmer-2",
+          "titre": "Indépendance énergétique : plan Messmer II | Gabriel Attal 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "favorable",
+        "extrait": "Édouard Philippe veut développer les énergies renouvelables aux côtés du nucléaire",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/energie",
+          "titre": "Énergie — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "favorable",
+        "extrait": "plus que doubler la production d'énergie renouvelable d'ici 2035",
+        "source": {
+          "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+          "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+          "type": "article-de-presse",
+          "date": "2026-12-08"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "en s'appuyant autant sur les énergies renouvelables que sur le nucléaire",
+        "source": {
+          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+          "titre": "Fabien Roussel 2027 - les 20 mesures",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "favorable",
+        "extrait": "C’est nucléaire et renouvelable contre les énergies fossiles",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+          "titre": "Et si on se disait tout ? — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "oppose",
+        "extrait": "L'arrêt des subventions aux éoliennes et aux panneaux solaires",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "titre": "Économie et finances - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "pour le photovoltaïque et l’éolien en France métropolitaine",
+        "source": {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+          "titre": "Baisser la facture d'électricité des Français",
+          "type": "programme-officiel",
+          "date": "2026-05-06"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "nuance",
+        "extrait": "en faisant rentrer ces projets dans le droit commun",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+          "titre": "Le renouveau civique : le programme | Nouvelle Énergie",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "Supprimer les subventions des énergies renouvelables",
+        "source": {
+          "url": "https://vert.eco/chaleurs-actuelles/marine-le-pen-presente-le-contre-budget-du-rn-pour-2027-une-attaque-contre-les-renouvelables-et-les-agences-environnementales/",
+          "titre": "Marine Le Pen présente le «contre-budget» du RN pour 2027, une attaque contre les renouvelables et les agences environnementales — Vert",
+          "type": "article-de-presse",
+          "date": "2026-10-07"
+        }
+      }
+    ]
+  },
+  {
+    "id": "pouvoirs-ue",
+    "theme_id": "europe",
+    "intitule": "Faut-il donner davantage de pouvoirs à l’Union européenne ?",
+    "contexte": "Certaines décisions se prennent déjà en commun ; d’autres, comme les impôts ou l’armée, restent surtout nationales.",
+    "positions": [
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "favorable",
+        "extrait": "Raphaël Glucksmann plaide pour des réformes institutionnelles afin d'approfondir l’intégration européenne",
+        "source": {
+          "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/",
+          "titre": "Programmes de la présidentielle 2027 : l'Europe puissante de Raphaël Glucksmann",
+          "type": "article-de-presse",
+          "date": "2026-12-08"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "un saut fédéral économique, technologique et écologique",
+        "source": {
+          "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+          "titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal",
+          "type": "article-de-presse",
+          "date": "2026-12-16"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "redonner davantage de pouvoir aux États membres",
+        "source": {
+          "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+          "titre": "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen",
+          "type": "article-de-presse",
+          "date": "2026-12-17"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "les États retrouveraient davantage de marges de manœuvre",
+        "source": {
+          "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+          "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+          "type": "article-de-presse",
+          "date": "2026-12-04"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "il souhaite redonner aux États membres une place centrale dans la construction européenne",
+        "source": {
+          "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+          "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
+          "type": "article-de-presse",
+          "date": "2026-12-14"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "oppose",
+        "extrait": "Nous rétablirons la primauté du droit national sur le droit européen",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+          "titre": "Affaires européennes - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "oppose",
+        "extrait": "en quittant toutes les instances supranationales",
+        "source": {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "candidat_id": "francois-asselineau",
+        "avis": "oppose",
+        "extrait": "Libérons-nous de l'UE, de l'€, de l'OTAN",
+        "source": {
+          "url": "https://upr.fr/",
+          "titre": "Union Populaire Républicaine",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "otan",
+    "theme_id": "defense",
+    "intitule": "La France doit-elle quitter l’OTAN ?",
+    "contexte": "Cette alliance militaire réunit les États-Unis, le Canada et la plupart des pays européens. Ses membres s’engagent à se défendre mutuellement.",
+    "positions": [
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "Favorable au maintien de l'Otan",
+        "source": {
+          "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+          "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
+          "type": "article-de-presse",
+          "date": "2026-12-14"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "Nous devrions rester dans l’OTAN (traduit de l’anglais)",
+        "source": {
+          "url": "https://www.tbsnews.net/worldbiz/europe/le-pen-says-france-should-quit-nato-command-structure-1446331",
+          "titre": "Le Pen says France should quit NATO command structure | The Business Standard",
+          "type": "article-de-presse",
+          "date": "2026-05-23"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "oppose",
+        "extrait": "un pilier de défense européen, membre immédiat de l’Alliance",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+          "titre": "Retrouvons notre levier d’Archimède européen ! — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "se retirer immédiatement du commandement intégré de l'Otan, puis progressivement de l'Alliance atlantique",
+        "source": {
+          "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/",
+          "titre": "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon",
+          "type": "article-de-presse",
+          "date": "2026-12-14"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "Sortie de l'OTAN",
+        "source": {
+          "url": "https://www.fabienroussel2027.fr/",
+          "titre": "Fabien Roussel 2027 - accueil",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "favorable",
+        "extrait": "Quitter l’OTAN",
+        "source": {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
+        }
+      },
+      {
+        "candidat_id": "francois-asselineau",
+        "avis": "favorable",
+        "extrait": "Libérons-nous de l'UE, de l'€, de l'OTAN",
+        "source": {
+          "url": "https://upr.fr/",
+          "titre": "Union Populaire Républicaine",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "nuance",
+        "extrait": "Sortir du commandement militaire intégré de l’OTAN",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+          "titre": "Affaires étrangères - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "aide-ukraine",
+    "theme_id": "defense",
+    "intitule": "Faut-il arrêter l’aide de la France à l’Ukraine ?",
+    "contexte": "Depuis l’invasion russe de 2022, la France fournit du matériel militaire, des formations et de l’argent.",
+    "positions": [
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "Soutenir pleinement l’Ukraine",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/defense",
+          "titre": "Défense — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "oppose",
+        "extrait": "d’inscrire dans la durée l’aide financière et militaire à Kiev",
+        "source": {
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-23"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "oppose",
+        "extrait": "Soutenir l’Ukraine, c’est investir pour la France",
+        "source": {
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-23"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "oppose",
+        "extrait": "Raphaël Glucksmann plaide lui aussi pour la saisie des avoirs russes gelés au bénéfice de l’Ukraine",
+        "source": {
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-23"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "vouloir maintenir l’aide à son niveau actuel",
+        "source": {
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-23"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "David Lisnard se dit \"intransigeant dans le soutien à l’Ukraine\"",
+        "source": {
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-23"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "Tant que cette guerre d’agression ne s’arrêtera pas, la France continuera de soutenir l’Ukraine",
+        "source": {
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-23"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "nuance",
+        "extrait": "l’Ukraine, ce n’est pas la guerre de la France",
+        "source": {
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-23"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "favorable",
+        "extrait": "Marine Le Pen veut mettre un coup d'arrêt à l’aide à l’Ukraine, sauf exception ponctuelle",
+        "source": {
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-12-23"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Mettre fin aux aides à l'Ukraine",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "titre": "Économie et finances - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "florian-philippot",
+        "avis": "favorable",
+        "extrait": "Cesser d'entretenir la guerre en Ukraine.",
+        "source": {
+          "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+          "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+          "type": "programme-officiel",
+          "date": "2026-09-24"
+        }
+      }
+    ]
+  },
+  {
+    "id": "budget-defense",
+    "theme_id": "defense",
+    "intitule": "Faut-il augmenter le budget de la défense ?",
+    "contexte": "La loi en vigueur prévoit déjà une hausse. Le débat porte sur son ampleur et sur ce qu’elle coûte aux autres dépenses.",
+    "positions": [
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "Porter le budget de la défense à 3 % du PIB d'ici 2032 puis à 3,5 % en 2035",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+          "titre": "Budget défense : 3 % du PIB en 2032 | Gabriel Attal 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "favorable",
+        "extrait": "visant les 3,5 % du PIB consacrés à la défense",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+          "titre": "La République courageuse — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "nous nous engageons à augmenter notre budget de défense",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/defense/",
+          "titre": "Défense nationale - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "oppose",
+        "extrait": "Fabien Roussel propose de geler les budgets militaires",
+        "source": {
+          "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+          "titre": "Fabien Roussel 2027 - les 20 mesures",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "parcoursup",
     "theme_id": "education",
-    "dimension": "societal",
-    "intitule": "Combien d'élèves par classe viser à l'école primaire ?",
-    "precision": "Effectif moyen visé en fin de quinquennat.",
-    "indicateur": "Élèves par classe visés",
-    "unite": "élèves",
-    "options": [
+    "intitule": "Faut-il conserver Parcoursup ?",
+    "contexte": "Depuis 2018, les lycéens passent par cette plateforme pour demander une place dans l’enseignement supérieur.",
+    "positions": [
       {
-        "valeur": 12,
-        "libelle": "12 élèves"
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "Nous abrogerons Parcoursup et Mon Master",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+          "titre": "Les accords de coalition",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 19,
-        "libelle": "19 élèves"
+        "candidat_id": "fabien-roussel",
+        "avis": "oppose",
+        "extrait": "Abrogation de Parcoursup et MonMaster",
+        "source": {
+          "url": "https://www.fabienroussel2027.fr/",
+          "titre": "Fabien Roussel 2027 - accueil",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 22,
-        "libelle": "22 élèves"
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "Il faut supprimer Parcoursup",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-11-16/presidentielle-2027-suppression-de-parcoursup-bac-en-mai-quelles-sont-les",
+          "titre": "Présidentielle 2027 : suppression de Parcoursup, bac en mai... Quelles sont les propositions de Marine Le Pen pour répondre à la colère des lycéens ?",
+          "type": "article-de-presse",
+          "date": "2026-11-16"
+        }
       },
       {
-        "valeur": 25,
-        "libelle": "25 élèves ou plus"
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "supprimer Parcoursup",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+          "titre": "Santé : le programme pour 2027 | Nouvelle Énergie",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "oppose",
+        "extrait": "le supprimer pour le remplacer",
+        "source": {
+          "url": "https://lcp.fr/actualites/parcoursup-suppression-remplacement-reforme-ce-que-proposent-les-candidats-a-la",
+          "titre": "Parcoursup: suppression, remplacement, réforme... Ce que proposent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-10-26"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "nuance",
+        "extrait": "Je pense qu'il faut une nouvelle plateforme",
+        "source": {
+          "url": "https://lcp.fr/actualites/parcoursup-suppression-remplacement-reforme-ce-que-proposent-les-candidats-a-la",
+          "titre": "Parcoursup: suppression, remplacement, réforme... Ce que proposent les candidats à la présidentielle",
+          "type": "article-de-presse",
+          "date": "2026-10-26"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Réformer le système Parcoursup afin de le rendre équitable et transparent",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+          "titre": "Éducation - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "Supprimer Parcoursup ne ferait pas mieux réussir les lycéens",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/parcoursup-outil-accompagnement",
+          "titre": "Parcoursup : la réforme proposée par Attal | Gabriel Attal 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "dominique-de-villepin",
+        "avis": "favorable",
+        "extrait": "la plateforme Parcoursup sera recalibrée en instrument d’aide à la décision",
+        "source": {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+          "titre": "Deuxième fondation de l’avenir — Projet France 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   },
   {
-    "id": "salaire-enseignant-debut",
+    "id": "cannabis",
+    "theme_id": "securite",
+    "intitule": "Faut-il légaliser le cannabis ?",
+    "contexte": "L’usage, la vente et la culture sont interdits. Une légalisation encadrerait la production et la vente.",
+    "positions": [
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "légaliser le cannabis sous le contrôle d’un monopole d’État",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-guerre-contre-les-dealers-cannabis-consommateurs-que",
+          "titre": "Présidentielle 2027 : répression, prévention, légalisation... que proposent les principaux candidats en matière de stupéfiants",
+          "type": "article-de-presse",
+          "date": "2026-12-17"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "Marine Le Pen est par ailleurs opposée à la légalisation du cannabis",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-guerre-contre-les-dealers-cannabis-consommateurs-que",
+          "titre": "Présidentielle 2027 : répression, prévention, légalisation... que proposent les principaux candidats en matière de stupéfiants",
+          "type": "article-de-presse",
+          "date": "2026-12-17"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "il refuse explicitement la légalisation et la dépénalisation du cannabis",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-guerre-contre-les-dealers-cannabis-consommateurs-que",
+          "titre": "Présidentielle 2027 : répression, prévention, légalisation... que proposent les principaux candidats en matière de stupéfiants",
+          "type": "article-de-presse",
+          "date": "2026-12-17"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "Bruno Retailleau est clairement opposé à la légalisation",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-guerre-contre-les-dealers-cannabis-consommateurs-que",
+          "titre": "Présidentielle 2027 : répression, prévention, légalisation... que proposent les principaux candidats en matière de stupéfiants",
+          "type": "article-de-presse",
+          "date": "2026-12-17"
+        }
+      }
+    ]
+  },
+  {
+    "id": "justice-mineurs",
+    "theme_id": "securite",
+    "intitule": "Faut-il que des mineurs puissent être punis plus souvent comme des adultes ?",
+    "contexte": "Un mineur encourt en principe la moitié de la peine prévue pour un adulte. Un juge peut écarter cette règle à partir de 16 ans.",
+    "positions": [
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "favorable",
+        "extrait": "abaisser la majorité pénale à 16 ans, inverser le principe de l’excuse de minorité dès 13 ans",
+        "source": {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+          "titre": "Sécurité : le programme pour 2027 | Nouvelle Énergie",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Baisser la majorité pénale à 16 ans",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/justice/",
+          "titre": "Justice - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "favorable",
+        "extrait": "Fin des aménagements de peine et de l’excuse de minorité",
+        "source": {
+          "url": "https://www.ericzemmour.fr/",
+          "titre": "Éric Zemmour : notre avenir sera français",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "Mettre fin au caractère automatique de l'excuse de minorité",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee",
+          "titre": "Excuse de minorité : fin de l'automaticité | Gabriel Attal 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "Revenir sur toutes les mesures qui alignent la justice des mineurs sur celle des adultes",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+          "titre": "L'Avenir en commun - Chapitre 2 : Une République de l’égalité réelle et des droits nouveaux",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "nuance",
+        "extrait": "Pour les faits liés au trafic de drogue, il veut lever l’excuse de minorité",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/securite",
+          "titre": "Sécurité — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "encadrement-loyers",
+    "theme_id": "logement",
+    "intitule": "Faut-il encadrer les loyers dans les villes où ils sont très élevés ?",
+    "contexte": "L’encadrement fixe un plafond au loyer selon le quartier et le type de logement. Il est appliqué dans plusieurs grandes villes.",
+    "positions": [
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "Jean-Luc Mélenchon est également un fervent défenseur de l’encadrement des loyers",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "favorable",
+        "extrait": "Fabien Roussel défend l’encadrement généralisé des loyers",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "favorable",
+        "extrait": "en faveur de l’extension de la règle de l’encadrement dans les zones tendues",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "le refus de l’encadrement des loyers",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "Nous supprimerons l’encadrement des loyers",
+        "source": {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "titre": "Se loger mieux et moins cher",
+          "type": "programme-officiel",
+          "date": "2026-05-28"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "nuance",
+        "extrait": "mettre en place ou non l’encadrement des loyers",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/logement",
+          "titre": "Logement — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "logements-energivores",
+    "theme_id": "logement",
+    "intitule": "Faut-il interdire la location des logements qui consomment le plus d’énergie ?",
+    "contexte": "La loi interdit peu à peu de louer les logements les moins bien notés au diagnostic de performance énergétique (DPE).",
+    "positions": [
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "favorable",
+        "extrait": "interdire réellement la location des passoires thermiques",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+          "titre": "L'Avenir en commun - Chapitre 3 : Les grands chantiers de la bifurcation écologique",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "oppose",
+        "extrait": "supprimer les contraintes du Diagnostic de performance énergétique (DPE)",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "oppose",
+        "extrait": "en faveur de la levée des interdictions de louer liées au DPE",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "oppose",
+        "extrait": "Nous mettrons fin aux interdictions de louer fondées sur le DPE",
+        "source": {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "titre": "Se loger mieux et moins cher",
+          "type": "programme-officiel",
+          "date": "2026-05-28"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "oppose",
+        "extrait": "Abandonner l’interdiction de location de logements sur la base du DPE",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/logement/",
+          "titre": "Logement - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "oppose",
+        "extrait": "un moratoire sur l’interdiction de location des passoires thermiques",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/logement",
+          "titre": "Logement — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "quotas-hlm",
+    "theme_id": "logement",
+    "intitule": "Faut-il supprimer l’obligation, pour les villes, d’avoir une part minimale de logements sociaux ?",
+    "contexte": "La loi SRU demande à de nombreuses communes d’atteindre 20 ou 25 % de logements sociaux, sous peine d’amende.",
+    "positions": [
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "favorable",
+        "extrait": "abroger la loi SRU et ses quotas de logements sociaux par commune",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "favorable",
+        "extrait": "il souhaite abroger la loi Solidarité et Renouvellement Urbain (SRU)",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "david-lisnard",
+        "avis": "favorable",
+        "extrait": "pour remplacer les quotas globaux de logements sociaux par des objectifs axés sur les constructions neuves",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "les quotas aveugles de la loi SRU, imposés depuis Paris, laisseront place à des contrats",
+        "source": {
+          "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+          "titre": "Se loger mieux et moins cher",
+          "type": "programme-officiel",
+          "date": "2026-05-28"
+        }
+      },
+      {
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "relever le seuil de la loi SRU à 30 % de logements sociaux par commune",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "oppose",
+        "extrait": "avec un renforcement des obligations de la loi SRU",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "nuance",
+        "extrait": "en incluant les logements en accession sociale",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/logement/",
+          "titre": "Logement - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      }
+    ]
+  },
+  {
+    "id": "priorite-hlm",
+    "theme_id": "logement",
+    "intitule": "Faut-il attribuer les logements sociaux en priorité aux Français ?",
+    "contexte": "Aujourd’hui, une personne étrangère en situation régulière peut demander un logement social aux mêmes conditions qu’un Français.",
+    "positions": [
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "favorable",
+        "extrait": "réserver en priorité les logements sociaux aux Français",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+          "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur",
+          "type": "article-de-presse",
+          "date": "2026-11-16"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "favorable",
+        "extrait": "il souhaite réserver l’accès au logement social aux Français",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+          "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "oppose",
+        "extrait": "« Vous faites une différence entre les Français et les étrangers », lui reproche l’ancien Premier ministre",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+          "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur",
+          "type": "article-de-presse",
+          "date": "2026-11-16"
+        }
+      },
+      {
+        "candidat_id": "raphael-glucksmann",
+        "avis": "oppose",
+        "extrait": "Le candidat de Place publique dénonce, lui, une politique de « tri » et de « ségrégation »",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+          "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur",
+          "type": "article-de-presse",
+          "date": "2026-11-16"
+        }
+      }
+    ]
+  },
+  {
+    "id": "postes-publics",
+    "theme_id": "institutions",
+    "intitule": "Faut-il réduire le nombre d’agents publics ?",
+    "contexte": "L’État, les hôpitaux et les collectivités emploient près de six millions de personnes.",
+    "positions": [
+      {
+        "candidat_id": "bruno-retailleau",
+        "avis": "favorable",
+        "extrait": "Bruno Retailleau veut ne pas remplacer 400 000 fonctionnaires",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+          "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+          "type": "article-de-presse",
+          "date": "2026-11-12"
+        }
+      },
+      {
+        "candidat_id": "eric-zemmour",
+        "avis": "favorable",
+        "extrait": "avec un objectif de 800 000 suppressions de postes en cinq ans",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+          "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+          "type": "article-de-presse",
+          "date": "2026-11-12"
+        }
+      },
+      {
+        "candidat_id": "gabriel-attal",
+        "avis": "favorable",
+        "extrait": "Supprimer cent mille postes dans l'État et les collectivités",
+        "source": {
+          "url": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+          "titre": "100 000 postes supprimés sans licencier | Gabriel Attal 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "edouard-philippe",
+        "avis": "favorable",
+        "extrait": "Réduire de 250 000 le nombre de postes de fonctionnaires",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+          "titre": "Finances publiques — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "fabien-roussel",
+        "avis": "oppose",
+        "extrait": "Fabien Roussel propose de recruter près de 500 000 fonctionnaires en cinq ans",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+          "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+          "type": "article-de-presse",
+          "date": "2026-11-12"
+        }
+      }
+    ]
+  },
+  {
+    "id": "uniforme",
     "theme_id": "education",
-    "dimension": "societal",
-    "intitule": "De combien augmenter le salaire mensuel des enseignants en début de carrière ?",
-    "precision": "Hausse nette mensuelle, en début de carrière.",
-    "indicateur": "Revalorisation des enseignants, en euros par mois",
-    "unite": "euros par mois",
-    "options": [
+    "intitule": "Faut-il rendre l’uniforme obligatoire à l’école ?",
+    "contexte": "Une tenue commune a été testée dans des écoles, collèges et lycées volontaires à partir de 2024.",
+    "positions": [
       {
-        "valeur": 0,
-        "libelle": "Pas de hausse"
+        "candidat_id": "nicolas-dupont-aignan",
+        "avis": "favorable",
+        "extrait": "Uniforme obligatoire, niveau de langage minimum et vouvoiement",
+        "source": {
+          "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+          "titre": "Éducation - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 135,
-        "libelle": "135 euros"
+        "candidat_id": "marine-le-pen",
+        "avis": "favorable",
+        "extrait": "Marine Le Pen propose également le retour de l’uniforme au primaire et collège",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-10-06/blocus-des-lycees-que-proposent-les-principaux-candidats-la-presidentielle-en",
+          "titre": "Blocus des lycées : que proposent les principaux candidats à la présidentielle en matière d'éducation ?",
+          "type": "article-de-presse",
+          "date": "2026-10-06"
+        }
       },
       {
-        "valeur": 200,
-        "libelle": "200 euros"
+        "candidat_id": "edouard-philippe",
+        "avis": "nuance",
+        "extrait": "chaque chef d’établissement d’adapter les règles dans son école (uniforme",
+        "source": {
+          "url": "https://www.edouardphilippe.fr/programme/ecole",
+          "titre": "École — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       },
       {
-        "valeur": 300,
-        "libelle": "300 euros ou plus"
+        "candidat_id": "jean-luc-melenchon",
+        "avis": "oppose",
+        "extrait": "Mettre fin à l’expérimentation de l’uniforme",
+        "source": {
+          "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+          "titre": "L'Avenir en commun - Chapitre 2 : Élever le niveau d’éducation et de savoirs",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
       }
     ]
   }

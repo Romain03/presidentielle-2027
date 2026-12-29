@@ -5,12 +5,9 @@ Application web statique pour explorer l'élection présidentielle française de
 information affichée porte sa source et sa date ; l'absence d'information est
 affichée comme telle et jamais comblée.
 
-**État au 9 octobre 2026 :** 31 candidatures engagées (plus 10 pressentis et
-3 retraits), 33 partis, 57 propositions sourcées sur 11 des 12 thèmes suivis.
-Ces 57 propositions reposent sur 88 citations réparties sur 24 articles de
-5 médias ; une proposition peut en porter plusieurs. La couverture du site est
-d'abord celle de ces articles, et elle est dite comme telle sur chaque page. Les lacunes sont documentées dans
-[`DONNEES_A_VERIFIER.md`](DONNEES_A_VERIFIER.md).
+**État au 29 décembre 2026 :** 168 propositions sourcées sur les 12 thèmes, et un
+questionnaire de 24 questions. `npm run valider` affiche les chiffres à jour. Les
+lacunes sont dans [`DONNEES_A_VERIFIER.md`](DONNEES_A_VERIFIER.md).
 
 ---
 
@@ -148,11 +145,11 @@ existantes fonctionnent sans changement.
 ```
 app/          Pages (App Router, génération statique)
 components/   Composants d'affichage
-data/         Les quatre fichiers de données - la seule chose à éditer au quotidien
+data/         Les fichiers de données - la seule chose à éditer au quotidien
 lib/
   schemas.ts  Schémas Zod : la source de vérité du format
   data.ts     Chargement, validation et intégrité référentielle
-  comparateur.ts, recherche.ts, format.ts, vues.ts
+  test.ts, test-calcul.ts, comparateur.ts, recherche.ts, format.ts, vues.ts
 scripts/      Rapport de validation
 tests/        Tests de validation et de logique
 ```
@@ -466,36 +463,37 @@ fiable et affichent « Non renseignée » plutôt qu'une approximation.
 Le champ `positionnement_declare` reste vide partout : il n'accepte que la
 formulation du parti sur lui-même, jamais une caractérisation extérieure.
 
-## Test de proximité
+## Questionnaire et « Pour ou contre »
 
-`/test/` compare les réponses de l'utilisateur aux chiffres annoncés par les
-candidats. C'est le seul endroit du site qui produit un pourcentage.
+`/test/` compare les réponses du lecteur aux positions des candidats, et
+`/pour-ou-contre/` montre ces mêmes positions question par question. Les deux
+lisent `data/questions.json` :
 
-Le principe tient en une phrase : **aucune question n'est inventée**. Chacune
-porte sur un indicateur chiffré qu'au moins quatre candidats ont énoncé
-eux-mêmes, et leur position est reprise telle quelle - on ne cherche jamais à
-deviner s'ils seraient « pour » ou « contre » une formulation abstraite.
-
-Les questions vivent dans `data/questions.json` et désignent un indicateur par
-son libellé. Les positions des candidats ne sont donc pas saisies à la main :
-elles sont déduites du champ `valeur_comparable` des propositions, une
-réduction numérique explicite de la valeur affichée. Ce champ vaut `null`
-quand la comparaison serait trompeuse - « 2 000 euros bruts » contre
-« 1 700 euros nets », « 3 % par an » contre « 20 % sur le quinquennat ».
-
-**Le test reste éteint tant que les données ne suivent pas** : il faut au moins
-huit questions retenues et six candidats ayant une position sur la moitié
-d'entre elles. Ces seuils sont dans `lib/test.ts`. `npm run valider` affiche à
-chaque exécution l'état du test et ce qui manque :
-
-```
-Test de proximité : éteint - 2/8 questions retenues, 12/6 candidats classables
+```jsonc
+{
+  "id": "encadrement-loyers",
+  "theme_id": "logement",
+  "intitule": "Faut-il encadrer les loyers… ?",
+  "contexte": "Une ou deux phrases neutres, sans nom de candidat.",
+  "positions": [
+    {
+      "candidat_id": "prenom-nom",
+      "avis": "favorable",        // favorable | nuance | oppose
+      "extrait": "…",             // recopié mot pour mot
+      "source": { "url": "…", "titre": "…", "type": "…", "date": "…" }
+    }
+  ]
+}
 ```
 
-Tant qu'il est éteint, la page explique la méthode et ce qui manque, et le lien
-n'apparaît pas dans la navigation. Le calcul vit dans `lib/test-calcul.ts`,
-volontairement sans dépendance aux données pour ne pas embarquer les
-propositions dans le bundle client.
+- Un candidat sans phrase claire n'est pas listé. Rien n'est déduit de son parti.
+- Une question est posée à partir de quatre positions, dont une pour et une contre.
+- Une position `nuance` est affichée, mais ne compte pas dans le score.
+- Un candidat est classé s'il est comparable sur un tiers des réponses, et sur
+  cinq au minimum.
+- Le calcul est dans `lib/test-calcul.ts`, les seuils aussi. Les tests vérifient
+  qu'un lecteur répondant au hasard obtient 50 % en moyenne avec chaque candidat.
+- Aucune réponse n'est envoyée, enregistrée ni placée dans une URL.
 
 ## Neutralité
 
@@ -503,7 +501,7 @@ Même structure, même niveau de détail et même ton factuel pour tous les
 candidats ; ordre alphabétique partout ; aucun classement éditorial. Le
 comparateur signale des divergences **structurelles** - positions renseignées
 formulées différemment, valeurs chiffrées qui diffèrent - et ne calcule aucun
-score de proximité ni aucun placement sur un axe. La page Méthodologie du site
+score de proximité (seul le questionnaire en calcule un) ni aucun placement sur un axe. La page Méthodologie du site
 expose ces règles, la correspondance entre nuances officielles et familles
 politiques, et les limites connues.
 

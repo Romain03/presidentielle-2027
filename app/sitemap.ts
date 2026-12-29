@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next';
+import { questionnaireActif, questionsActives } from '@/lib/test';
 import { candidats, derniereMiseAJour, partis, themes } from '@/lib/data';
 
 export const dynamic = 'force-static';
@@ -9,10 +10,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const modifie = new Date(derniereMiseAJour);
   const url = (chemin: string) => `${SITE}/${chemin}`.replace(/([^:]\/)\/+/g, '$1');
 
-  // Le test n'y figure pas tant qu'il est éteint : référencer une page qui
-  // annonce son propre report n'aide personne.
   const racines = [
     '',
+    ...(questionnaireActif() ? ['test/'] : []),
+    'pour-ou-contre/',
     'candidats/',
     'partis/',
     'themes/',
@@ -34,6 +35,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: url(`candidats/${c.id}/`),
       lastModified: new Date(c.derniere_verification),
       priority: 0.6,
+    })),
+    ...questionsActives().map(({ question }) => ({
+      url: url(`pour-ou-contre/${question.id}/`),
+      lastModified: modifie,
+      priority: 0.7,
     })),
     ...partis.map((p) => ({
       url: url(`partis/${p.id}/`),
