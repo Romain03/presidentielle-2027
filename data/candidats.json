@@ -1487,8 +1487,8 @@
     "nom": "Bouamrane",
     "prenom": "Karim",
     "parti_id": "parti-socialiste",
-    "statut": "declare",
-    "statut_date": "2026-06-09",
+    "statut": "retire",
+    "statut_date": "2026-12-03",
     "parcours": [
       {
         "debut": 2022,
@@ -1557,9 +1557,19 @@
       }
     ],
     "soutiens": [],
-    "precisions": [],
+    "precisions": [
+      {
+        "libelle": "Il annonce le 3 décembre 2026 sur BFMTV le retrait de sa candidature et son soutien à Raphaël Glucksmann.",
+        "source": {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+          "titre": "Présidentielle 2027 : Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+          "type": "article-de-presse",
+          "date": "2026-12-03"
+        }
+      }
+    ],
     "liens_officiels": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "photo": {
       "fichier": "karim-bouamrane.webp",
       "auteur": "Oumma",
@@ -1595,16 +1605,16 @@
     },
     "statut_sources": [
       {
-        "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-        "titre": "Candidatures à l'élection présidentielle française de 2027",
-        "type": "encyclopedie",
-        "date": "2026-10-04"
+        "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+        "titre": "Présidentielle 2027 : Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+        "type": "article-de-presse",
+        "date": "2026-12-03"
       },
       {
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html",
-        "titre": "Présidentielle 2027 : qui sont les principaux candidats déclarés ou probables ?",
+        "url": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html",
+        "titre": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
         "type": "article-de-presse",
-        "date": "2026-09-25"
+        "date": "2026-12-03"
       }
     ]
   },
@@ -1613,8 +1623,8 @@
     "nom": "Cazeneuve",
     "prenom": "Bernard",
     "parti_id": "la-convention",
-    "statut": "declare",
-    "statut_date": "2026-07-16",
+    "statut": "retire",
+    "statut_date": "2026-12-18",
     "parcours": [
       {
         "debut": 2017,
@@ -1718,6 +1728,15 @@
           "type": "encyclopedie",
           "date": "2026-10-04"
         }
+      },
+      {
+        "libelle": "Il annonce le 18 décembre 2026 son soutien à la candidature de Raphaël Glucksmann, lors d'une conférence de presse commune. Aucune déclaration de retrait formel n'a été relevée par ailleurs.",
+        "source": {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+          "titre": "Présidentielle 2027 : Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+          "type": "article-de-presse",
+          "date": "2026-12-18"
+        }
       }
     ],
     "liens_officiels": [
@@ -1726,7 +1745,7 @@
         "url": "https://www.la-convention.fr/"
       }
     ],
-    "derniere_verification": "2026-10-11",
+    "derniere_verification": "2026-12-29",
     "photo": {
       "fichier": "bernard-cazeneuve.webp",
       "auteur": "Jérémy Barande",
@@ -1782,16 +1801,16 @@
     },
     "statut_sources": [
       {
-        "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-        "titre": "Candidatures à l'élection présidentielle française de 2027",
-        "type": "encyclopedie",
-        "date": "2026-10-04"
+        "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+        "titre": "Présidentielle 2027 : Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+        "type": "article-de-presse",
+        "date": "2026-12-18"
       },
       {
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html",
-        "titre": "Présidentielle 2027 : qui sont les principaux candidats déclarés ou probables ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+        "titre": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
         "type": "article-de-presse",
-        "date": "2026-09-25"
+        "date": "2026-12-18"
       }
     ]
   },
@@ -6252,8 +6271,8 @@
     "nom": "Ruffin",
     "prenom": "François",
     "parti_id": "debout",
-    "statut": "declare",
-    "statut_date": "2025-04-01",
+    "statut": "retire",
+    "statut_date": "2026-11-21",
     "parcours": [
       {
         "debut": 2017,
@@ -6334,6 +6353,15 @@
           "type": "encyclopedie",
           "date": "2026-10-04"
         }
+      },
+      {
+        "libelle": "Il annonce le 21 novembre 2026 le retrait de sa candidature, faute d'avoir obtenu une « grande primaire » de toute la gauche. Son communiqué n'apporte de soutien à aucun candidat.",
+        "source": {
+          "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de",
+          "titre": "François Ruffin se retire de la présidentielle 2027 sans soutenir aucun des candidats de gauche encore en lice",
+          "type": "article-de-presse",
+          "date": "2026-11-21"
+        }
       }
     ],
     "liens_officiels": [
@@ -6342,7 +6370,7 @@
         "url": "https://nouspresident.fr/"
       }
     ],
-    "derniere_verification": "2026-10-11",
+    "derniere_verification": "2026-12-29",
     "photo": {
       "fichier": "francois-ruffin.webp",
       "auteur": "Thinkerview",
@@ -6416,16 +6444,16 @@
     },
     "statut_sources": [
       {
-        "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-        "titre": "Candidatures à l'élection présidentielle française de 2027",
-        "type": "encyclopedie",
-        "date": "2026-10-04"
+        "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de",
+        "titre": "François Ruffin se retire de la présidentielle 2027 sans soutenir aucun des candidats de gauche encore en lice",
+        "type": "article-de-presse",
+        "date": "2026-11-21"
       },
       {
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html",
-        "titre": "Présidentielle 2027 : qui sont les principaux candidats déclarés ou probables ?",
+        "url": "https://www.franceinfo.fr/elections/francois-ruffin-retire-sa-candidature-a-l-election-presidentielle-et-souhaite-bonne-campagne-aux-candidats-de-gauche-encore-en-lice_8294003.html",
+        "titre": "François Ruffin retire sa candidature à l'élection présidentielle et souhaite « bonne campagne » aux « candidats de gauche encore en lice »",
         "type": "article-de-presse",
-        "date": "2026-09-25"
+        "date": "2026-11-21"
       }
     ]
   },
@@ -6434,8 +6462,8 @@
     "nom": "Tondelier",
     "prenom": "Marine",
     "parti_id": "les-ecologistes",
-    "statut": "investi",
-    "statut_date": "2025-12-08",
+    "statut": "retire",
+    "statut_date": "2026-12-13",
     "parcours": [
       {
         "debut": 2022,
@@ -6484,6 +6512,15 @@
           "type": "encyclopedie",
           "date": "2026-10-04"
         }
+      },
+      {
+        "libelle": "Elle n'est plus candidate depuis le 13 décembre 2026 : les adhérents des Écologistes ont approuvé, par 67 % des suffrages exprimés, l'accord de coalition avec La France insoumise et le soutien à Jean-Luc Mélenchon.",
+        "source": {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+          "titre": "Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
+          "type": "article-de-presse",
+          "date": "2026-12-13"
+        }
       }
     ],
     "liens_officiels": [
@@ -6492,7 +6529,7 @@
         "url": "https://marinetondelier.fr/"
       }
     ],
-    "derniere_verification": "2026-10-11",
+    "derniere_verification": "2026-12-29",
     "photo": {
       "fichier": "marine-tondelier.webp",
       "auteur": "Greenbox",
@@ -6538,16 +6575,16 @@
     },
     "statut_sources": [
       {
-        "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-        "titre": "Candidatures à l'élection présidentielle française de 2027",
-        "type": "encyclopedie",
-        "date": "2026-10-04"
+        "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+        "titre": "Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
       },
       {
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html",
-        "titre": "Présidentielle 2027 : qui sont les principaux candidats déclarés ou probables ?",
+        "url": "https://www.franceinfo.fr/politique/marine-tondelier/les-ecologistes-se-rallient-a-jean-luc-melenchon-pour-l-election-presidentielle-de-2027_8328324.html",
+        "titre": "Les Écologistes se rallient à Jean-Luc Mélenchon pour l'élection présidentielle de 2027",
         "type": "article-de-presse",
-        "date": "2026-09-25"
+        "date": "2026-12-14"
       }
     ]
   },

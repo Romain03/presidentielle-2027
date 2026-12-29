@@ -45,8 +45,8 @@ export default function PageProgrammes() {
         <p className="max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
           Les liens mènent directement au programme, chez le candidat.{' '}
           {statistiques.documents} programmes pour{' '}
-          {statistiques.candidatsAvecDocument} candidats sur {statistiques.enLice} candidatures
-          engagées : {statistiques.documentsEnPdf} documents téléchargeables,{' '}
+          {statistiques.candidatsAvecDocument} candidats, dont{' '}
+          {statistiques.enLice - sansDocument.length} des {statistiques.enLice} candidatures engagées : {statistiques.documentsEnPdf} documents téléchargeables,{' '}
           {statistiques.pagesDeDocuments.toLocaleString('fr-FR')} pages à eux seuls, et{' '}
           {statistiques.documentsEnPage} programmes publiés en ligne.
         </p>

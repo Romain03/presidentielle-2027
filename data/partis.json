@@ -432,18 +432,18 @@
     "site_officiel": "https://lesecologistes.fr",
     "processus_designation": {
       "type": "vote-des-adherents",
-      "libelle": "Candidate désignée par les adhérents avec 86 % des voix, dans le cadre de la primaire de la gauche unitaire",
+      "libelle": "Vote des adhérents, proclamé le 13 décembre 2026 : l'accord de coalition avec La France insoumise est approuvé par 67 % des suffrages exprimés. Le parti soutient Jean-Luc Mélenchon et ne présente pas de candidature.",
       "dates": [
-        "2025-12-08"
+        "2026-12-13"
       ],
       "source": {
-        "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-        "titre": "Candidatures à l'élection présidentielle française de 2027",
-        "type": "encyclopedie",
-        "date": "2026-10-04"
+        "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+        "titre": "Présidentielle 2027 : les Écologistes approuvent leur accord de coalition avec La France insoumise à 67 %",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
       }
     },
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "fondation": {
       "annee": 2010,
       "source": {

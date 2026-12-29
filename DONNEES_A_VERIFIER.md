@@ -11,6 +11,23 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
 
 ## 1. Priorité haute : à reprendre dans les jours qui viennent
 
+### Correctif du 29 décembre 2026 : dates du scrutin et quatre candidatures
+- **Les dates du scrutin ont changé** le 23 décembre 2026 : 11 et 25 avril 2027,
+  au lieu des 18 avril et 2 mai (info.gouv.fr, LCP, Outre-mer La 1ère). La
+  section « Le calendrier du scrutin » plus bas décrit les anciennes dates. Le
+  décret de convocation reste à paraître et devra remplacer ces sources.
+- **François Ruffin** (21 novembre), **Karim Bouamrane** (3 décembre) et
+  **Marine Tondelier** (13 décembre) ne sont plus candidats : deux rédactions
+  lues pour chacun.
+- **Bernard Cazeneuve - à surveiller.** Il soutient Raphaël Glucksmann depuis le
+  18 décembre (LCP, franceinfo), mais aucun retrait formel n'a été relevé. LCP
+  écrit qu'il avait « un temps envisagé de se présenter ». Il est classé « Ne
+  concourt plus », et sa fiche dit cette nuance.
+- **Non traité par ce correctif** : Dominique de Villepin et Jean Lassalle sont
+  encore « pressentis », et sept candidats recensés par franceinfo au 29 décembre
+  manquent au site (Teddy Riner, Augustin Billetdoux, Joël Chevé, Christian
+  Collovati, Philippe Petit, Erwan Rohou, Serge Tinland).
+
 ### Candidatures retrouvées, et ce qui reste ouvert (26 octobre 2026)
 Le panorama de Public Sénat du 14 octobre et celui de franceinfo du 22 octobre
 nommaient six candidatures que le site ignorait. **Les six sont enregistrées.**
