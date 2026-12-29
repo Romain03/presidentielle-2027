@@ -108,7 +108,7 @@ export default function ComparateurInteractif({
               <button
                 type="button"
                 onClick={() => setSelection(selection.filter((id) => id !== candidat.id))}
-                className="grid size-7 place-items-center rounded-full text-encre-600 hover:bg-encre-200 hover:text-encre-900 dark:hover:bg-encre-700 dark:hover:text-encre-100"
+                className="grid size-7 place-items-center rounded-full text-encre-600 hover:bg-encre-200 hover:text-encre-900 dark:text-encre-300 dark:hover:bg-encre-700 dark:hover:text-encre-100"
                 aria-label={`Retirer ${nomComplet(candidat)} de la comparaison`}
               >
                 <span aria-hidden="true">✕</span>

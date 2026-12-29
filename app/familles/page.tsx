@@ -65,7 +65,7 @@ export default function PageFamilles() {
               </span>
               <span
                 aria-hidden="true"
-                className="shrink-0 text-encre-400 transition-transform group-hover:translate-x-0.5 dark:text-encre-600"
+                className="shrink-0 text-encre-600 transition-transform group-hover:translate-x-0.5 dark:text-encre-300"
               >
                 →
               </span>

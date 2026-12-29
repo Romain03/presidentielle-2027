@@ -71,7 +71,7 @@ export default function FiltresCandidats({
         aria-label="Filtres"
         className="carte p-4"
       >
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
           <div>
             <label htmlFor="filtre-parti" className="block pb-1 text-xs font-medium">
               Parti
@@ -153,7 +153,7 @@ export default function FiltresCandidats({
               onChange={(e) => setAvecPropositions(e.target.checked)}
               className="size-4.5 rounded border-encre-400"
             />
-            Seulement les candidats ayant au moins une proposition sourcée
+            Seulement les candidats avec une position relevée
           </label>
 
           <div className="flex items-center gap-3">
