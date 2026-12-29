@@ -20,19 +20,19 @@ const STYLES: Record<Niveau, { glyphe: string; libelle: string; classes: string 
   programme: {
     glyphe: '▣',
     libelle: LIBELLES_NATURE.programme_officiel,
-    classes: 'border-transparent bg-stone-800 text-stone-50 dark:bg-stone-200 dark:text-stone-900',
+    classes: 'border-transparent bg-primaire text-white dark:bg-primaire-clair dark:text-nuit',
   },
   'programme-rapporte': {
     glyphe: '▥',
     libelle: 'Programme, rapporté par la presse',
     classes:
-      'border-stone-900/30 bg-stone-900/5 text-stone-700 dark:border-white/30 dark:bg-white/10 dark:text-stone-200',
+      'border-encre-900/30 bg-encre-900/5 text-encre-700 dark:border-white/30 dark:bg-white/10 dark:text-encre-200',
   },
   declaration: {
     glyphe: '◻',
     libelle: LIBELLES_NATURE.declaration_publique,
     classes:
-      'border-dashed border-stone-900/30 bg-transparent text-stone-600 dark:border-white/30 dark:text-stone-300',
+      'border-dashed border-encre-900/30 bg-transparent text-encre-600 dark:border-white/30 dark:text-encre-300',
   },
 };
 
@@ -62,7 +62,7 @@ export default function BadgeNature({ proposition }: { proposition: Proposition 
       {/* Une mesure reprise d'un scrutin antérieur n'engage pas de la même
           façon : le dire dans le détail replié ne suffisait pas. */}
       {proposition.programme_anterieur !== null && (
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-stone-900/30 bg-creme-ombre px-2.5 py-0.5 text-xs font-medium text-stone-800 dark:border-white/30 dark:bg-nuit dark:text-stone-200">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-encre-900/30 bg-papier-ombre px-2.5 py-0.5 text-xs font-medium text-encre-800 dark:border-white/30 dark:bg-nuit dark:text-encre-200">
           <span aria-hidden="true" className="text-[0.75em]">
             ↺
           </span>

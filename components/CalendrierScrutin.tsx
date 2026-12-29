@@ -18,7 +18,7 @@ import LienSource from './LienSource';
 export default function CalendrierScrutin() {
   return (
     <section aria-labelledby="calendrier" className="space-y-3">
-      <h2 id="calendrier" className="text-xl font-semibold">
+      <h2 id="calendrier" className="titre-section">
         Le calendrier
       </h2>
       <ol className="space-y-2.5">
@@ -33,9 +33,9 @@ export default function CalendrierScrutin() {
               </time>
             </p>
             <div className="min-w-0 space-y-1.5">
-              <p className="font-serif text-lg leading-snug">{etape.libelle}</p>
+              <p className="font-titre text-lg font-bold leading-snug">{etape.libelle}</p>
               {etape.precision !== null && (
-                <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+                <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
                   {etape.precision}
                 </p>
               )}
@@ -50,7 +50,7 @@ export default function CalendrierScrutin() {
           </li>
         ))}
       </ol>
-      <p className="max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+      <p className="max-w-2xl text-sm leading-relaxed text-encre-600 dark:text-encre-400">
         Les étapes dont la date dépend d’un décret non paru - convocation des électeurs, dépôt
         des cinq cents parrainages - ne sont pas affichées : elles seront ajoutées quand elles
         seront fixées, pas estimées d’ici là.

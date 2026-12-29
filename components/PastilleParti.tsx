@@ -9,20 +9,23 @@ export default function PastilleParti({
   parti,
   avecFamille = false,
   lien = true,
+  surFonce = false,
 }: {
   parti: Parti | undefined;
   avecFamille?: boolean;
   lien?: boolean;
+  /** Sur un panneau foncé, le texte est blanc. */
+  surFonce?: boolean;
 }) {
   if (!parti) {
-    return <span className="text-sm text-stone-600 dark:text-stone-400">Sans étiquette</span>;
+    return <span className={`text-sm ${surFonce ? 'text-white/85' : 'text-encre-600 dark:text-encre-400'}`}>Sans étiquette</span>;
   }
 
   const contenu = (
     <>
       <span
         aria-hidden="true"
-        className="size-2.5 shrink-0 rounded-sm ring-1 ring-stone-900/20 dark:ring-white/25"
+        className="size-2.5 shrink-0 rounded-full ring-1 ring-encre-900/20 dark:ring-white/25"
         style={{ backgroundColor: parti.couleur }}
       />
       <span>
@@ -36,7 +39,7 @@ export default function PastilleParti({
       {lien ? (
         <Link
           href={`/partis/${parti.id}/`}
-          className="inline-flex items-center gap-1.5 rounded underline decoration-stone-400 underline-offset-2 hover:decoration-stone-900 dark:decoration-stone-500 dark:hover:decoration-stone-200"
+          className="inline-flex items-center gap-1.5 rounded underline decoration-encre-400 underline-offset-2 hover:decoration-encre-900 dark:decoration-encre-500 dark:hover:decoration-encre-200"
         >
           {contenu}
         </Link>
@@ -44,9 +47,9 @@ export default function PastilleParti({
         <span className="inline-flex items-center gap-1.5">{contenu}</span>
       )}
       {avecFamille && (
-        <span className="text-stone-600 dark:text-stone-400">
+        <span className={surFonce ? 'text-white/85' : 'text-encre-600 dark:text-encre-400'}>
           ·{' '}
-          <Link href={`/familles/${parti.famille}/`} className="lien">
+          <Link href={`/familles/${parti.famille}/`} className={surFonce ? 'underline underline-offset-2 hover:decoration-2' : 'lien'}>
             {LIBELLES_FAMILLE[parti.famille]}
           </Link>
         </span>

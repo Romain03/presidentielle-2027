@@ -3,7 +3,7 @@ import type { Photo } from '@/lib/schemas';
 /** Attribution exigée par les licences Creative Commons, affichée sous le portrait. */
 export default function CreditPhoto({ photo }: { photo: Photo }) {
   return (
-    <p className="text-xs leading-snug text-stone-600 dark:text-stone-400">
+    <p className="text-xs leading-snug text-encre-600 dark:text-encre-400">
       Photo&nbsp;: {photo.auteur} ·{' '}
       {photo.licence_url !== null ? (
         <a

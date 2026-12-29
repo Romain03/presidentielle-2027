@@ -1,6 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import AppelQuestionnaire from '@/components/AppelQuestionnaire';
+import BadgeAvis from '@/components/BadgeAvis';
+import IconeTheme from '@/components/IconeTheme';
 import LienRetour from '@/components/LienRetour';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
 import PositionsDuTheme, { type LigneTheme } from '@/components/PositionsDuTheme';
@@ -57,12 +60,15 @@ export default async function PageTheme({ params }: { params: Promise<{ slug: st
   const relevesHorsLice = releves - relevesEnLice;
 
   return (
-    <article className="space-y-6">
+    <article className="space-y-10">
       <header className="space-y-2">
-        <LienRetour href="/themes/" libelle="Tous les thèmes" />
+        <div className="mb-6">
+          <LienRetour href="/themes/" libelle="Tous les thèmes" />
+        </div>
+        <IconeTheme id={theme.id} taille={26} />
+        <h1 className="titre-page">{theme.libelle}</h1>
+        <p className="introduction">{theme.description}</p>
         <DerniereMiseAJour date={derniereMiseAJour} />
-        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{theme.libelle}</h1>
-        <p className="max-w-2xl text-sm text-stone-700 dark:text-stone-300">{theme.description}</p>
 
         {/*
           Un thème peu couvert ne dit rien des programmes : il dit que les
@@ -70,7 +76,7 @@ export default async function PageTheme({ params }: { params: Promise<{ slug: st
           lui-même, et pas seulement dans la méthodologie.
         */}
         {releves < SEUIL_COLLECTE && (
-          <p className="max-w-2xl note text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          <p className="max-w-2xl note text-sm leading-relaxed text-encre-700 dark:text-encre-300">
             <strong className="font-semibold">Collecte en cours sur ce thème.</strong>{' '}
             {relevesEnLice === 0
               ? 'Aucune position n’y a été relevée chez les candidatures encore en course.'
@@ -91,23 +97,38 @@ export default async function PageTheme({ params }: { params: Promise<{ slug: st
       </header>
 
       {questionsActives().some((q) => q.question.theme_id === theme.id) && (
-        <nav aria-label="Pour ou contre sur ce thème" className="space-y-2">
-          <h2 className="text-lg font-semibold">Pour ou contre</h2>
-          <ul>
+        <nav aria-label="Pour ou contre sur ce thème" className="space-y-4">
+          <h2 className="titre-section">Pour ou contre</h2>
+          <ul className="grid gap-3 md:grid-cols-2">
             {questionsActives()
               .filter((q) => q.question.theme_id === theme.id)
-              .map(({ question }) => (
-                <li key={question.id}>
-                  <Link href={`/pour-ou-contre/${question.id}/`} className="lien inline-block py-1">
-                    {question.intitule}
-                  </Link>
-                </li>
-              ))}
+              .map(({ question, positions }) => {
+                const n = (avis: string) => positions.filter((p) => p.avis === avis).length;
+                return (
+                  <li key={question.id}>
+                    <Link
+                      href={`/pour-ou-contre/${question.id}/`}
+                      className="carte carte-interactive flex h-full flex-col justify-between gap-4 p-5"
+                    >
+                      <span className="font-titre text-lg font-bold leading-snug">
+                        {question.intitule}
+                      </span>
+                      <span className="flex flex-wrap gap-2">
+                        <BadgeAvis avis="favorable" nombre={n('favorable')} />
+                        <BadgeAvis avis="oppose" nombre={n('oppose')} />
+                        {n('nuance') > 0 && <BadgeAvis avis="nuance" nombre={n('nuance')} />}
+                      </span>
+                    </Link>
+                  </li>
+                );
+              })}
           </ul>
         </nav>
       )}
 
       <PositionsDuTheme lignes={lignes} />
+
+      <AppelQuestionnaire />
     </article>
   );
 }

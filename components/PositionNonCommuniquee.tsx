@@ -12,7 +12,7 @@
  */
 export default function PositionNonCommuniquee({ compact = false }: { compact?: boolean }) {
   return (
-    <p className={`text-stone-600 dark:text-stone-400 ${compact ? 'text-sm' : 'text-sm italic'}`}>
+    <p className={`text-encre-600 dark:text-encre-400 ${compact ? 'text-sm' : 'text-sm italic'}`}>
       Rien relevé par ce site à ce jour
     </p>
   );

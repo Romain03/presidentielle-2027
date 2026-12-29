@@ -56,14 +56,14 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
       <header className="space-y-3">
         <LienRetour href="/familles/" libelle="Toutes les familles" />
         <DerniereMiseAJour date={derniereMiseAJour} />
-        <h1 className="text-3xl font-semibold sm:text-4xl">{f.libelle}</h1>
-        <p className="text-stone-700 dark:text-stone-300">
+        <h1 className="titre-page">{f.libelle}</h1>
+        <p className="text-encre-700 dark:text-encre-300">
           {f.partis.length} {pluriel(f.partis.length, 'parti', 'partis')} ·{' '}
           {f.candidats.length} {pluriel(f.candidats.length, 'candidat', 'candidats')} ·{' '}
           {f.nombrePropositions}{' '}
           {pluriel(f.nombrePropositions, 'proposition sourcée', 'propositions sourcées')}
         </p>
-        <p className="max-w-2xl note text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+        <p className="max-w-2xl note text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Cette page dit <strong className="font-semibold">qui compose cette famille et ce que ses
           candidats ont déclaré</strong>. Elle ne dit pas ce que la famille « pense » :
           l’appartenance n’implique aucun accord entre ses membres. Le regroupement est une
@@ -98,7 +98,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
                     <span className="font-medium">
                       {parti.nom} ({parti.sigle})
                     </span>
-                    <span className="block text-xs text-stone-600 dark:text-stone-400">
+                    <span className="block text-xs text-encre-600 dark:text-encre-400">
                       {leurs.length === 0
                         ? 'Aucun candidat recensé'
                         : leurs.map((c) => nomComplet(c)).join(', ')}
@@ -125,13 +125,13 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
               Ce que ces partis disent d’eux-mêmes
             </h2>
             {declares.length === 0 ? (
-              <p className="max-w-2xl text-sm text-stone-600 dark:text-stone-400">
+              <p className="max-w-2xl text-sm text-encre-600 dark:text-encre-400">
                 Aucune formulation d’un de ces partis sur lui-même n’a été relevée et sourcée à ce
                 stade.
               </p>
             ) : (
               <>
-                <p className="max-w-2xl text-sm text-stone-600 dark:text-stone-400">
+                <p className="max-w-2xl text-sm text-encre-600 dark:text-encre-400">
                   Chaque extrait est repris mot pour mot du site de la formation. Les
                   rapprochements que l’on peut y lire sont ceux du lecteur, pas ceux du site.
                 </p>
@@ -147,7 +147,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
                         <Link href={`/partis/${parti.id}/`} className="lien text-sm font-medium">
                           {parti.nom} ({parti.sigle})
                         </Link>
-                        <blockquote className="font-serif text-base italic leading-relaxed text-stone-800 dark:text-stone-200">
+                        <blockquote className="font-titre text-base italic leading-relaxed text-encre-800 dark:text-encre-200">
                           «&nbsp;{parti.positionnement_declare!.texte}&nbsp;»
                         </blockquote>
                         <LienSource source={parti.positionnement_declare!.source} />
@@ -156,7 +156,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
                   ))}
                 </ul>
                 {muets > 0 && (
-                  <p className="text-sm text-stone-600 dark:text-stone-400">
+                  <p className="text-sm text-encre-600 dark:text-encre-400">
                     {muets}{' '}
                     {pluriel(
                       muets,
@@ -210,12 +210,12 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
             {f.themesRenseignes.map((bloc) => (
               <section key={bloc.theme.id} className="carte p-5">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                  <h3 className="font-serif text-lg font-semibold">
+                  <h3 className="font-titre text-lg font-semibold">
                     <Link href={`/themes/${bloc.theme.id}/`} className="underline-offset-2 hover:underline">
                       {bloc.theme.libelle}
                     </Link>
                   </h3>
-                  <p className="text-sm text-stone-600 dark:text-stone-400">
+                  <p className="text-sm text-encre-600 dark:text-encre-400">
                     {bloc.exprimes}{' '}
                     {pluriel(bloc.exprimes, 'position relevée', 'positions relevées')}{' '}
                     sur {f.candidats.length}
@@ -229,7 +229,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
                 )}
 
                 <details className="group mt-3.5">
-                  <summary className="inline-flex cursor-pointer items-center gap-1.5 text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100">
+                  <summary className="inline-flex cursor-pointer items-center gap-1.5 text-sm text-encre-600 transition-colors hover:text-encre-900 dark:text-encre-400 dark:hover:text-encre-100">
                     <span aria-hidden="true" className="transition-transform group-open:rotate-90">
                       ›
                     </span>
@@ -242,7 +242,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
                       return (
                         <li
                           key={proposition.id}
-                          className="space-y-1.5 border-l-2 border-stone-900/10 pl-3.5 dark:border-white/12"
+                          className="space-y-1.5 border-l-2 border-encre-900/10 pl-3.5 dark:border-white/12"
                         >
                           <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
                             <Link
@@ -266,7 +266,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
         )}
 
         {f.themesMuets.length > 0 && (
-          <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+          <p className="text-sm leading-relaxed text-encre-600 dark:text-encre-400">
             Aucune position n’a été relevée dans cette famille sur :{' '}
             {f.themesMuets.map((theme, i) => (
               <span key={theme.id}>

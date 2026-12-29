@@ -57,7 +57,7 @@ export default function BoutonPartager({
       type="button"
       onClick={partager}
       aria-live="polite"
-      className="inline-flex items-center gap-1.5 rounded-full border border-stone-900/12 px-3 py-1.5 text-sm text-stone-700 transition-colors hover:border-stone-900/25 hover:bg-creme-ombre dark:border-white/15 dark:text-stone-300 dark:hover:bg-nuit"
+      className="inline-flex items-center gap-1.5 rounded-full border border-encre-900/12 px-3 py-1.5 text-sm text-encre-700 transition-colors hover:border-encre-900/25 hover:bg-papier-ombre dark:border-white/15 dark:text-encre-300 dark:hover:bg-nuit"
     >
       <span aria-hidden="true">{etat === 'copie' ? '✓' : '↗'}</span>
       {libelle}

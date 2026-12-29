@@ -12,7 +12,7 @@ function Ligne({ jalon, avecSource }: { jalon: Jalon; avecSource: boolean }) {
         {periode(jalon.debut, jalon.fin, jalon.debut_date, jalon.fin_date)}
       </span>
       <span className="space-y-0.5">
-        <span className="block text-sm text-stone-700 dark:text-stone-300">{jalon.libelle}</span>
+        <span className="block text-sm text-encre-700 dark:text-encre-300">{jalon.libelle}</span>
         {avecSource && <LienSource source={jalon.source} />}
       </span>
     </li>
@@ -22,7 +22,7 @@ function Ligne({ jalon, avecSource }: { jalon: Jalon; avecSource: boolean }) {
 export default function ParcoursCandidat({ jalons }: { jalons: Jalon[] }) {
   if (jalons.length === 0) {
     return (
-      <p className="text-sm text-stone-600 dark:text-stone-400">
+      <p className="text-sm text-encre-600 dark:text-encre-400">
         Aucun mandat ni fonction n’est documenté à ce stade.
       </p>
     );
@@ -50,7 +50,7 @@ export default function ParcoursCandidat({ jalons }: { jalons: Jalon[] }) {
 
       {anciens.length > 0 && (
         <details className="group">
-          <summary className="cursor-pointer text-sm text-stone-600 underline decoration-stone-300 underline-offset-2 hover:text-stone-900 dark:text-stone-400 dark:decoration-stone-600 dark:hover:text-stone-100">
+          <summary className="cursor-pointer text-sm text-encre-600 underline decoration-encre-300 underline-offset-2 hover:text-encre-900 dark:text-encre-400 dark:decoration-encre-600 dark:hover:text-encre-100">
             {anciens.length === 1
               ? 'Afficher la fonction antérieure'
               : `Afficher les ${anciens.length} fonctions antérieures`}

@@ -10,22 +10,22 @@ const STYLES: Record<Statut, { glyphe: string; classes: string }> = {
   investi: {
     glyphe: '◆',
     classes:
-      'bg-stone-800 text-stone-50 ring-stone-800 dark:bg-stone-200 dark:text-stone-900 dark:ring-stone-200',
+      'bg-primaire text-white ring-primaire dark:bg-primaire-clair dark:text-nuit dark:ring-primaire-clair',
   },
   declare: {
     glyphe: '●',
     classes:
-      'bg-creme-ombre text-stone-700 ring-stone-900/12 dark:bg-nuit dark:text-stone-300 dark:ring-white/12',
+      'bg-papier-ombre text-encre-700 ring-encre-900/12 dark:bg-nuit dark:text-encre-300 dark:ring-white/12',
   },
   pressenti: {
     glyphe: '○',
     classes:
-      'bg-transparent text-stone-700 ring-stone-900/30 dark:text-stone-300 dark:ring-white/30',
+      'bg-transparent text-encre-700 ring-encre-900/30 dark:text-encre-300 dark:ring-white/30',
   },
   retire: {
     glyphe: '✕',
     classes:
-      'bg-transparent text-stone-600 ring-stone-900/10 dark:text-stone-400 dark:ring-white/10',
+      'bg-transparent text-encre-600 ring-encre-900/10 dark:text-encre-400 dark:ring-white/10',
   },
 };
 

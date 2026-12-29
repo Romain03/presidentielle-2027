@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import localFont from 'next/font/local';
 import './globals.css';
 import ApparitionPage from '@/components/ApparitionPage';
 import { SCRIPT_AVANT_PEINTURE } from '@/components/ChoixTheme';
@@ -6,6 +7,14 @@ import EnTete from '@/components/EnTete';
 import PiedDePage from '@/components/PiedDePage';
 import RetourEnHaut from '@/components/RetourEnHaut';
 import ServiceWorker from '@/components/ServiceWorker';
+
+/** Bricolage Grotesque, licence OFL : voir app/polices/OFL.txt. */
+const policeTitre = localFont({
+  src: './polices/bricolage-latin.woff2',
+  weight: '600 800',
+  variable: '--police-titre',
+  display: 'swap',
+});
 
 // Next applique le basePath aux liens de navigation, mais pas aux URL
 // déclarées dans les métadonnées : on les préfixe nous-mêmes.
@@ -70,31 +79,31 @@ export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
   viewportFit: 'cover',
-  themeColor: '#faf7f1',
+  themeColor: '#221d63',
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr">
+    <html lang="fr" className={policeTitre.variable}>
       <head>
         {/*
           Le thème est appliqué avant la première peinture : sans cela, un
-          lecteur ayant choisi le sombre verrait le fond crème clignoter à
+          lecteur ayant choisi le sombre verrait le fond clair clignoter à
           chaque chargement.
         */}
         <script dangerouslySetInnerHTML={{ __html: SCRIPT_AVANT_PEINTURE }} />
       </head>
-      <body className="min-h-screen bg-creme font-sans text-stone-900 antialiased dark:bg-nuit dark:text-stone-100">
+      <body className="min-h-screen bg-papier font-sans text-encre-900 antialiased dark:bg-nuit dark:text-encre-100">
         <a
           href="#contenu"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-stone-900 focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white dark:focus:bg-white dark:focus:text-stone-900"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50 focus:rounded-md focus:bg-primaire focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-white dark:focus:bg-white dark:focus:text-encre-900"
         >
           Aller au contenu
         </a>
         <EnTete />
         <main
           id="contenu"
-          className="gouttiere mx-auto w-full max-w-6xl py-8 sm:py-10"
+          className="gouttiere mx-auto w-full max-w-6xl py-8 sm:py-12"
         >
           <ApparitionPage>{children}</ApparitionPage>
         </main>

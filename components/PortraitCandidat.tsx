@@ -21,7 +21,7 @@ export default function PortraitCandidat({
     return (
       <span
         aria-hidden="true"
-        className="grid shrink-0 place-items-center rounded-full bg-creme-ombre font-semibold tracking-wide text-stone-600 dark:bg-nuit dark:text-stone-300"
+        className="grid shrink-0 place-items-center rounded-full bg-papier-ombre font-semibold tracking-wide text-encre-600 ring-2 ring-white dark:ring-nuit-bord dark:bg-nuit dark:text-encre-300"
         style={{ width: taille, height: taille, fontSize: Math.round(taille * 0.3) }}
       >
         {initiales(candidat)}
@@ -38,7 +38,7 @@ export default function PortraitCandidat({
       height={taille}
       loading={prioritaire ? 'eager' : 'lazy'}
       decoding="async"
-      className="shrink-0 rounded-full bg-creme-ombre object-cover dark:bg-nuit"
+      className="shrink-0 rounded-full bg-papier-ombre object-cover ring-2 ring-white dark:bg-nuit dark:ring-nuit-bord"
       style={{ width: taille, height: taille }}
     />
   );

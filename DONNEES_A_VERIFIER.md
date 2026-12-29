@@ -24,6 +24,24 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
   écrit qu'il avait « un temps envisagé de se présenter ». Il est classé « Ne
   concourt plus », et sa fiche dit cette nuance.
 
+### Mise à jour du 29 décembre 2026 (seconde passe)
+- **Noms vus seulement dans des agrégateurs** : Gilbert Barthassarady, Sébastien
+  Bonnal, Emmanuel Dubuisson, Philippe Herlin, Alain Mourguy. Non enregistrés tant
+  que deux rédactions ne les confirment pas.
+- **François Hollande** : décision annoncée pour début 2027, toujours non déclaré
+  (ICI, 25 décembre). À relire en janvier.
+- **Sandrine Rousseau** : aucune déclaration formelle dans un sens ou dans l'autre.
+- **Natacha Polony** et **Équinoxe** : programmes complets et chiffrés annoncés
+  pour les prochaines semaines. Les positions actuelles viennent des 15 mesures de
+  Natacha Polony, du programme synthétique et du contre-budget d'Équinoxe.
+- **Clara Egger** : son programme renvoie la plupart des choix au référendum. Une
+  absence de position de fond n'est donc pas un oubli.
+- **Parti animaliste** : le programme en ligne date de 2022 et 2024. Non repris.
+- **François Asselineau** : son site annonce un programme 2027 « en cours
+  d'élaboration ».
+- **Sites qui refusent les lectures automatiques** : solutiondemocratique.fr,
+  upr.fr, glucks2027.fr et nousfrance.fr répondent à curl, pas au client Node.
+
 ### Refonte du 29 décembre 2026 : ce qui reste ouvert
 - **Philippe Petit** (UDEM, Martinique) et **Serge Tinland** : une seule source
   (franceinfo, 29 décembre). Non enregistrés tant qu'une seconde rédaction ne

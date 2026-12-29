@@ -9,7 +9,7 @@ export default function LienRetour({ href, libelle }: { href: string; libelle: s
   return (
     <Link
       href={href}
-      className="group inline-flex items-center gap-1.5 text-sm text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100"
+      className="group inline-flex items-center gap-1.5 text-sm text-encre-600 transition-colors hover:text-encre-900 dark:text-encre-400 dark:hover:text-encre-100"
     >
       <span aria-hidden="true" className="transition-transform group-hover:-translate-x-0.5">
         ←

@@ -28,12 +28,12 @@ export default function PageJournal() {
     <div className="space-y-8">
       <header className="space-y-3">
         <DerniereMiseAJour date={derniereMiseAJour} />
-        <h1 className="text-3xl font-semibold">Journal des données</h1>
-        <p className="max-w-2xl text-lg leading-relaxed text-stone-700 dark:text-stone-300">
+        <h1 className="titre-page">Journal des données</h1>
+        <p className="max-w-2xl text-lg leading-relaxed text-encre-700 dark:text-encre-300">
           Un site qui corrige ses données sans le dire demande une confiance qu’il n’a pas
           méritée. Voici chaque modification, sa date, et le lien pour en lire le détail.
         </p>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+        <p className="max-w-2xl text-sm leading-relaxed text-encre-600 dark:text-encre-400">
           Cette liste n’est pas tenue à la main : elle est dérivée de l’historique du dépôt, en ne
           retenant que les modifications qui touchent réellement un fichier de données. Les
           changements d’affichage n’y figurent pas.
@@ -43,12 +43,12 @@ export default function PageJournal() {
       <ol className="space-y-3">
         {journal.map((entree) => (
           <li key={entree.commit} className="carte flex flex-col gap-1 p-4 sm:flex-row sm:gap-5">
-            <span className="shrink-0 text-sm tabular-nums text-stone-600 sm:w-36 dark:text-stone-400">
+            <span className="shrink-0 text-sm tabular-nums text-encre-600 sm:w-36 dark:text-encre-400">
               {formaterDate(entree.date)}
             </span>
             <span className="min-w-0 flex-1 space-y-1">
               <span className="block text-sm">{entree.resume}</span>
-              <span className="block text-xs text-stone-600 dark:text-stone-400">
+              <span className="block text-xs text-encre-600 dark:text-encre-400">
                 {entree.fichiers.map((f) => LIBELLES_FICHIER[f] ?? f).join(' · ')} ·{' '}
                 <a
                   href={`${DEPOT}/commit/${entree.commit}`}
@@ -66,7 +66,7 @@ export default function PageJournal() {
         ))}
       </ol>
 
-      <p className="max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+      <p className="max-w-2xl text-sm leading-relaxed text-encre-600 dark:text-encre-400">
         Une erreur à signaler ?{' '}
         <Link href="/a-propos/" className="lien">
           La page À propos

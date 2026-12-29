@@ -32,7 +32,7 @@ function IconePage() {
       strokeWidth="1.8"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className="mt-0.5 shrink-0 text-stone-500 dark:text-stone-400"
+      className="mt-0.5 shrink-0 text-encre-500 dark:text-encre-400"
     >
       <circle cx="12" cy="12" r="9" />
       <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
@@ -53,7 +53,7 @@ function IconePdf() {
       strokeWidth="1.8"
       strokeLinecap="round"
       strokeLinejoin="round"
-      className="mt-0.5 shrink-0 text-stone-500 dark:text-stone-400"
+      className="mt-0.5 shrink-0 text-encre-500 dark:text-encre-400"
     >
       <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z" />
       <path d="M14 3v5h5" />
@@ -83,7 +83,7 @@ function Ligne({ document: doc }: { document: DocumentProgramme }) {
           href={doc.url}
           target="_blank"
           rel="noopener noreferrer nofollow"
-          className="font-medium underline decoration-stone-300 underline-offset-2 hover:decoration-stone-700 dark:decoration-stone-600"
+          className="font-medium underline decoration-encre-300 underline-offset-2 hover:decoration-encre-700 dark:decoration-encre-600"
         >
           {doc.titre}
           <span aria-hidden="true"> ↗</span>
@@ -91,7 +91,7 @@ function Ligne({ document: doc }: { document: DocumentProgramme }) {
             {estPdf ? ' (fichier PDF, nouvelle fenêtre)' : ' (page web, nouvelle fenêtre)'}
           </span>
         </a>
-        <p className="text-xs text-stone-600 dark:text-stone-400">
+        <p className="text-xs text-encre-600 dark:text-encre-400">
           {nature} en {LIBELLES_FORMAT_DOCUMENT[doc.format]}
           {estPdf && (
             <>
@@ -111,7 +111,7 @@ function Ligne({ document: doc }: { document: DocumentProgramme }) {
             <> · page sans date, relevée le {formaterDate(doc.derniere_verification)}</>
           )}
         </p>
-        <p className="text-xs text-stone-600 dark:text-stone-400">
+        <p className="text-xs text-encre-600 dark:text-encre-400">
           {doc.publie_par === 'candidat'
             ? `Publié par ${doc.editeur}`
             : `Publié par ${doc.editeur}, le parti et non le candidat`}
@@ -122,7 +122,7 @@ function Ligne({ document: doc }: { document: DocumentProgramme }) {
                 href={doc.page_source}
                 target="_blank"
                 rel="noopener noreferrer nofollow"
-                className="underline decoration-stone-300 underline-offset-2 hover:decoration-stone-700 dark:decoration-stone-600"
+                className="underline decoration-encre-300 underline-offset-2 hover:decoration-encre-700 dark:decoration-encre-600"
               >
                 page d&apos;origine
                 <span className="sr-only"> (nouvelle fenêtre)</span>

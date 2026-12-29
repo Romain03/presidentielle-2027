@@ -81,17 +81,17 @@ export default function Questionnaire({
   if (etape === 'accueil') {
     return (
       <section className="mx-auto max-w-2xl space-y-6 py-2 sm:py-8">
-        <h1 ref={titre} tabIndex={-1} className="text-4xl font-semibold outline-none sm:text-5xl">
+        <h1 ref={titre} tabIndex={-1} className="titre-page outline-none">
           De quels candidats êtes-vous proche ?
         </h1>
-        <p className="text-lg leading-relaxed text-stone-700 dark:text-stone-300">
+        <p className="text-lg leading-relaxed text-encre-700 dark:text-encre-300">
           {questions.length} mesures concrètes. Donnez votre avis, puis découvrez les candidats
           qui ont pris les mêmes positions.
         </p>
         <button type="button" onClick={() => setEtape('questions')} className="bouton">
           Commencer
         </button>
-        <ul className="space-y-2 border-t border-stone-900/10 pt-5 text-sm leading-relaxed text-stone-700 dark:border-white/15 dark:text-stone-300">
+        <ul className="space-y-2 border-t border-encre-900/10 pt-5 text-sm leading-relaxed text-encre-700 dark:border-white/15 dark:text-encre-300">
           <li>Vos réponses restent dans votre navigateur. Rien n’est envoyé ni enregistré.</li>
           <li>Les noms des candidats n’apparaissent qu’à la fin.</li>
           <li>Le résultat mesure une proximité sur des mesures. Ce n’est pas une consigne de vote.</li>
@@ -106,7 +106,7 @@ export default function Questionnaire({
     return (
       <section className="mx-auto max-w-2xl space-y-6">
         <div className="space-y-2">
-          <div className="flex items-baseline justify-between text-sm text-stone-600 dark:text-stone-400">
+          <div className="flex items-baseline justify-between text-sm text-encre-600 dark:text-encre-400">
             <span>{question.theme.libelle}</span>
             <span className="tabular-nums">
               Question {index + 1} sur {questions.length}
@@ -118,10 +118,10 @@ export default function Questionnaire({
             aria-valuemin={0}
             aria-valuemax={questions.length}
             aria-valuenow={index + 1}
-            className="h-1.5 overflow-hidden rounded-full bg-stone-900/10 dark:bg-white/15"
+            className="h-1.5 overflow-hidden rounded-full bg-encre-900/10 dark:bg-white/15"
           >
             <div
-              className="h-full rounded-full bg-stone-900 transition-[width] dark:bg-stone-100"
+              className="h-full rounded-full bg-primaire transition-[width] dark:bg-primaire-clair"
               style={{ width: `${((index + 1) / questions.length) * 100}%` }}
             />
           </div>
@@ -135,7 +135,7 @@ export default function Questionnaire({
           >
             {question.intitule}
           </h1>
-          <p className="leading-relaxed text-stone-700 dark:text-stone-300">{question.contexte}</p>
+          <p className="leading-relaxed text-encre-700 dark:text-encre-300">{question.contexte}</p>
         </div>
 
         <div role="group" aria-label="Votre réponse" className="grid gap-2.5">
@@ -188,10 +188,10 @@ export default function Questionnaire({
     return (
       <section className="mx-auto max-w-2xl space-y-6">
         <div className="space-y-3">
-          <h1 ref={titre} tabIndex={-1} className="text-3xl font-semibold outline-none">
+          <h1 ref={titre} tabIndex={-1} className="titre-section outline-none">
             Quels thèmes comptent le plus pour vous ?
           </h1>
-          <p className="leading-relaxed text-stone-700 dark:text-stone-300">
+          <p className="leading-relaxed text-encre-700 dark:text-encre-300">
             Ils compteront double. Vous pouvez n’en choisir aucun.
           </p>
         </div>
@@ -284,17 +284,17 @@ function ResultatsQuestionnaire({
   return (
     <div className="mx-auto max-w-3xl space-y-8">
       <header className="space-y-3">
-        <h1 ref={titre} tabIndex={-1} className="text-3xl font-semibold outline-none sm:text-4xl">
+        <h1 ref={titre} tabIndex={-1} className="titre-page outline-none">
           Votre résultat
         </h1>
         {classes.length > 0 ? (
-          <p className="max-w-2xl leading-relaxed text-stone-700 dark:text-stone-300">
+          <p className="max-w-2xl leading-relaxed text-encre-700 dark:text-encre-300">
             C’est une proximité sur {questionsRepondues}{' '}
             {pluriel(questionsRepondues, 'mesure', 'mesures')}, pas une consigne de vote. Quelques
             points d’écart ne veulent rien dire, surtout quand peu de questions sont comparées.
           </p>
         ) : (
-          <p className="max-w-2xl leading-relaxed text-stone-700 dark:text-stone-300">
+          <p className="max-w-2xl leading-relaxed text-encre-700 dark:text-encre-300">
             Vous avez donné trop peu d’avis pour calculer un résultat. Répondez à quelques
             questions de plus.
           </p>
@@ -337,7 +337,7 @@ function ResultatsQuestionnaire({
           <h2 id="non-classes" className="text-xl font-semibold">
             Pas assez de positions connues
           </h2>
-          <p className="max-w-2xl text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+          <p className="max-w-2xl text-sm leading-relaxed text-encre-700 dark:text-encre-300">
             Nous n’avons pas trouvé assez de positions claires de ces candidats sur vos questions.
             Ils n’ont donc pas de score. Cela ne dit rien de leur programme.
           </p>
@@ -346,10 +346,10 @@ function ResultatsQuestionnaire({
               <li key={id}>
                 <Link
                   href={`/candidats/${id}/`}
-                  className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-stone-900/15 px-3.5 text-sm hover:bg-creme-ombre dark:border-nuit-bord dark:hover:bg-nuit-clair"
+                  className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-encre-900/15 px-3.5 text-sm hover:bg-papier-ombre dark:border-nuit-bord dark:hover:bg-nuit-clair"
                 >
                   {nomComplet(parId.get(id)!)}
-                  <span className="text-xs text-stone-600 dark:text-stone-400">{comparees}</span>
+                  <span className="text-xs text-encre-600 dark:text-encre-400">{comparees}</span>
                 </Link>
               </li>
             ))}
@@ -397,14 +397,14 @@ function LigneCandidat({
             </span>
             <span
               aria-hidden="true"
-              className="block h-2 overflow-hidden rounded-full bg-stone-900/10 dark:bg-white/15"
+              className="block h-2 overflow-hidden rounded-full bg-encre-900/10 dark:bg-white/15"
             >
               <span
-                className="block h-full rounded-full bg-stone-800 dark:bg-stone-200"
+                className="block h-full rounded-full bg-primaire dark:bg-primaire-clair"
                 style={{ width: `${affinite.score}%` }}
               />
             </span>
-            <span className="flex justify-between gap-3 text-xs text-stone-600 dark:text-stone-400">
+            <span className="flex justify-between gap-3 text-xs text-encre-600 dark:text-encre-400">
               <span>
                 {affinite.comparees} questions comparées sur {repondues}
               </span>
@@ -413,7 +413,7 @@ function LigneCandidat({
             </span>
           </span>
         </summary>
-        <div className="space-y-5 border-t border-stone-900/10 p-4 dark:border-white/10">
+        <div className="space-y-5 border-t border-encre-900/10 p-4 dark:border-white/10">
           <p className="flex flex-wrap gap-x-5 text-sm">
             <Link href={`/candidats/${candidat.id}/`} className="lien py-1">
               Voir sa fiche
@@ -431,7 +431,7 @@ function LigneCandidat({
               <section key={theme.id} className="space-y-2.5">
                 <h3 className="flex items-baseline justify-between gap-3 font-semibold">
                   {theme.libelle}
-                  <span className="text-sm font-normal tabular-nums text-stone-600 dark:text-stone-400">
+                  <span className="text-sm font-normal tabular-nums text-encre-600 dark:text-encre-400">
                     {accords.length > 0
                       ? `${Math.round((accords.reduce((s, a) => s + a, 0) / accords.length) * 100)} %`
                       : 'non comparé'}
@@ -441,12 +441,12 @@ function LigneCandidat({
                   {lignes.map(({ question, reponse, position }) => (
                     <li
                       key={question.id}
-                      className="space-y-1 border-l-2 border-stone-900/15 pl-3 text-sm leading-relaxed dark:border-white/20"
+                      className="space-y-1 border-l-2 border-encre-900/15 pl-3 text-sm leading-relaxed dark:border-white/20"
                     >
                       <Link href={`/pour-ou-contre/${question.id}/`} className="font-medium hover:underline">
                         {question.intitule}
                       </Link>
-                      <p className="text-stone-700 dark:text-stone-300">
+                      <p className="text-encre-700 dark:text-encre-300">
                         Vous : {libelleReponse(reponse).toLowerCase()}. Position :{' '}
                         <strong className="font-semibold">
                           {position ? LIBELLES_AVIS[position.avis].toLowerCase() : 'non communiquée'}

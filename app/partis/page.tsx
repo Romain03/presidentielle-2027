@@ -17,8 +17,8 @@ export default function PagePartis() {
     <div className="space-y-5">
       <header className="space-y-2">
         <DerniereMiseAJour date={derniereMiseAJour} />
-        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Partis</h1>
-        <p className="max-w-2xl text-sm text-stone-700 dark:text-stone-300">
+        <h1 className="titre-page">Partis</h1>
+        <p className="max-w-2xl text-sm text-encre-700 dark:text-encre-300">
           Ordre alphabétique. La famille politique sert de repère pour le filtre des candidats ;
           sa construction est expliquée dans la{' '}
           <Link href="/methodologie/" className="underline underline-offset-2">
@@ -41,12 +41,12 @@ export default function PagePartis() {
                 <span className="block font-medium">
                   {parti.nom} ({parti.sigle})
                 </span>
-                <span className="block text-sm text-stone-600 dark:text-stone-400">
+                <span className="block text-sm text-encre-600 dark:text-encre-400">
                   {LIBELLES_FAMILLE[parti.famille]}
                   {parti.fondation !== null && ` · fondé en ${parti.fondation.annee}`}
                 </span>
                 {parti.dirigeant !== null && (
-                  <span className="block text-xs text-stone-600 dark:text-stone-400">
+                  <span className="block text-xs text-encre-600 dark:text-encre-400">
                     {parti.dirigeant.fonction ?? 'Direction'} : {parti.dirigeant.nom}
                   </span>
                 )}
@@ -57,7 +57,7 @@ export default function PagePartis() {
                     fiche du parti, avec sa source. */}
                 <span className="mt-2 block space-y-1">
                   {candidats.length === 0 ? (
-                    <span className="text-sm text-stone-600 dark:text-stone-400">
+                    <span className="text-sm text-encre-600 dark:text-encre-400">
                       Aucun candidat recensé
                     </span>
                   ) : (

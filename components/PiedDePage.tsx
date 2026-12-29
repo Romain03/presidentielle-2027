@@ -23,10 +23,10 @@ const GROUPES = [
 
 export default function PiedDePage() {
   return (
-    <footer className="zone-sure-bas mt-8 border-t border-stone-900/10 bg-creme-ombre dark:border-nuit-bord dark:bg-nuit-clair">
-      <div className="gouttiere mx-auto grid w-full max-w-6xl gap-8 py-10 text-sm text-stone-700 sm:grid-cols-[2fr_1fr_1fr] dark:text-stone-300">
+    <footer className="zone-sure-bas mt-12 border-t border-encre-900/10 bg-papier-ombre dark:border-nuit-bord dark:bg-nuit-clair">
+      <div className="gouttiere mx-auto grid w-full max-w-6xl gap-8 py-10 text-sm text-encre-700 sm:grid-cols-[2fr_1fr_1fr] dark:text-encre-300">
         <div className="max-w-sm space-y-2">
-          <p className="font-serif text-lg font-semibold">Présidentielle 2027</p>
+          <p className="font-titre text-xl font-extrabold">Présidentielle 2027</p>
           <p>
             Site indépendant, sans publicité. Chaque information renvoie à sa source.
           </p>

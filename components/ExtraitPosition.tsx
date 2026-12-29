@@ -11,7 +11,7 @@ export default function ExtraitPosition({ position }: { position: PositionQuesti
   const media = new URL(position.source.url).hostname.replace(/^www\./, '');
   return (
     <div className="space-y-1.5">
-      <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+      <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
         {presse && <>D’après {media} : </>}« {position.extrait} »
       </p>
       <LienSource source={position.source} />

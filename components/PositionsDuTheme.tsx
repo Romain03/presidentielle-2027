@@ -52,7 +52,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
               type="checkbox"
               checked={masquerVides}
               onChange={(e) => setMasquerVides(e.target.checked)}
-              className="size-4.5 rounded border-stone-400"
+              className="size-4.5 rounded border-encre-400"
             />
             Masquer ceux sans position relevée
           </label>
@@ -62,13 +62,13 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
                 type="checkbox"
                 checked={masquerNonEngages}
                 onChange={(e) => setMasquerNonEngages(e.target.checked)}
-                className="size-4.5 rounded border-stone-400"
+                className="size-4.5 rounded border-encre-400"
               />
               Masquer les pressentis et les retraits ({horsLice})
             </label>
           )}
         </div>
-        <p aria-live="polite" className="text-stone-600 dark:text-stone-400">
+        <p aria-live="polite" className="text-encre-600 dark:text-encre-400">
           {renseignees} sur {retenues.length}{' '}
           {pluriel(retenues.length, 'candidat a une position relevée', 'candidats ont une position relevée')}
           {masquerNonEngages && horsLice > 0 ? ' parmi les candidatures engagées' : ''}
@@ -86,7 +86,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
             Positions des candidats sur ce thème, par ordre alphabétique
           </caption>
           <thead className="hidden sm:table-header-group">
-            <tr className="border-b border-stone-200 dark:border-nuit-bord">
+            <tr className="border-b border-encre-200 dark:border-nuit-bord">
               <th scope="col" className="w-52 p-3 font-semibold">
                 Candidat
               </th>
@@ -101,7 +101,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
           <tbody className="block sm:table-row-group">
             {affichees.length === 0 && (
               <tr className="block sm:table-row">
-                <td colSpan={3} className="block p-4 text-stone-700 sm:table-cell dark:text-stone-300">
+                <td colSpan={3} className="block p-4 text-encre-700 sm:table-cell dark:text-encre-300">
                   Aucune ligne ne correspond aux filtres cochés.{' '}
                   {masqueesHorsLice > 0
                     ? `${masqueesHorsLice} ${pluriel(masqueesHorsLice, 'position relevée est portée', 'positions relevées sont portées')} par une candidature retirée ou pressentie : décochez « Masquer les pressentis et les retraits » pour ${pluriel(masqueesHorsLice, 'la', 'les')} lire.`
@@ -112,7 +112,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
             {affichees.map(({ candidat, propositions }) => (
               <tr
                 key={candidat.id}
-                className="block border-b border-stone-200 last:border-0 sm:table-row dark:border-nuit-bord"
+                className="block border-b border-encre-200 last:border-0 sm:table-row dark:border-nuit-bord"
               >
                 <th scope="row" className="block p-3 pb-1.5 text-left align-top font-normal sm:table-cell sm:pb-3">
                   <span
@@ -126,7 +126,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
                     >
                       {nomComplet(candidat)}
                     </Link>
-                    <span className="block text-xs text-stone-600 dark:text-stone-400">
+                    <span className="block text-xs text-encre-600 dark:text-encre-400">
                       {candidat.parti ? candidat.parti.sigle : 'Sans étiquette'}
                     </span>
                     </span>
@@ -135,7 +135,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
 
                 <td className="block px-3 pb-3 pt-0 align-top sm:table-cell sm:p-3">
                   {propositions.length === 0 ? (
-                    <span className="text-stone-600 dark:text-stone-400">
+                    <span className="text-encre-600 dark:text-encre-400">
                       Rien relevé par ce site à ce jour
                     </span>
                   ) : (
@@ -145,11 +145,11 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
                           <BadgeNature proposition={proposition} />
                           <p className="leading-relaxed">{proposition.resume}</p>
                           {proposition.indicateurs.length > 0 && (
-                            <ul className="flex flex-wrap gap-x-4 gap-y-0.5 text-xs text-stone-600 dark:text-stone-400">
+                            <ul className="flex flex-wrap gap-x-4 gap-y-0.5 text-xs text-encre-600 dark:text-encre-400">
                               {proposition.indicateurs.map((indicateur) => (
                                 <li key={indicateur.libelle}>
                                   {indicateur.libelle} :{' '}
-                                  <span className="font-medium tabular-nums text-stone-900 dark:text-stone-100">
+                                  <span className="font-medium tabular-nums text-encre-900 dark:text-encre-100">
                                     {formaterIndicateur(indicateur)}
                                   </span>
                                 </li>
@@ -170,7 +170,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
                   }
                 >
                   {propositions.length === 0 ? (
-                    <span aria-hidden="true" className="text-stone-600 dark:text-stone-400">
+                    <span aria-hidden="true" className="text-encre-600 dark:text-encre-400">
                       -
                     </span>
                   ) : (
@@ -178,7 +178,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
                       {propositions.map((proposition) => (
                         <div key={proposition.id}>
                           <SourcesCompactes sources={proposition.sources} />
-                          <p className="text-xs text-stone-600 dark:text-stone-400">
+                          <p className="text-xs text-encre-600 dark:text-encre-400">
                             Relevé le {formaterDateCourte(proposition.derniere_verification)}
                           </p>
                         </div>

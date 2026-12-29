@@ -31,7 +31,7 @@ export default function NavigationPrincipale({
   if (variante === 'ligne') {
     return (
       <nav aria-label="Navigation principale" className="hidden lg:block">
-        <ul className="flex items-center gap-5 text-sm">
+        <ul className="flex items-center gap-1 text-[0.9375rem]">
           {liens.map((lien) => {
             const courant = estCourant(chemin, lien.href);
             return (
@@ -39,11 +39,11 @@ export default function NavigationPrincipale({
                 <Link
                   href={lien.href}
                   aria-current={courant ? 'page' : undefined}
-                  className={
+                  className={`inline-flex min-h-10 items-center rounded-full px-3.5 transition-colors ${
                     courant
-                      ? 'font-medium text-stone-900 underline decoration-ocre decoration-2 underline-offset-[6px] dark:text-stone-100 dark:decoration-ocre-clair'
-                      : 'text-stone-600 transition-colors hover:text-stone-900 dark:text-stone-400 dark:hover:text-stone-100'
-                  }
+                      ? 'bg-white font-semibold text-primaire-fonce'
+                      : 'text-white/85 hover:bg-white/12 hover:text-white'
+                  }`}
                 >
                   {lien.libelle}
                 </Link>
@@ -72,8 +72,8 @@ export default function NavigationPrincipale({
                 aria-current={courant ? 'page' : undefined}
                 className={`inline-flex min-h-10 items-center rounded-full px-3.5 text-sm transition-colors ${
                   courant
-                    ? 'bg-stone-900 font-medium text-creme dark:bg-stone-100 dark:text-nuit'
-                    : 'text-stone-600 hover:bg-creme-ombre hover:text-stone-900 dark:text-stone-400 dark:hover:bg-nuit-clair dark:hover:text-stone-100'
+                    ? 'bg-white font-semibold text-primaire-fonce'
+                    : 'text-white/85 hover:bg-white/12 hover:text-white'
                 }`}
               >
                 {lien.libelle}

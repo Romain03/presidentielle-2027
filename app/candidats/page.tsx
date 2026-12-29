@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
-import DerniereMiseAJour from '@/components/DerniereMiseAJour';
+import AppelQuestionnaire from '@/components/AppelQuestionnaire';
+import EntetePage from '@/components/EntetePage';
 import FiltresCandidats from '@/components/FiltresCandidats';
-import { derniereMiseAJour, partis } from '@/lib/data';
+import { derniereMiseAJour, partis, statistiques } from '@/lib/data';
 import { resumesCandidats } from '@/lib/vues';
 
 export const metadata: Metadata = {
@@ -21,17 +22,16 @@ export default function PageCandidats() {
   }));
 
   return (
-    <div className="space-y-5">
-      <header className="space-y-2">
-        <DerniereMiseAJour date={derniereMiseAJour} />
-        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Candidats</h1>
-        <p className="max-w-2xl text-sm text-stone-700 dark:text-stone-300">
-          Ordre alphabétique par nom de famille. Les parrainages n’étant pas encore déposés
-          auprès du Conseil constitutionnel, cette liste n’est pas définitive.
+    <div className="space-y-8">
+      <EntetePage etiquette={`${statistiques.enLice} candidatures déclarées`} titre="Les candidats" date={derniereMiseAJour}>
+        <p>
+          Ordre alphabétique. La liste officielle sera connue après le dépôt des parrainages.
         </p>
-      </header>
+      </EntetePage>
 
       <FiltresCandidats candidats={candidats} partis={resumesPartis} />
+
+      <AppelQuestionnaire />
     </div>
   );
 }

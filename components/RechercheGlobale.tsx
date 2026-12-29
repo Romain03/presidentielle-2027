@@ -166,7 +166,7 @@ export default function RechercheGlobale() {
         type="button"
         onClick={ouvrir}
         aria-label="Rechercher sur le site"
-        className="inline-flex shrink-0 items-center gap-2 rounded-full border border-stone-900/10 bg-white/70 px-2.5 py-2 text-sm text-stone-600 transition-colors hover:border-stone-900/20 hover:bg-white hover:text-stone-900 sm:px-3.5 dark:border-nuit-bord dark:bg-nuit-clair/70 dark:text-stone-400 dark:hover:border-stone-500 dark:hover:bg-nuit-clair dark:hover:text-stone-100"
+        className="inline-flex shrink-0 items-center gap-2 rounded-full border border-white/25 bg-white/10 px-2.5 py-2 text-sm text-white transition-colors hover:border-white/50 hover:bg-white/20 sm:px-3.5"
       >
         <IconeLoupe />
         <span className="hidden sm:inline">Rechercher</span>
@@ -175,19 +175,19 @@ export default function RechercheGlobale() {
       {ouvert &&
         createPortal(
           <div
-            className="fondu fixed inset-0 z-50 flex items-stretch justify-center bg-stone-900/40 backdrop-blur-sm sm:items-start sm:p-4 sm:pt-[10vh]"
+            className="fondu fixed inset-0 z-50 flex items-stretch justify-center bg-encre-900/40 backdrop-blur-sm sm:items-start sm:p-4 sm:pt-[10vh]"
             onClick={fermer}
           >
             <div
               role="dialog"
               aria-modal="true"
               aria-label="Recherche"
-              className="surgissement zone-sure-haut flex h-full w-full flex-col overflow-hidden border-stone-900/10 bg-creme shadow-2xl sm:h-auto sm:max-h-[70vh] sm:max-w-2xl sm:rounded-2xl sm:border dark:border-nuit-bord dark:bg-nuit-clair"
+              className="surgissement zone-sure-haut flex h-full w-full flex-col overflow-hidden border-encre-900/10 bg-papier text-encre-900 shadow-2xl dark:text-encre-100 sm:h-auto sm:max-h-[70vh] sm:max-w-2xl sm:rounded-2xl sm:border dark:border-nuit-bord dark:bg-nuit-clair"
               onClick={(e) => e.stopPropagation()}
               onKeyDown={auClavierDeLaFenetre}
             >
-              <div className="flex items-center gap-1 border-b border-stone-900/10 px-3 transition-colors focus-within:border-ocre dark:border-nuit-bord dark:focus-within:border-ocre-clair">
-                <IconeLoupe taille={20} className="ml-1 shrink-0 text-stone-400" />
+              <div className="flex items-center gap-1 border-b border-encre-900/10 px-3 transition-colors focus-within:border-primaire dark:border-nuit-bord dark:focus-within:border-primaire-clair">
+                <IconeLoupe taille={20} className="ml-1 shrink-0 text-encre-400" />
                 <label htmlFor="recherche-champ" className="sr-only">
                   Rechercher un candidat, un parti ou une proposition
                 </label>
@@ -208,7 +208,7 @@ export default function RechercheGlobale() {
                   onChange={(e) => setRequete(e.target.value)}
                   onKeyDown={auClavierDuChamp}
                   placeholder="Candidat, parti, proposition…"
-                  className="w-full min-w-0 bg-transparent py-4 text-base outline-none focus-visible:outline-none placeholder:text-stone-400 [&::-webkit-search-cancel-button]:appearance-none"
+                  className="w-full min-w-0 bg-transparent py-4 text-base outline-none focus-visible:outline-none placeholder:text-encre-400 [&::-webkit-search-cancel-button]:appearance-none"
                 />
 
                 {requete.length > 0 && (
@@ -219,7 +219,7 @@ export default function RechercheGlobale() {
                       champ.current?.focus();
                     }}
                     aria-label="Effacer la recherche"
-                    className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-stone-500 transition-colors hover:bg-creme-ombre hover:text-stone-900 sm:h-9 sm:w-9 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+                    className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-encre-500 transition-colors hover:bg-papier-ombre hover:text-encre-900 sm:h-9 sm:w-9 dark:hover:bg-encre-800 dark:hover:text-encre-100"
                   >
                     <span aria-hidden="true" className="block h-5 w-5 leading-5">
                       ⨯
@@ -231,7 +231,7 @@ export default function RechercheGlobale() {
                   type="button"
                   onClick={fermer}
                   aria-label="Fermer la recherche"
-                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-stone-500 transition-colors hover:bg-creme-ombre hover:text-stone-900 sm:h-9 sm:w-9 dark:hover:bg-stone-800 dark:hover:text-stone-100"
+                  className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-encre-500 transition-colors hover:bg-papier-ombre hover:text-encre-900 sm:h-9 sm:w-9 dark:hover:bg-encre-800 dark:hover:text-encre-100"
                 >
                   <span aria-hidden="true" className="block h-5 w-5 text-lg leading-5">
                     ✕
@@ -241,18 +241,18 @@ export default function RechercheGlobale() {
 
               <div ref={liste} className="zone-sure-bas min-h-0 flex-1 overflow-y-auto">
                 {index.statut === 'chargement' && (
-                  <p className="px-4 py-6 text-sm text-stone-600 dark:text-stone-400">
+                  <p className="px-4 py-6 text-sm text-encre-600 dark:text-encre-400">
                     Chargement de l’index…
                   </p>
                 )}
 
                 {index.statut === 'erreur' && (
-                  <div className="space-y-2 px-4 py-6 text-sm text-stone-600 dark:text-stone-400">
+                  <div className="space-y-2 px-4 py-6 text-sm text-encre-600 dark:text-encre-400">
                     <p>L’index de recherche n’a pas pu être chargé.</p>
                     <button
                       type="button"
                       onClick={() => void charger()}
-                      className="rounded-md border border-stone-300 px-2.5 py-1 text-xs hover:border-stone-500 dark:border-stone-700 dark:hover:border-stone-500"
+                      className="rounded-md border border-encre-300 px-2.5 py-1 text-xs hover:border-encre-500 dark:border-encre-700 dark:hover:border-encre-500"
                     >
                       Réessayer
                     </button>
@@ -260,20 +260,20 @@ export default function RechercheGlobale() {
                 )}
 
                 {index.statut === 'pret' && saisie === 0 && (
-                  <p className="px-4 py-6 text-sm text-stone-600 dark:text-stone-400">
+                  <p className="px-4 py-6 text-sm text-encre-600 dark:text-encre-400">
                     Un nom de candidat, un parti, un mot d’une proposition - la recherche
                     parcourt les {index.entrees.length} fiches du site.
                   </p>
                 )}
 
                 {index.statut === 'pret' && tropCourt && (
-                  <p className="px-4 py-6 text-sm text-stone-600 dark:text-stone-400">
+                  <p className="px-4 py-6 text-sm text-encre-600 dark:text-encre-400">
                     Saisissez au moins {LONGUEUR_MINIMALE} lettres.
                   </p>
                 )}
 
                 {index.statut === 'pret' && cherchable && ordonnes.length === 0 && (
-                  <p className="px-4 py-6 text-sm text-stone-600 dark:text-stone-400">
+                  <p className="px-4 py-6 text-sm text-encre-600 dark:text-encre-400">
                     Aucun résultat pour « {requete.trim()} ».
                   </p>
                 )}
@@ -295,7 +295,7 @@ export default function RechercheGlobale() {
                       <div key={groupe.type} role="group" aria-labelledby={`groupe-${groupe.type}`}>
                         <h2
                           id={`groupe-${groupe.type}`}
-                          className="px-4 pb-1 pt-3 text-xs font-semibold uppercase tracking-wide text-stone-600 dark:text-stone-400"
+                          className="px-4 pb-1 pt-3 text-xs font-semibold uppercase tracking-wide text-encre-600 dark:text-encre-400"
                         >
                           {LIBELLES_TYPE[groupe.type]}
                         </h2>
@@ -313,11 +313,11 @@ export default function RechercheGlobale() {
                               onClick={() => setOuvert(false)}
                               onMouseMove={() => setActif(ordonnes.indexOf(entree))}
                               className={`block px-4 py-3 ${
-                                choisi ? 'bg-creme-ombre dark:bg-stone-800' : ''
+                                choisi ? 'bg-papier-ombre dark:bg-encre-800' : ''
                               }`}
                             >
                               <span className="block text-sm font-medium">{entree.titre}</span>
-                              <span className="block text-xs text-stone-600 dark:text-stone-400">
+                              <span className="block text-xs text-encre-600 dark:text-encre-400">
                                 {entree.sousTitre}
                               </span>
                             </Link>

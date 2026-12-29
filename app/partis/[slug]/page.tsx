@@ -54,19 +54,18 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
       <header className="space-y-4">
         <LienRetour href="/partis/" libelle="Tous les partis" />
         <DerniereMiseAJour date={parti.derniere_verification} />
-        <h1
-          className="border-l-4 pl-4 text-3xl font-semibold sm:text-4xl"
+        <h1 className="titre-page"
           style={{ borderLeftColor: parti.couleur }}
         >
           {parti.nom}
-          <span className="block text-lg font-normal text-stone-600 dark:text-stone-400">
+          <span className="block text-lg font-normal text-encre-600 dark:text-encre-400">
             {parti.sigle}
           </span>
         </h1>
 
         <dl className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
           <div>
-            <dt className="text-xs text-stone-600 dark:text-stone-400">Famille politique</dt>
+            <dt className="text-xs text-encre-600 dark:text-encre-400">Famille politique</dt>
             <dd className="text-sm">
               <Link href={`/familles/${parti.famille}/`} className="lien">
                 {LIBELLES_FAMILLE[parti.famille]}
@@ -75,10 +74,10 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
           </div>
 
           <div>
-            <dt className="text-xs text-stone-600 dark:text-stone-400">Fondation</dt>
+            <dt className="text-xs text-encre-600 dark:text-encre-400">Fondation</dt>
             <dd className="space-y-0.5 text-sm">
               {parti.fondation === null ? (
-                <span className="text-stone-600 dark:text-stone-400">Non renseignée</span>
+                <span className="text-encre-600 dark:text-encre-400">Non renseignée</span>
               ) : (
                 <>
                   <span className="block tabular-nums">{parti.fondation.annee}</span>
@@ -89,16 +88,16 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
           </div>
 
           <div>
-            <dt className="text-xs text-stone-600 dark:text-stone-400">Direction</dt>
+            <dt className="text-xs text-encre-600 dark:text-encre-400">Direction</dt>
             <dd className="space-y-0.5 text-sm">
               {parti.dirigeant === null ? (
-                <span className="text-stone-600 dark:text-stone-400">Non renseignée</span>
+                <span className="text-encre-600 dark:text-encre-400">Non renseignée</span>
               ) : (
                 <>
                   <span className="block">
                     {parti.dirigeant.nom}
                     {parti.dirigeant.fonction !== null && (
-                      <span className="text-stone-600 dark:text-stone-400">
+                      <span className="text-encre-600 dark:text-encre-400">
                         {' '}
                         ({parti.dirigeant.fonction.toLowerCase()})
                       </span>
@@ -111,21 +110,21 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
           </div>
 
           <div>
-            <dt className="text-xs text-stone-600 dark:text-stone-400">
+            <dt className="text-xs text-encre-600 dark:text-encre-400">
               Nuance du ministère de l’Intérieur
             </dt>
             <dd className="text-sm">
               {parti.nuance_ministerielle !== null ? (
                 `${parti.nuance_ministerielle.code} - ${parti.nuance_ministerielle.libelle}`
               ) : (
-                <span className="text-stone-600 dark:text-stone-400">Non renseignée</span>
+                <span className="text-encre-600 dark:text-encre-400">Non renseignée</span>
               )}
             </dd>
           </div>
 
           {parti.site_officiel !== null && (
             <div className="sm:col-span-2">
-              <dt className="text-xs text-stone-600 dark:text-stone-400">Site officiel</dt>
+              <dt className="text-xs text-encre-600 dark:text-encre-400">Site officiel</dt>
               <dd className="text-sm">
                 <a
                   href={parti.site_officiel}
@@ -148,7 +147,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
           Positionnement déclaré
         </h2>
         {parti.positionnement_declare === null ? (
-          <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+          <p className="text-sm leading-relaxed text-encre-600 dark:text-encre-400">
             Aucune formulation du parti sur lui-même n’a été relevée et sourcée à ce stade. Le
             site ne reprend pas les caractérisations faites par des tiers - ni celles de la
             presse, ni celles des encyclopédies - parce qu’elles engagent leur auteur, pas le
@@ -156,7 +155,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
           </p>
         ) : (
           <div className="space-y-1.5">
-            <blockquote className="border-l-2 border-stone-900/20 pl-3.5 font-serif text-lg italic leading-relaxed dark:border-white/20">
+            <blockquote className="border-l-2 border-encre-900/20 pl-3.5 font-titre text-lg italic leading-relaxed dark:border-white/20">
               «&nbsp;{parti.positionnement_declare.texte}&nbsp;»
             </blockquote>
             <LienSource source={parti.positionnement_declare.source} />
@@ -169,7 +168,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
           Processus de désignation
         </h2>
         {parti.processus_designation === null ? (
-          <p className="text-sm text-stone-600 dark:text-stone-400">
+          <p className="text-sm text-encre-600 dark:text-encre-400">
             Aucun processus de désignation sourcé n’est renseigné à ce stade.
           </p>
         ) : (
@@ -178,11 +177,11 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
               {LIBELLES_DESIGNATION[parti.processus_designation.type] ??
                 parti.processus_designation.type}
             </p>
-            <p className="leading-relaxed text-stone-700 dark:text-stone-300">
+            <p className="leading-relaxed text-encre-700 dark:text-encre-300">
               {parti.processus_designation.libelle}
             </p>
             {parti.processus_designation.dates.length > 0 && (
-              <p className="text-stone-700 dark:text-stone-300">
+              <p className="text-encre-700 dark:text-encre-300">
                 {parti.processus_designation.dates.map(formaterDate).join(' · ')}
               </p>
             )}
@@ -196,7 +195,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
           Candidats
         </h2>
         {membres.length === 0 ? (
-          <p className="text-sm text-stone-600 dark:text-stone-400">
+          <p className="text-sm text-encre-600 dark:text-encre-400">
             Aucun candidat rattaché à ce parti n’est recensé.
           </p>
         ) : (
@@ -214,7 +213,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
                       <span className="block font-medium">{nomComplet(candidat)}</span>
                       <span className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
                         <BadgeStatut statut={candidat.statut} />
-                        <span className="text-xs text-stone-600 dark:text-stone-400">
+                        <span className="text-xs text-encre-600 dark:text-encre-400">
                           {nombre} {pluriel(nombre, 'proposition', 'propositions')}
                         </span>
                       </span>
@@ -238,7 +237,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
           avant elle donnait deux fois de suite la même information.
         */}
         {membres.length === 0 && (
-          <p className="text-sm text-stone-600 dark:text-stone-400">
+          <p className="text-sm text-encre-600 dark:text-encre-400">
             Aucun candidat n’est rattaché à ce parti à ce stade.
           </p>
         )}
@@ -248,7 +247,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
             {synthese.themesRenseignes.map((bloc) => (
               <section key={bloc.theme.id} className="carte p-5">
                 <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                  <h3 className="font-serif text-lg font-semibold">
+                  <h3 className="font-titre text-lg font-semibold">
                     <Link
                       href={`/themes/${bloc.theme.id}/`}
                       className="underline-offset-2 hover:underline"
@@ -256,7 +255,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
                       {bloc.theme.libelle}
                     </Link>
                   </h3>
-                  <p className="text-sm text-stone-600 dark:text-stone-400">
+                  <p className="text-sm text-encre-600 dark:text-encre-400">
                     {bloc.exprimes}{' '}
                     {pluriel(bloc.exprimes, 'position relevée', 'positions relevées')}
                     {membres.length > 1 && ` sur ${membres.length} candidats`}
@@ -275,7 +274,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
                     return (
                       <li
                         key={proposition.id}
-                        className="space-y-1.5 border-l-2 border-stone-900/10 pl-3.5 dark:border-white/12"
+                        className="space-y-1.5 border-l-2 border-encre-900/10 pl-3.5 dark:border-white/12"
                       >
                         <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
                           {membres.length > 1 && (
@@ -300,7 +299,7 @@ export default async function PageParti({ params }: { params: Promise<{ slug: st
         )}
 
         {synthese.themesMuets.length > 0 && membres.length > 0 && (
-          <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+          <p className="text-sm leading-relaxed text-encre-600 dark:text-encre-400">
             Aucune position n’a été relevée pour ce parti sur :{' '}
             {synthese.themesMuets.map((theme, i) => (
               <span key={theme.id}>

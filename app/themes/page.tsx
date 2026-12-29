@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import DerniereMiseAJour from '@/components/DerniereMiseAJour';
-import { candidats, statistiques, derniereMiseAJour, propositionsDuTheme, themes } from '@/lib/data';
+import AppelQuestionnaire from '@/components/AppelQuestionnaire';
+import EntetePage from '@/components/EntetePage';
+import IconeTheme from '@/components/IconeTheme';
+import { derniereMiseAJour, propositionsDuTheme, themes } from '@/lib/data';
 import { pluriel } from '@/lib/format';
 
 export const metadata: Metadata = {
@@ -12,38 +14,38 @@ export const metadata: Metadata = {
 
 export default function PageThemes() {
   return (
-    <div className="space-y-5">
-      <header className="space-y-2">
-        <DerniereMiseAJour date={derniereMiseAJour} />
-        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Thèmes</h1>
-        <p className="max-w-2xl text-sm text-stone-700 dark:text-stone-300">
-          Ordre alphabétique. Pour chaque thème, les positions de tous les candidats sont
-          présentées côte à côte, avec la même structure et le même niveau de détail.
-        </p>
-      </header>
+    <div className="space-y-8">
+      <EntetePage etiquette={`${themes.length} thèmes`} titre="Les thèmes" date={derniereMiseAJour}>
+        <p>Sur chaque thème, les positions de tous les candidats, présentées de la même façon.</p>
+      </EntetePage>
 
-      <ul className="grid gap-3 sm:grid-cols-2">
+      <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {themes.map((theme) => {
           const nombre = new Set(propositionsDuTheme(theme.id).map((p) => p.candidat_id)).size;
           return (
             <li key={theme.id}>
               <Link
                 href={`/themes/${theme.id}/`}
-                className="block h-full carte carte-interactive p-4"
+                className="carte carte-interactive flex h-full flex-col gap-3 p-5"
               >
-                <span className="block font-medium">{theme.libelle}</span>
-                <span className="mt-1 block text-sm text-stone-600 dark:text-stone-400">
+                <span className="flex items-center gap-3">
+                  <IconeTheme id={theme.id} />
+                  <span className="font-titre text-xl font-bold leading-tight">{theme.libelle}</span>
+                </span>
+                <span className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
                   {theme.description}
                 </span>
-                <span className="mt-2 block text-xs text-stone-600 dark:text-stone-400">
-                  {nombre} des {statistiques.enLice} candidatures engagées{' '}
-                  {pluriel(nombre, 'a une position relevée', 'ont une position relevée')}
+                <span className="mt-auto pt-1 text-sm font-semibold text-primaire dark:text-primaire-clair">
+                  {nombre} {pluriel(nombre, 'candidat', 'candidats')}{' '}
+                  <span aria-hidden="true">→</span>
                 </span>
               </Link>
             </li>
           );
         })}
       </ul>
+
+      <AppelQuestionnaire />
     </div>
   );
 }

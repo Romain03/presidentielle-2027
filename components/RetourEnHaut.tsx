@@ -35,7 +35,7 @@ export default function RetourEnHaut() {
         })
       }
       aria-label="Revenir en haut de la page"
-      className="fondu fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-[max(1rem,env(safe-area-inset-right))] z-30 grid size-11 place-items-center rounded-full border border-stone-900/10 bg-white/90 text-stone-700 shadow-lg backdrop-blur transition-colors hover:bg-white hover:text-stone-900 active:scale-95 motion-safe:transition-transform dark:border-nuit-bord dark:bg-nuit-clair/90 dark:text-stone-300 dark:hover:bg-nuit-clair dark:hover:text-stone-100"
+      className="fondu fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-[max(1rem,env(safe-area-inset-right))] z-30 grid size-11 place-items-center rounded-full border border-encre-900/10 bg-white/90 text-encre-700 shadow-lg backdrop-blur transition-colors hover:bg-white hover:text-encre-900 active:scale-95 motion-safe:transition-transform dark:border-nuit-bord dark:bg-nuit-clair/90 dark:text-encre-300 dark:hover:bg-nuit-clair dark:hover:text-encre-100"
     >
       <span aria-hidden="true" className="text-lg leading-none">
         ↑

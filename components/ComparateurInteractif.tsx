@@ -24,27 +24,27 @@ const REPERES: Record<StatutLigne, { glyphe: string; libelle: string; classes: s
   comparable: {
     glyphe: '⇄',
     libelle: 'Comparable : un chiffre commun est aligné ci-dessous',
-    classes: 'text-stone-900 dark:text-stone-100',
+    classes: 'text-encre-900 dark:text-encre-100',
   },
   juxtaposee: {
     glyphe: '≠',
     libelle: 'Deux positions, mais rien de commun à aligner : textes juxtaposés',
-    classes: 'text-stone-700 dark:text-stone-300',
+    classes: 'text-encre-700 dark:text-encre-300',
   },
   'formulations-identiques': {
     glyphe: '=',
     libelle: 'Formulations identiques',
-    classes: 'text-stone-700 dark:text-stone-300',
+    classes: 'text-encre-700 dark:text-encre-300',
   },
   incomplete: {
     glyphe: '⊘',
     libelle: 'Non comparable : au moins une position manquante',
-    classes: 'text-stone-600 dark:text-stone-400',
+    classes: 'text-encre-600 dark:text-encre-400',
   },
   vide: {
     glyphe: '-',
     libelle: 'Aucune position communiquée',
-    classes: 'text-stone-600 dark:text-stone-400',
+    classes: 'text-encre-600 dark:text-encre-400',
   },
 };
 
@@ -102,13 +102,13 @@ export default function ComparateurInteractif({
           {selectionnes.map((candidat) => (
             <span
               key={candidat.id}
-              className="inline-flex items-center gap-2 rounded-full bg-stone-100 py-1 pl-2.5 pr-1.5 text-sm dark:bg-stone-800"
+              className="inline-flex items-center gap-2 rounded-full bg-encre-100 py-1 pl-2.5 pr-1.5 text-sm dark:bg-encre-800"
             >
               {nomComplet(candidat)}
               <button
                 type="button"
                 onClick={() => setSelection(selection.filter((id) => id !== candidat.id))}
-                className="grid size-7 place-items-center rounded-full text-stone-600 hover:bg-stone-200 hover:text-stone-900 dark:hover:bg-stone-700 dark:hover:text-stone-100"
+                className="grid size-7 place-items-center rounded-full text-encre-600 hover:bg-encre-200 hover:text-encre-900 dark:hover:bg-encre-700 dark:hover:text-encre-100"
                 aria-label={`Retirer ${nomComplet(candidat)} de la comparaison`}
               >
                 <span aria-hidden="true">✕</span>
@@ -124,7 +124,7 @@ export default function ComparateurInteractif({
               onChange={(e) => {
                 if (e.target.value !== '') setSelection([...selection, e.target.value]);
               }}
-              className="min-h-11 w-full min-w-0 rounded-md border border-stone-300 bg-white px-2.5 py-2 text-sm disabled:opacity-50 sm:min-h-0 sm:w-auto sm:py-1.5 dark:border-stone-700 dark:bg-nuit-clair"
+              className="min-h-11 w-full min-w-0 rounded-md border border-encre-300 bg-white px-2.5 py-2 text-sm disabled:opacity-50 sm:min-h-0 sm:w-auto sm:py-1.5 dark:border-encre-700 dark:bg-nuit-clair"
             >
               <option value="">
                 {complet ? `Maximum ${MAX_CANDIDATS} candidats` : '+ Ajouter un candidat'}
@@ -144,7 +144,7 @@ export default function ComparateurInteractif({
         </div>
 
         {erreurs.length > 0 && (
-          <ul aria-live="polite" className="text-sm text-stone-700 dark:text-stone-300">
+          <ul aria-live="polite" className="text-sm text-encre-700 dark:text-encre-300">
             {erreurs.map((e) => (
               <li key={e.code}>{e.message}</li>
             ))}
@@ -152,17 +152,17 @@ export default function ComparateurInteractif({
         )}
 
         {erreurs.length === 0 && (
-          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-stone-100 pt-3 text-sm dark:border-nuit-bord">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-encre-100 pt-3 text-sm dark:border-nuit-bord">
             <label className="-my-2 flex items-center gap-2.5 py-2">
               <input
                 type="checkbox"
                 checked={masquerVides}
                 onChange={(e) => setMasquerVides(e.target.checked)}
-                className="size-4.5 rounded border-stone-400"
+                className="size-4.5 rounded border-encre-400"
               />
               Masquer les thèmes sans aucune position
             </label>
-            <p className="text-stone-600 dark:text-stone-400">
+            <p className="text-encre-600 dark:text-encre-400">
               {comparaison.nombreComparables}{' '}
               {pluriel(
                 comparaison.nombreComparables,
@@ -179,7 +179,7 @@ export default function ComparateurInteractif({
       </section>
 
       {erreurs.length > 0 ? (
-        <p className="rounded-lg border border-dashed border-stone-300 p-8 text-center text-sm text-stone-600 dark:border-stone-700 dark:text-stone-400">
+        <p className="rounded-lg border border-dashed border-encre-300 p-8 text-center text-sm text-encre-600 dark:border-encre-700 dark:text-encre-400">
           Choisissez entre {MIN_CANDIDATS} et {MAX_CANDIDATS} candidats pour afficher le tableau
           comparatif.
         </p>
@@ -214,11 +214,11 @@ export default function ComparateurInteractif({
                       return (
                         <li
                           key={candidat.id}
-                          className="border-l-2 border-stone-900/15 pl-3 dark:border-white/20"
+                          className="border-l-2 border-encre-900/15 pl-3 dark:border-white/20"
                         >
                           <p className="text-sm font-medium">{nomComplet(candidat)}</p>
                           {propositionsCellule.length === 0 ? (
-                            <p className="text-sm text-stone-600 dark:text-stone-400">
+                            <p className="text-sm text-encre-600 dark:text-encre-400">
                               Rien relevé par ce site
                             </p>
                           ) : (
@@ -235,13 +235,13 @@ export default function ComparateurInteractif({
                   </ul>
 
                   {ligne.indicateurs.length > 0 && (
-                    <dl className="space-y-2 rounded-lg bg-creme-ombre p-3 text-xs dark:bg-nuit">
+                    <dl className="space-y-2 rounded-lg bg-papier-ombre p-3 text-xs dark:bg-nuit">
                       {ligne.indicateurs.map((indicateur) => (
                         <div key={indicateur.libelle}>
-                          <dt className="text-stone-600 dark:text-stone-400">
+                          <dt className="text-encre-600 dark:text-encre-400">
                             {indicateur.libelle}
                             {indicateur.divergent && (
-                              <span className="ml-1.5 text-stone-900 dark:text-stone-100">
+                              <span className="ml-1.5 text-encre-900 dark:text-encre-100">
                                 <span aria-hidden="true">⇄</span>
                                 <span className="sr-only">valeurs différentes</span>
                               </span>
@@ -250,7 +250,7 @@ export default function ComparateurInteractif({
                           <dd className="mt-0.5 space-y-0.5">
                             {indicateur.valeurs.map((valeur, i) => (
                               <span key={selectionnes[i].id} className="flex justify-between gap-3">
-                                <span className="text-stone-600 dark:text-stone-400">
+                                <span className="text-encre-600 dark:text-encre-400">
                                   {nomComplet(selectionnes[i])}
                                 </span>
                                 <span
@@ -280,10 +280,10 @@ export default function ComparateurInteractif({
                 Comparaison des positions par thème, candidats par ordre alphabétique
               </caption>
               <thead>
-                <tr className="border-b border-stone-200 dark:border-nuit-bord">
+                <tr className="border-b border-encre-200 dark:border-nuit-bord">
                   <th
                     scope="col"
-                    className="sticky left-0 z-10 w-48 bg-white p-3 align-bottom font-semibold shadow-[1px_0_0_0_--alpha(var(--color-stone-900)/8%)] dark:bg-nuit-clair"
+                    className="sticky left-0 z-10 w-48 bg-white p-3 align-bottom font-semibold shadow-[1px_0_0_0_--alpha(var(--color-encre-900)/8%)] dark:bg-nuit-clair"
                   >
                     Thème
                   </th>
@@ -295,7 +295,7 @@ export default function ComparateurInteractif({
                         <Link href={`/candidats/${candidat.id}/`} className="underline-offset-2 hover:underline">
                           {nomComplet(candidat)}
                         </Link>
-                        <span className="block text-xs font-normal text-stone-600 dark:text-stone-400">
+                        <span className="block text-xs font-normal text-encre-600 dark:text-encre-400">
                           {candidat.parti ? candidat.parti.sigle : 'Sans étiquette'}
                         </span>
                       </span>
@@ -306,11 +306,11 @@ export default function ComparateurInteractif({
               {lignes.map((ligne) => {
                   const repere = REPERES[ligne.statut];
                   return (
-                    <tbody key={ligne.theme.id} className="border-b border-stone-200 dark:border-nuit-bord">
+                    <tbody key={ligne.theme.id} className="border-b border-encre-200 dark:border-nuit-bord">
                       <tr>
                         <th
                           scope="row"
-                          className="sticky left-0 z-10 bg-white p-3 align-top font-medium shadow-[1px_0_0_0_--alpha(var(--color-stone-900)/8%)] dark:bg-nuit-clair"
+                          className="sticky left-0 z-10 bg-white p-3 align-top font-medium shadow-[1px_0_0_0_--alpha(var(--color-encre-900)/8%)] dark:bg-nuit-clair"
                         >
                           <Link
                             href={`/themes/${ligne.theme.id}/`}
@@ -325,7 +325,7 @@ export default function ComparateurInteractif({
                         {ligne.cellules.map((propositionsCellule, i) => (
                           <td key={selectionnes[i].id} className="p-3 align-top">
                             {propositionsCellule.length === 0 ? (
-                              <span className="text-stone-600 dark:text-stone-400">
+                              <span className="text-encre-600 dark:text-encre-400">
                                 Rien relevé par ce site
                               </span>
                             ) : (
@@ -345,17 +345,17 @@ export default function ComparateurInteractif({
                       {ligne.indicateurs.map((indicateur) => (
                         <tr
                           key={indicateur.libelle}
-                          className="bg-creme-ombre text-xs dark:bg-nuit"
+                          className="bg-papier-ombre text-xs dark:bg-nuit"
                         >
                           {/* Fond opaque : une cellule figée laisse voir ce qui
                               défile dessous si elle est translucide. */}
                           <th
                             scope="row"
-                            className="sticky left-0 z-10 bg-creme-ombre py-1.5 pl-6 pr-3 font-normal text-stone-600 shadow-[1px_0_0_0_--alpha(var(--color-stone-900)/8%)] dark:bg-nuit dark:text-stone-400"
+                            className="sticky left-0 z-10 bg-papier-ombre py-1.5 pl-6 pr-3 font-normal text-encre-600 shadow-[1px_0_0_0_--alpha(var(--color-encre-900)/8%)] dark:bg-nuit dark:text-encre-400"
                           >
                             {indicateur.libelle}
                             {indicateur.divergent && (
-                              <span className="ml-1.5 text-stone-900 dark:text-stone-100">
+                              <span className="ml-1.5 text-encre-900 dark:text-encre-100">
                                 <span aria-hidden="true">⇄</span>
                                 <span className="sr-only">valeurs différentes</span>
                               </span>
@@ -368,7 +368,7 @@ export default function ComparateurInteractif({
                                 indicateur.divergent ? 'font-semibold' : ''
                               }`}
                             >
-                              {valeur ?? <span className="text-stone-600 dark:text-stone-400">-</span>}
+                              {valeur ?? <span className="text-encre-600 dark:text-encre-400">-</span>}
                             </td>
                           ))}
                         </tr>
@@ -381,9 +381,9 @@ export default function ComparateurInteractif({
 
           <section
             aria-label="Légende"
-            className="space-y-1 carte p-4 text-xs text-stone-600 dark:text-stone-400"
+            className="space-y-1 carte p-4 text-xs text-encre-600 dark:text-encre-400"
           >
-            <p className="font-medium text-stone-900 dark:text-stone-100">Comment lire ce tableau</p>
+            <p className="font-medium text-encre-900 dark:text-encre-100">Comment lire ce tableau</p>
             {(Object.keys(REPERES) as StatutLigne[]).map((statut) => (
               <p key={statut}>
                 <span aria-hidden="true" className="mr-1.5">

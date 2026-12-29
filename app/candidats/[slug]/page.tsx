@@ -3,8 +3,11 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import BoutonPartager from '@/components/BoutonPartager';
 import LienRetour from '@/components/LienRetour';
+import AppelQuestionnaire from '@/components/AppelQuestionnaire';
+import BadgeAvis from '@/components/BadgeAvis';
 import BadgeStatut from '@/components/BadgeStatut';
 import BlocProposition from '@/components/BlocProposition';
+import IconeTheme from '@/components/IconeTheme';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
 import DocumentsProgramme from '@/components/DocumentsProgramme';
 import LienSource from '@/components/LienSource';
@@ -23,7 +26,6 @@ import {
   themes,
 } from '@/lib/data';
 import { questionsActives } from '@/lib/test';
-import { LIBELLES_AVIS } from '@/lib/schemas';
 import { formaterDate, nomComplet, elider, pluriel } from '@/lib/format';
 
 export function generateStaticParams() {
@@ -67,8 +69,15 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
       .map((position) => ({ question, position })),
   );
 
+  const positions = propositionsDuCandidat(candidat.id).length;
+  const chiffres: [number, string][] = [
+    [positions, pluriel(positions, 'position relevée', 'positions relevées')],
+    [avis.length, pluriel(avis.length, 'avis pour ou contre', 'avis pour ou contre')],
+    [docs.length, pluriel(docs.length, 'document publié', 'documents publiés')],
+  ];
+
   return (
-    <article className="space-y-10">
+    <article className="space-y-12">
       <header className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <LienRetour href="/candidats/" libelle="Tous les candidats" />
@@ -77,26 +86,34 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
             chemin={`/candidats/${candidat.id}/`}
           />
         </div>
-        <DerniereMiseAJour date={releve} />
-
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
-          <PortraitCandidat candidat={candidat} taille={112} prioritaire />
-          <div className="min-w-0 space-y-2">
-            <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+        <div className="panneau flex flex-col items-center gap-6 text-center sm:flex-row sm:gap-9 sm:text-left">
+          <PortraitCandidat candidat={candidat} taille={152} prioritaire />
+          <div className="min-w-0 space-y-3">
+            <h1 className="text-4xl font-extrabold leading-none tracking-tight sm:text-5xl">
               {nomComplet(candidat)}
             </h1>
-            <PastilleParti parti={parti} avecFamille />
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-              <BadgeStatut statut={candidat.statut} />
-              <span className="text-xs text-stone-600 dark:text-stone-400">
-                {candidat.statut_date !== null
-                  ? `le ${formaterDate(candidat.statut_date)}`
-                  : 'date non vérifiée'}
-              </span>
-            </div>
-            {candidat.statut_sources.length > 0 && <Sources sources={candidat.statut_sources} />}
+            <PastilleParti parti={parti} avecFamille surFonce />
+            <dl className="flex flex-wrap justify-center gap-x-8 gap-y-3 pt-2 sm:justify-start">
+              {chiffres.map(([valeur, libelle]) => (
+                <div key={libelle} className="flex flex-col-reverse">
+                  <dt className="text-sm text-white/80">{libelle}</dt>
+                  <dd className="font-titre text-3xl font-extrabold tabular-nums">{valeur}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
+
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <BadgeStatut statut={candidat.statut} />
+          <span className="text-sm text-encre-600 dark:text-encre-400">
+            {candidat.statut_date !== null
+              ? `le ${formaterDate(candidat.statut_date)}`
+              : 'date non vérifiée'}
+          </span>
+          {candidat.statut_sources.length > 0 && <Sources sources={candidat.statut_sources} />}
+        </div>
+        <DerniereMiseAJour date={releve} />
 
         {candidat.photo !== null && <CreditPhoto photo={candidat.photo} />}
 
@@ -109,7 +126,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
                     href={lien.url}
                     target="_blank"
                     rel="noopener noreferrer nofollow"
-                    className="underline decoration-stone-300 underline-offset-2 hover:decoration-stone-700 dark:decoration-stone-600"
+                    className="underline decoration-encre-300 underline-offset-2 hover:decoration-encre-700 dark:decoration-encre-600"
                   >
                     {lien.libelle}
                     <span aria-hidden="true"> ↗</span>
@@ -124,7 +141,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
 
       {docs.length > 0 && (
         <section aria-labelledby="documents" className="space-y-3">
-          <h2 id="documents" className="text-lg font-semibold">
+          <h2 id="documents" className="titre-section">
             Documents de programme
           </h2>
           {/*
@@ -139,14 +156,14 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
 
       {avis.length > 0 && (
         <section aria-labelledby="avis" className="space-y-3">
-          <h2 id="avis" className="text-lg font-semibold">
+          <h2 id="avis" className="titre-section">
             Pour ou contre
           </h2>
           <dl className="grid gap-x-8 md:grid-cols-2">
             {avis.map(({ question, position }) => (
               <div
                 key={question.id}
-                className="flex items-baseline justify-between gap-4 border-b border-stone-900/10 py-2.5 text-sm dark:border-white/15"
+                className="flex items-center justify-between gap-4 border-b border-encre-900/10 py-3 text-sm dark:border-white/15"
               >
                 <dt>
                   <Link
@@ -156,8 +173,8 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
                     {question.intitule}
                   </Link>
                 </dt>
-                <dd className="shrink-0 font-semibold">
-                  {position.avis === 'nuance' ? 'Entre les deux' : LIBELLES_AVIS[position.avis]}
+                <dd className="shrink-0">
+                  <BadgeAvis avis={position.avis} />
                 </dd>
               </div>
             ))}
@@ -166,14 +183,24 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
       )}
 
       <section aria-labelledby="positions" className="space-y-4">
-        <h2 id="positions" className="text-lg font-semibold">
+        <h2 id="positions" className="titre-section">
           Positions par thème
         </h2>
-        <p className="text-sm text-stone-600 dark:text-stone-400">
+        <p className="text-sm text-encre-600 dark:text-encre-400">
           {couverts.length} {pluriel(couverts.length, 'thème renseigné', 'thèmes renseignés')} sur{' '}
           {themes.length}. Un thème absent est une lacune de nos relevés, pas un silence du
           candidat.
         </p>
+
+        {couverts.length > 2 && (
+          <nav aria-label="Aller à un thème" className="flex flex-wrap gap-2">
+            {couverts.map((theme) => (
+              <a key={theme.id} href={`#${theme.id}`} className="pastille">
+                {theme.libelle}
+              </a>
+            ))}
+          </nav>
+        )}
 
         {/*
           Les thèmes sans position sont regroupés au lieu d'être intercalés un
@@ -182,13 +209,14 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
           suivante. Chaque thème muet garde son ancre : les fiches de parti
           pointent vers /candidats/x/#theme.
         */}
-        <div className="space-y-6">
+        <div className="space-y-9">
           {themes
             .filter((theme) => propositionsDuCandidat(candidat.id, theme.id).length > 0)
             .map((theme) => (
-              <section key={theme.id} id={theme.id} className="space-y-2.5">
-                <h3 className="font-medium">
-                  <Link href={`/themes/${theme.id}/`} className="underline-offset-2 hover:underline">
+              <section key={theme.id} id={theme.id} className="scroll-mt-32 space-y-3">
+                <h3 className="flex items-center gap-3 font-titre text-xl font-bold">
+                  <IconeTheme id={theme.id} />
+                  <Link href={`/themes/${theme.id}/`} className="underline-offset-4 hover:underline">
                     {theme.libelle}
                   </Link>
                 </h3>
@@ -200,7 +228,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
         </div>
 
         {muets.length > 0 && (
-          <p className="text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+          <p className="text-sm leading-relaxed text-encre-600 dark:text-encre-400">
             Rien relevé par ce site à ce jour sur{' '}
             {muets.map((theme, i) => (
               <span key={theme.id} id={theme.id}>
@@ -215,38 +243,38 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
         )}
       </section>
       <section aria-labelledby="reperes" className="space-y-3">
-        <h2 id="reperes" className="text-lg font-semibold">
+        <h2 id="reperes" className="titre-section">
           Repères
         </h2>
         <Reperes biographie={candidat.biographie} reference={candidat.derniere_verification} />
       </section>
 
       <section aria-labelledby="parcours" className="space-y-3">
-        <h2 id="parcours" className="text-lg font-semibold">
+        <h2 id="parcours" className="titre-section">
           Parcours
         </h2>
         <ParcoursCandidat jalons={candidat.parcours} />
       </section>
 
       <section aria-labelledby="soutiens" className="space-y-3">
-        <h2 id="soutiens" className="text-lg font-semibold">
+        <h2 id="soutiens" className="titre-section">
           Soutiens{candidat.soutiens.length > 0 && ` (${candidat.soutiens.length})`}
         </h2>
         {candidat.soutiens.length === 0 ? (
-          <p className="text-sm text-stone-600 dark:text-stone-400">
+          <p className="text-sm text-encre-600 dark:text-encre-400">
             Aucun soutien sourcé n’est renseigné à ce stade.
           </p>
         ) : (
           /* Replié au-delà de quelques noms : cinquante-quatre soutiens
              repoussaient tout le reste de la fiche hors de l'écran. */
           <details open={candidat.soutiens.length <= 8}>
-            <summary className="cursor-pointer text-sm text-stone-600 underline decoration-stone-300 underline-offset-2 hover:text-stone-900 dark:text-stone-400 dark:decoration-stone-600 dark:hover:text-stone-100">
+            <summary className="cursor-pointer text-sm text-encre-600 underline decoration-encre-300 underline-offset-2 hover:text-encre-900 dark:text-encre-400 dark:decoration-encre-600 dark:hover:text-encre-100">
               Afficher les {candidat.soutiens.length} soutiens recensés
             </summary>
             <ul className="mt-3 space-y-2">
               {candidat.soutiens.map((soutien) => (
                 <li key={soutien.libelle} className="space-y-1 text-sm">
-                  <span className="block text-stone-700 dark:text-stone-300">
+                  <span className="block text-encre-700 dark:text-encre-300">
                     {soutien.libelle}
                   </span>
                   <LienSource source={soutien.source} />
@@ -259,7 +287,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
 
       {candidat.precisions.length > 0 && (
         <section aria-labelledby="precisions" className="space-y-3">
-          <h2 id="precisions" className="text-lg font-semibold">
+          <h2 id="precisions" className="titre-section">
             Précisions factuelles
           </h2>
           <ul className="space-y-3">
@@ -268,7 +296,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
                 key={precision.source.url + precision.libelle.slice(0, 20)}
                 className="space-y-1.5 carte p-4 text-sm"
               >
-                <p className="leading-relaxed text-stone-700 dark:text-stone-300">
+                <p className="leading-relaxed text-encre-700 dark:text-encre-300">
                   {precision.libelle}
                 </p>
                 <LienSource source={precision.source} />
@@ -278,6 +306,7 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
         </section>
       )}
 
+      <AppelQuestionnaire />
     </article>
   );
 }

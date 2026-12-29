@@ -22,7 +22,7 @@ function Case({
 }) {
   return (
     <div className={large ? 'sm:col-span-2' : undefined}>
-      <dt className="text-xs text-stone-600 dark:text-stone-400">{intitule}</dt>
+      <dt className="text-xs text-encre-600 dark:text-encre-400">{intitule}</dt>
       <dd className="space-y-0.5 text-sm">
         {children}
         {source !== undefined && <LienSource source={source} />}
@@ -32,7 +32,7 @@ function Case({
 }
 
 function NonRenseigne({ accord = '' }: { accord?: string }) {
-  return <span className="text-stone-600 dark:text-stone-400">Non renseigné{accord}</span>;
+  return <span className="text-encre-600 dark:text-encre-400">Non renseigné{accord}</span>;
 }
 
 export default function Reperes({
@@ -68,7 +68,7 @@ export default function Reperes({
             {naissance.date !== null ? formaterDate(naissance.date) : naissance.annee}
             {naissance.lieu !== null && ` à ${naissance.lieu}`}
             {annees !== null && (
-              <span className="text-stone-600 dark:text-stone-400"> - {annees} ans</span>
+              <span className="text-encre-600 dark:text-encre-400"> - {annees} ans</span>
             )}
           </span>
         )}

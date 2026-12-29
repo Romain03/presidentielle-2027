@@ -23,7 +23,7 @@ export default function SourcesCompactes({ sources }: { sources: Source[] }) {
     <span className="text-xs leading-snug">
       {hotes.map(([hote, source], i) => (
         <span key={hote}>
-          {i > 0 && <span className="text-stone-400">, </span>}
+          {i > 0 && <span className="text-encre-400">, </span>}
           <a
             href={source.url}
             target="_blank"
@@ -36,7 +36,7 @@ export default function SourcesCompactes({ sources }: { sources: Source[] }) {
         </span>
       ))}
       {sources.length > hotes.length && (
-        <span className="text-stone-600 dark:text-stone-400">
+        <span className="text-encre-600 dark:text-encre-400">
           {' '}
           ({sources.length} citations)
         </span>

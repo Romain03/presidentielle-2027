@@ -19,11 +19,11 @@ export default function EnTete() {
     : LIENS;
 
   return (
-    <header className="entete zone-sure-haut sticky top-0 z-40 border-b border-stone-900/8 bg-creme/95 backdrop-blur-md dark:border-nuit-bord dark:bg-nuit/95">
+    <header className="entete zone-sure-haut sticky top-0 z-40 bg-primaire-fonce text-white">
       <div className="gouttiere mx-auto w-full max-w-6xl">
         <div className="flex items-center justify-between gap-4 pb-1 pt-3 lg:pb-3">
-          <Link href="/" className="whitespace-nowrap font-serif text-lg font-semibold tracking-tight">
-            Présidentielle 2027
+          <Link href="/" className="whitespace-nowrap font-titre text-xl font-extrabold tracking-tight">
+            Présidentielle <span className="text-miel">2027</span>
           </Link>
           <NavigationPrincipale liens={liens} variante="ligne" />
           <div className="flex shrink-0 items-center gap-2">

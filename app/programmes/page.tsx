@@ -34,15 +34,15 @@ export default function PageProgrammes() {
     <div className="space-y-10">
       <header className="space-y-3">
         <DerniereMiseAJour date={derniereMiseAJour} />
-        <h1 className="text-3xl font-semibold">Les programmes officiels</h1>
-        <p className="max-w-2xl text-lg leading-relaxed text-stone-700 dark:text-stone-300">
+        <h1 className="titre-page">Les programmes officiels</h1>
+        <p className="max-w-2xl text-lg leading-relaxed text-encre-700 dark:text-encre-300">
           Un programme écrit par le candidat lui-même est la source la plus directe qui existe :
           ni résumé, ni compte rendu, ni interprétation. Ils sont pourtant difficiles à trouver -
           enfouis dans une page de matériel militant entre deux affiches, publiés sans aucune
           date, ou noyés sous l’édition d’une campagne précédente restée en ligne sous le même
           intitulé.
         </p>
-        <p className="max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+        <p className="max-w-2xl text-sm leading-relaxed text-encre-600 dark:text-encre-400">
           Les liens mènent directement au programme, chez le candidat.{' '}
           {statistiques.documents} programmes pour{' '}
           {statistiques.candidatsAvecDocument} candidats, dont{' '}
@@ -73,19 +73,19 @@ export default function PageProgrammes() {
         <h2 id="dates" className="font-semibold">
           Pourquoi la date compte autant que le document
         </h2>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+        <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Un PDF n’affiche presque jamais sa date, et un site garde rarement trace de l’année où il
           l’a mis en ligne. Un document de la campagne précédente reste donc consultable, sous le
           même intitulé, à la même adresse - et rien ne signale au lecteur qu’il lit un programme
           périmé. Chaque document listé ici a été ouvert et daté avant d’être retenu ; la date
           affichée dit d’où elle vient, au survol.
         </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+        <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Aucun document n’est recopié ici : vous obtenez la version en ligne au moment où vous
           cliquez, et non celle que ce site aurait figée. Nombre de pages et poids sont relevés
           dans le fichier lui-même.
         </p>
-        <p className="text-sm leading-relaxed text-stone-700 dark:text-stone-300">
+        <p className="text-sm leading-relaxed text-encre-700 dark:text-encre-300">
           Plusieurs documents ont été écartés pour cette seule raison : ils dataient d’un autre
           scrutin.{' '}
           <Link href="/methodologie/#documents" className="lien">
@@ -100,7 +100,7 @@ export default function PageProgrammes() {
           <h2 id="sans" className="text-lg font-semibold">
             Candidatures engagées sans programme relevé
           </h2>
-          <p className="max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+          <p className="max-w-2xl text-sm leading-relaxed text-encre-600 dark:text-encre-400">
             {sansDocument.length} des {statistiques.enLice} candidatures engagées ne publient
             aucun programme, ni en document ni en ligne - ou n’en publient qu’un qui porte sur un
             scrutin passé. Une absence ici n’est pas un reproche : une campagne commence souvent
@@ -122,7 +122,7 @@ export default function PageProgrammes() {
         </section>
       )}
 
-      <p className="max-w-2xl text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+      <p className="max-w-2xl text-sm leading-relaxed text-encre-600 dark:text-encre-400">
         Un programme manquant, un lien mort, une date fausse ?{' '}
         <Link href="/a-propos/" className="lien">
           La page À propos
