@@ -1,0 +1,574 @@
+[
+ {
+  "chemin": "",
+  "titre": "Présidentielle 2027 - candidats, partis et programmes"
+ },
+ {
+  "chemin": "test/",
+  "titre": "Questionnaire - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/",
+  "titre": "Pour ou contre - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/",
+  "titre": "Candidats - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/",
+  "titre": "Partis - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/",
+  "titre": "Thèmes - Présidentielle 2027"
+ },
+ {
+  "chemin": "programmes/",
+  "titre": "Les programmes officiels - Présidentielle 2027"
+ },
+ {
+  "chemin": "familles/",
+  "titre": "Familles politiques - Présidentielle 2027"
+ },
+ {
+  "chemin": "comparateur/",
+  "titre": "Comparateur - Présidentielle 2027"
+ },
+ {
+  "chemin": "methodologie/",
+  "titre": "Méthodologie - Présidentielle 2027"
+ },
+ {
+  "chemin": "a-propos/",
+  "titre": "À propos - Présidentielle 2027"
+ },
+ {
+  "chemin": "journal/",
+  "titre": "Journal des données - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/nathalie-arthaud/",
+  "titre": "Nathalie Arthaud - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/francois-asselineau/",
+  "titre": "François Asselineau - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/gabriel-attal/",
+  "titre": "Gabriel Attal - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/clementine-autain/",
+  "titre": "Clémentine Autain - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/francois-baroin/",
+  "titre": "François Baroin - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/jean-noel-barrot/",
+  "titre": "Jean-Noël Barrot - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/delphine-batho/",
+  "titre": "Delphine Batho - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/olivier-becht/",
+  "titre": "Olivier Becht - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/aurore-berge/",
+  "titre": "Aurore Bergé - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/xavier-bertrand/",
+  "titre": "Xavier Bertrand - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/augustin-billetdoux/",
+  "titre": "Augustin Billetdoux - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/karim-bouamrane/",
+  "titre": "Karim Bouamrane - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/juan-branco/",
+  "titre": "Juan Branco - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/bernard-cazeneuve/",
+  "titre": "Bernard Cazeneuve - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/joel-cheve/",
+  "titre": "Joël Chevé - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/christian-collovati/",
+  "titre": "Christian Collovati - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/dominique-de-villepin/",
+  "titre": "Dominique de Villepin - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/philippe-de-villiers/",
+  "titre": "Philippe de Villiers - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/nicolas-dupont-aignan/",
+  "titre": "Nicolas Dupont-Aignan - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/sylvain-durif/",
+  "titre": "Sylvain Durif - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/clara-egger/",
+  "titre": "Clara Egger - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/olivier-faure/",
+  "titre": "Olivier Faure - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/raphael-glucksmann/",
+  "titre": "Raphaël Glucksmann - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/jerome-guedj/",
+  "titre": "Jérôme Guedj - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/francois-hollande/",
+  "titre": "François Hollande - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/anasse-kazib/",
+  "titre": "Anasse Kazib - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/selma-labib/",
+  "titre": "Selma Labib - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/francis-lalanne/",
+  "titre": "Francis Lalanne - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/jean-lassalle/",
+  "titre": "Jean Lassalle - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/bruno-le-maire/",
+  "titre": "Bruno Le Maire - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/marine-le-pen/",
+  "titre": "Marine Le Pen - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/jean-francois-legendre/",
+  "titre": "Jean-François Legendre - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/david-lisnard/",
+  "titre": "David Lisnard - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/benjamin-lucas-lundy/",
+  "titre": "Benjamin Lucas-Lundy - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/mira-markovic/",
+  "titre": "Mira Markovic - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/lydie-massard/",
+  "titre": "Lydie Massard - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/benoit-mathieu/",
+  "titre": "Benoît Mathieu - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/emmanuel-maurel/",
+  "titre": "Emmanuel Maurel - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/jean-luc-melenchon/",
+  "titre": "Jean-Luc Mélenchon - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/antoine-mikolajczak/",
+  "titre": "Antoine Mikolajczak - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/manolo-mlekuz/",
+  "titre": "Manolo Mlekuz - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/edouard-philippe/",
+  "titre": "Édouard Philippe - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/florian-philippot/",
+  "titre": "Florian Philippot - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/gilles-platret/",
+  "titre": "Gilles Platret - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/natacha-polony/",
+  "titre": "Natacha Polony - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/bruno-retailleau/",
+  "titre": "Bruno Retailleau - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/teddy-riner/",
+  "titre": "Teddy Riner - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/erwan-rohou/",
+  "titre": "Erwan Rohou - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/sandrine-rousseau/",
+  "titre": "Sandrine Rousseau - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/fabien-roussel/",
+  "titre": "Fabien Roussel - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/segolene-royal/",
+  "titre": "Ségolène Royal - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/francois-ruffin/",
+  "titre": "François Ruffin - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/marine-tondelier/",
+  "titre": "Marine Tondelier - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/manuel-valls/",
+  "titre": "Manuel Valls - Présidentielle 2027"
+ },
+ {
+  "chemin": "candidats/eric-zemmour/",
+  "titre": "Éric Zemmour - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/retraite-62-ans/",
+  "titre": "Faut-il ramener l’âge légal de la retraite à 62 ans ou moins ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/capitalisation/",
+  "titre": "Faut-il ajouter une part de capitalisation au système de retraite ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/droit-du-sol/",
+  "titre": "Faut-il supprimer le droit du sol ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/regularisation/",
+  "titre": "Faut-il régulariser largement les travailleurs sans papiers ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/aide-medicale-etat/",
+  "titre": "Faut-il supprimer l’aide médicale d’État (AME) ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/aide-a-mourir/",
+  "titre": "Faut-il conserver la loi qui autorise l’aide à mourir ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/impot-fortune/",
+  "titre": "Faut-il rétablir un impôt sur l’ensemble de la fortune (ISF) ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/gros-heritages/",
+  "titre": "Faut-il taxer davantage les très gros héritages ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/smic/",
+  "titre": "Faut-il augmenter le SMIC plus vite que les prix ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/nouveaux-reacteurs/",
+  "titre": "Faut-il construire de nouveaux réacteurs nucléaires ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/renouvelables/",
+  "titre": "Faut-il accélérer le développement des énergies renouvelables, comme l’éolien et le solaire ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/pouvoirs-ue/",
+  "titre": "Faut-il donner davantage de pouvoirs à l’Union européenne ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/otan/",
+  "titre": "La France doit-elle quitter l’OTAN ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/aide-ukraine/",
+  "titre": "Faut-il arrêter l’aide de la France à l’Ukraine ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/budget-defense/",
+  "titre": "Faut-il augmenter le budget de la défense ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/parcoursup/",
+  "titre": "Faut-il conserver Parcoursup ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/cannabis/",
+  "titre": "Faut-il légaliser le cannabis ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/justice-mineurs/",
+  "titre": "Faut-il que des mineurs puissent être punis plus souvent comme des adultes ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/encadrement-loyers/",
+  "titre": "Faut-il encadrer les loyers dans les villes où ils sont très élevés ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/logements-energivores/",
+  "titre": "Faut-il interdire la location des logements qui consomment le plus d’énergie ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/quotas-hlm/",
+  "titre": "Faut-il supprimer l’obligation, pour les villes, d’avoir une part minimale de logements sociaux ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/priorite-hlm/",
+  "titre": "Faut-il attribuer les logements sociaux en priorité aux Français ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/postes-publics/",
+  "titre": "Faut-il réduire le nombre d’agents publics ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "pour-ou-contre/uniforme/",
+  "titre": "Faut-il rendre l’uniforme obligatoire à l’école ? - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/a-nous-maintenant/",
+  "titre": "À nous maintenant (ANM) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/debout/",
+  "titre": "Debout ! (Debout !) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/debout-la-france/",
+  "titre": "Debout la France (DLF) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/droite-souverainiste/",
+  "titre": "Droite souverainiste (DS) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/elvita/",
+  "titre": "Elvita (Elvita) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/equinoxe/",
+  "titre": "Équinoxe (Équinoxe) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/france-libre/",
+  "titre": "France Libre (FL) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/gauche-republicaine-et-socialiste/",
+  "titre": "Gauche républicaine et socialiste (GRS) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/generation-ecologie/",
+  "titre": "Génération écologie (GE) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/generations/",
+  "titre": "Génération·s (G·s) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/horizons/",
+  "titre": "Horizons (HOR) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/l-apres/",
+  "titre": "L&#x27;Après (L&#x27;Après) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/la-convention/",
+  "titre": "La Convention (LC) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/la-france-adulte/",
+  "titre": "La France adulte (LFA) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/la-france-humaniste/",
+  "titre": "La France humaniste (LFH) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/la-france-insoumise/",
+  "titre": "La France insoumise (LFI) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/les-ecologistes/",
+  "titre": "Les Écologistes (LE) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/les-patriotes/",
+  "titre": "Les Patriotes (LP) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/les-republicains/",
+  "titre": "Les Républicains (LR) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/les-ruches/",
+  "titre": "Les Ruches (Ruches) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/lutte-ouvriere/",
+  "titre": "Lutte ouvrière (LO) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/mouvement-democrate/",
+  "titre": "Mouvement démocrate (MoDem) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/mouvement-ecologiste-independant/",
+  "titre": "Mouvement écologiste indépendant (MEI) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/nous-france/",
+  "titre": "Nous France (NF) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/nous-sommes-la-france/",
+  "titre": "Nous sommes la France (NSF) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/nouvelle-energie/",
+  "titre": "Nouvelle Énergie (NE) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/npa-revolutionnaires/",
+  "titre": "NPA - Révolutionnaires (NPA-R) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/parti-animaliste/",
+  "titre": "Parti animaliste (PA) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/parti-communiste-francais/",
+  "titre": "Parti communiste français (PCF) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/parti-socialiste/",
+  "titre": "Parti socialiste (PS) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/place-publique/",
+  "titre": "Place publique (PP) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/rassemblement-national/",
+  "titre": "Rassemblement national (RN) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/reconquete/",
+  "titre": "Reconquête (REC) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/renaissance/",
+  "titre": "Renaissance (RE) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/resistons/",
+  "titre": "Résistons (RES) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/revolution-permanente/",
+  "titre": "Révolution permanente (RP) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/solution-democratique/",
+  "titre": "Solution démocratique (SD) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/trajectoire/",
+  "titre": "Trajectoire (TRA) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/union-democratique-bretonne/",
+  "titre": "Union démocratique bretonne (UDB) - Présidentielle 2027"
+ },
+ {
+  "chemin": "partis/union-populaire-republicaine/",
+  "titre": "Union populaire républicaine (UPR) - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/defense/",
+  "titre": "Défense - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/ecologie/",
+  "titre": "Écologie - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/education/",
+  "titre": "Éducation - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/europe/",
+  "titre": "Europe - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/fiscalite/",
+  "titre": "Fiscalité - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/immigration/",
+  "titre": "Immigration - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/institutions/",
+  "titre": "Institutions - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/logement/",
+  "titre": "Logement - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/pouvoir-d-achat/",
+  "titre": "Pouvoir d&#x27;achat - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/retraites/",
+  "titre": "Retraites - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/sante/",
+  "titre": "Santé - Présidentielle 2027"
+ },
+ {
+  "chemin": "themes/securite/",
+  "titre": "Sécurité - Présidentielle 2027"
+ }
+]
