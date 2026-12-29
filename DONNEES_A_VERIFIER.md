@@ -23,10 +23,32 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
   18 décembre (LCP, franceinfo), mais aucun retrait formel n'a été relevé. LCP
   écrit qu'il avait « un temps envisagé de se présenter ». Il est classé « Ne
   concourt plus », et sa fiche dit cette nuance.
-- **Non traité par ce correctif** : Dominique de Villepin et Jean Lassalle sont
-  encore « pressentis », et sept candidats recensés par franceinfo au 29 décembre
-  manquent au site (Teddy Riner, Augustin Billetdoux, Joël Chevé, Christian
-  Collovati, Philippe Petit, Erwan Rohou, Serge Tinland).
+
+### Refonte du 29 décembre 2026 : ce qui reste ouvert
+- **Philippe Petit** (UDEM, Martinique) et **Serge Tinland** : une seule source
+  (franceinfo, 29 décembre). Non enregistrés tant qu'une seconde rédaction ne
+  confirme pas.
+- **Jean Lassalle** : candidature confirmée par LCP et franceinfo, mais **jour de
+  la déclaration inconnu** : `statut_date` reste nul.
+- **Xavier Bertrand** et **Bruno Le Maire** : à surveiller, rien de formel relevé.
+- **Marine Le Pen** : son programme 2027 n'est pas publié. Ses positions viennent
+  de la presse. Le moratoire éolien et la fin des subventions viennent du
+  « contre-budget » qu'elle a présenté. Sa position sur les nouveaux réacteurs
+  n'est documentée que par des textes de 2021 et 2022 : elle n'est pas codée.
+- **David Lisnard, âge de départ** : son site pose 65 ans comme une urgence, LCP
+  rapporte qu'il veut laisser chacun choisir son âge une fois la capitalisation
+  installée. Le questionnaire retient le texte de son site.
+- **Nicolas Dupont-Aignan, budget de la défense** : son projet donne deux
+  chiffres, 2,3 % et 2,5 % du PIB.
+- **Fabien Roussel, impôt sur la fortune** : cité par la presse, sans barème.
+- **François Asselineau** : aucun programme 2027 trouvé. Les programmes en ligne
+  datent de 2017 et 2022 et ne sont pas utilisés.
+- **Livrets des Républicains** : certains datent d'avant l'investiture de Bruno
+  Retailleau. Ils sont utilisés parce qu'il préside ce parti, avec leur date.
+- **Questions écartées du questionnaire** : service national, vote à 16 ans,
+  référendum d'initiative citoyenne et peines minimales (personne ou presque ne
+  s'y oppose dans les sources lues, elles ne départagent pas) ; proportionnelle
+  et installation des médecins (moins de quatre positions vérifiables).
 
 ### Candidatures retrouvées, et ce qui reste ouvert (26 octobre 2026)
 Le panorama de Public Sénat du 14 octobre et celui de franceinfo du 22 octobre

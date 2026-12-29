@@ -3892,7 +3892,7 @@
     "nom": "Lassalle",
     "prenom": "Jean",
     "parti_id": "resistons",
-    "statut": "pressenti",
+    "statut": "declare",
     "statut_date": null,
     "parcours": [
       {
@@ -3964,7 +3964,7 @@
     "soutiens": [],
     "precisions": [],
     "liens_officiels": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "photo": {
       "fichier": "jean-lassalle.webp",
       "auteur": "Antoine Lamielle",
@@ -4000,16 +4000,16 @@
     },
     "statut_sources": [
       {
-        "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-        "titre": "Candidatures à l'élection présidentielle française de 2027",
-        "type": "encyclopedie",
-        "date": "2026-10-04"
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "titre": "Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+        "type": "article-de-presse",
+        "date": "2026-12-03"
       },
       {
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html",
-        "titre": "Présidentielle 2027 : qui sont les principaux candidats déclarés ou probables ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
         "type": "article-de-presse",
-        "date": "2026-09-25"
+        "date": "2026-12-29"
       }
     ]
   },
@@ -6762,8 +6762,8 @@
     "nom": "de Villepin",
     "prenom": "Dominique",
     "parti_id": "la-france-humaniste",
-    "statut": "pressenti",
-    "statut_date": null,
+    "statut": "declare",
+    "statut_date": "2026-11-20",
     "parcours": [
       {
         "debut": 2005,
@@ -6821,17 +6821,22 @@
     "soutiens": [],
     "precisions": [
       {
-        "libelle": "Il indique le 10 avril 2026 sa volonté d'être « un candidat du rassemblement ».",
+        "libelle": "Candidature annoncée le 20 novembre 2026 lors d'une conférence de presse à Paris, avec un programme de 258 propositions.",
         "source": {
-          "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-          "titre": "Candidatures à l'élection présidentielle française de 2027",
-          "type": "encyclopedie",
-          "date": "2026-10-04"
+          "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+          "titre": "Présidentielle 2027 : que retenir des 258 propositions du programme de Dominique de Villepin ?",
+          "type": "article-de-presse",
+          "date": "2026-11-20"
         }
       }
     ],
-    "liens_officiels": [],
-    "derniere_verification": "2026-10-09",
+    "liens_officiels": [
+      {
+        "libelle": "Programme de La France humaniste",
+        "url": "https://lafrancehumaniste.fr/programme/"
+      }
+    ],
+    "derniere_verification": "2026-12-29",
     "photo": {
       "fichier": "dominique-de-villepin.webp",
       "auteur": "Georges Seguin (Okki)",
@@ -6950,16 +6955,16 @@
     },
     "statut_sources": [
       {
-        "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-        "titre": "Candidatures à l'élection présidentielle française de 2027",
-        "type": "encyclopedie",
-        "date": "2026-10-04"
+        "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+        "titre": "Présidentielle 2027 : Dominique de Villepin est officiellement candidat à l'Élysée",
+        "type": "article-de-presse",
+        "date": "2026-11-20"
       },
       {
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html",
-        "titre": "Présidentielle 2027 : qui sont les principaux candidats déclarés ou probables ?",
+        "url": "https://www.publicsenat.fr/actualites/politique/dominique-de-villepin-annonce-sa-candidature-a-lelection-presidentielle-une-decision-lourde-et-difficile-declare-t-il",
+        "titre": "Dominique de Villepin annonce sa candidature à l'élection présidentielle",
         "type": "article-de-presse",
-        "date": "2026-09-25"
+        "date": "2026-11-20"
       }
     ]
   },
@@ -7223,7 +7228,7 @@
     "prenom": "Éric",
     "parti_id": "reconquete",
     "statut": "declare",
-    "statut_date": "2026-09-17",
+    "statut_date": "2026-11-10",
     "parcours": [
       {
         "debut": 2021,
@@ -7250,14 +7255,28 @@
         }
       }
     ],
-    "precisions": [],
+    "precisions": [
+      {
+        "libelle": "Avait dit « Je suis candidat » dès le 17 septembre 2026 sur BFMTV ; son entourage précisait alors que ce n'était pas une déclaration formelle.",
+        "source": {
+          "url": "https://www.cnews.fr/france/2026-11-10/presidentielle-2027-eric-zemmour-annonce-officiellement-sa-candidature-lelection",
+          "titre": "Présidentielle 2027 : Éric Zemmour annonce officiellement sa candidature à l'élection",
+          "type": "article-de-presse",
+          "date": "2026-11-10"
+        }
+      }
+    ],
     "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://www.ericzemmour.fr/"
+      },
       {
         "libelle": "Site de Reconquête",
         "url": "https://parti-reconquete.fr/"
       }
     ],
-    "derniere_verification": "2026-10-11",
+    "derniere_verification": "2026-12-29",
     "photo": {
       "fichier": "eric-zemmour.webp",
       "auteur": "Anh De France",
@@ -7340,16 +7359,16 @@
     },
     "statut_sources": [
       {
-        "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-        "titre": "Candidatures à l'élection présidentielle française de 2027",
-        "type": "encyclopedie",
-        "date": "2026-10-04"
+        "url": "https://www.cnews.fr/france/2026-11-10/presidentielle-2027-eric-zemmour-annonce-officiellement-sa-candidature-lelection",
+        "titre": "Présidentielle 2027 : Éric Zemmour annonce officiellement sa candidature à l'élection",
+        "type": "article-de-presse",
+        "date": "2026-11-10"
       },
       {
-        "url": "https://www.lemonde.fr/les-decodeurs/article/2026/07/02/presidentielle-2027-qui-sont-les-34-candidats-declares-et-probables_6680905_4355771.html",
-        "titre": "Présidentielle 2027 : qui sont les principaux candidats déclarés ou probables ?",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "titre": "Présidentielle 2027 : la liste des candidats déclarés et potentiels",
         "type": "article-de-presse",
-        "date": "2026-09-25"
+        "date": "2026-12-03"
       }
     ]
   },
@@ -8124,6 +8143,321 @@
         "titre": "Élection présidentielle 2027 : qui sont les candidats déclarés ou presque ?",
         "type": "article-de-presse",
         "date": "2026-10-14"
+      }
+    ]
+  },
+  {
+    "id": "teddy-riner",
+    "nom": "Riner",
+    "prenom": "Teddy",
+    "parti_id": null,
+    "statut": "declare",
+    "statut_date": "2026-11-09",
+    "parcours": [],
+    "soutiens": [],
+    "precisions": [
+      {
+        "libelle": "Candidature annoncée le 9 novembre 2026 dans une vidéo et un entretien au Parisien, sous le slogan « La France qu'on veut ».",
+        "source": {
+          "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
+          "titre": "Le judoka Teddy Riner annonce sa candidature à l'élection présidentielle de 2027",
+          "type": "article-de-presse",
+          "date": "2026-11-09"
+        }
+      },
+      {
+        "libelle": "Se situe « ni » à droite « ni » à gauche et n'est présenté par aucun parti.",
+        "source": {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats",
+          "titre": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l'Élysée",
+          "type": "article-de-presse",
+          "date": "2026-11-09"
+        }
+      }
+    ],
+    "liens_officiels": [],
+    "derniere_verification": "2026-12-29",
+    "photo": null,
+    "biographie": {
+      "naissance": null,
+      "formations": [],
+      "metiers": [
+        {
+          "libelle": "Judoka",
+          "source": {
+            "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
+            "titre": "Le judoka Teddy Riner annonce sa candidature à l'élection présidentielle de 2027",
+            "type": "article-de-presse",
+            "date": "2026-11-09"
+          }
+        }
+      ],
+      "situation": null
+    },
+    "statut_sources": [
+      {
+        "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
+        "titre": "Le judoka Teddy Riner annonce sa candidature à l'élection présidentielle de 2027",
+        "type": "article-de-presse",
+        "date": "2026-11-09"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-judoka-teddy-riner-se-lance-dans-la-course-a-lelysee-au-milieu-dune-multitude-de-candidats",
+        "titre": "Présidentielle 2027 : le judoka Teddy Riner se lance dans la course à l'Élysée",
+        "type": "article-de-presse",
+        "date": "2026-11-09"
+      }
+    ]
+  },
+  {
+    "id": "augustin-billetdoux",
+    "nom": "Billetdoux",
+    "prenom": "Augustin",
+    "parti_id": null,
+    "statut": "declare",
+    "statut_date": null,
+    "parcours": [],
+    "soutiens": [],
+    "precisions": [
+      {
+        "libelle": "Déclaré en septembre 2025 dans une vidéo ; se dit « résolument à gauche », sans lien avec un parti.",
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+          "type": "article-de-presse",
+          "date": "2026-12-29"
+        }
+      }
+    ],
+    "liens_officiels": [],
+    "derniere_verification": "2026-12-29",
+    "photo": null,
+    "biographie": {
+      "naissance": null,
+      "formations": [],
+      "metiers": [
+        {
+          "libelle": "Auteur de romans et de pièces de théâtre",
+          "source": {
+            "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+            "type": "article-de-presse",
+            "date": "2026-12-29"
+          }
+        },
+        {
+          "libelle": "Conseiller d’un député écologiste",
+          "source": {
+            "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+            "type": "article-de-presse",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "situation": {
+        "libelle": "Cadre dans une ONG",
+        "annee": 2026,
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+          "type": "article-de-presse",
+          "date": "2026-12-29"
+        }
+      }
+    },
+    "statut_sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "titre": "Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+        "type": "article-de-presse",
+        "date": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "joel-cheve",
+    "nom": "Chevé",
+    "prenom": "Joël",
+    "parti_id": "la-france-adulte",
+    "statut": "declare",
+    "statut_date": null,
+    "parcours": [],
+    "soutiens": [],
+    "precisions": [
+      {
+        "libelle": "Présente sa candidature comme apolitique et défend une gouvernance fondée sur des « remontées citoyennes ».",
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+          "type": "article-de-presse",
+          "date": "2026-12-29"
+        }
+      }
+    ],
+    "liens_officiels": [],
+    "derniere_verification": "2026-12-29",
+    "photo": null,
+    "biographie": {
+      "naissance": null,
+      "formations": [],
+      "metiers": [
+        {
+          "libelle": "Masseur-kinésithérapeute",
+          "source": {
+            "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+            "type": "article-de-presse",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "situation": null
+    },
+    "statut_sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "titre": "Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+        "type": "article-de-presse",
+        "date": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "christian-collovati",
+    "nom": "Collovati",
+    "prenom": "Christian",
+    "parti_id": null,
+    "statut": "declare",
+    "statut_date": null,
+    "parcours": [],
+    "soutiens": [],
+    "precisions": [
+      {
+        "libelle": "Détaille son projet sur un site nommé « Le Peuple français ».",
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+          "type": "article-de-presse",
+          "date": "2026-12-29"
+        }
+      }
+    ],
+    "liens_officiels": [],
+    "derniere_verification": "2026-12-29",
+    "photo": null,
+    "biographie": {
+      "naissance": null,
+      "formations": [],
+      "metiers": [
+        {
+          "libelle": "Officier de marine",
+          "source": {
+            "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+            "type": "article-de-presse",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "situation": {
+        "libelle": "Salarié du secteur privé",
+        "annee": 2026,
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+          "type": "article-de-presse",
+          "date": "2026-12-29"
+        }
+      }
+    },
+    "statut_sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "titre": "Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+        "type": "article-de-presse",
+        "date": "2026-12-03"
+      }
+    ]
+  },
+  {
+    "id": "erwan-rohou",
+    "nom": "Rohou",
+    "prenom": "Erwan",
+    "parti_id": "mouvement-ecologiste-independant",
+    "statut": "declare",
+    "statut_date": null,
+    "parcours": [],
+    "soutiens": [],
+    "precisions": [
+      {
+        "libelle": "Figurait en 25e position sur la liste menée par Yann Wehrling aux élections européennes de 2024.",
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+          "type": "article-de-presse",
+          "date": "2026-12-29"
+        }
+      }
+    ],
+    "liens_officiels": [],
+    "derniere_verification": "2026-12-29",
+    "photo": null,
+    "biographie": {
+      "naissance": null,
+      "formations": [],
+      "metiers": [
+        {
+          "libelle": "Ingénieur",
+          "source": {
+            "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+            "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+            "type": "article-de-presse",
+            "date": "2026-12-29"
+          }
+        }
+      ],
+      "situation": {
+        "libelle": "Responsable de la maintenance du tramway de Luxembourg",
+        "annee": 2026,
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+          "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+          "type": "article-de-presse",
+          "date": "2026-12-29"
+        }
+      }
+    },
+    "statut_sources": [
+      {
+        "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
+        "titre": "PORTRAITS. Qui sont les candidats déclarés à l'élection présidentielle de 2027 ?",
+        "type": "article-de-presse",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+        "titre": "Présidentielle 2027 : la liste des candidats déclarés et potentiels",
+        "type": "article-de-presse",
+        "date": "2026-12-03"
       }
     ]
   }

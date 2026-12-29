@@ -2600,5 +2600,2037 @@
         "date": "2026-10-26"
       }
     ]
+  },
+  {
+    "id": "villepin-logement",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "logement",
+    "resume": "Produire 500 000 logements par an, dont 100 000 logements sociaux, et créer une garantie locative universelle.",
+    "detail": "Le programme prévoit d'atteindre 500 000 logements par an au cours du quinquennat, « sans toujours construire à neuf », dont 100 000 logements sociaux. Il ajoute une Banque publique du logement et une garantie universelle : tout assureur habitation devrait couvrir le bailleur contre les impayés, quel que soit le locataire.",
+    "citation": "pour produire 500 000 logements par an",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+        "titre": "Rendre aux Français le pouvoir de vivre — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-sante",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "sante",
+    "resume": "Plafonner chaque année ce qui reste à payer aux assurés selon leur revenu et renforcer les maisons de santé.",
+    "detail": "Le programme veut plafonner le reste à charge annuel selon le niveau de revenu, développer les maisons de santé pluriprofessionnelles et la téléconsultation, réorganiser les urgences et donner plus de pouvoir aux équipes soignantes dans l'hôpital.",
+    "citation": "Plafonner le montant du reste à charge annuel des assurés",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-13.html",
+        "titre": "La santé en partage — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-fiscalite",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "fiscalite",
+    "resume": "Rétablir l'impôt sur la fortune, exonérer les successions directes jusqu'à un million d'euros et taxer davantage au-delà.",
+    "detail": "L'impôt sur la fortune suivrait un barème proche de celui de 2016 et viserait les 1 % les plus riches, sans les biens professionnels. Les successions en ligne directe seraient exonérées jusqu'à un million d'euros, puis taxées de 50 à 60 % sur les tranches les plus hautes. Le déficit passerait sous 3 % en 2031.",
+    "citation": "En rétablissant l’Impôt sur la Fortune",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+        "titre": "Et si on se disait tout ? — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "villepin-pouvoir-d-achat",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Transférer plus de 200 milliards d'euros de cotisations vers la CSG en dix ans pour relever les salaires nets.",
+    "detail": "Le programme annonce, à terme, 200 euros de plus par mois sur le salaire net moyen et plus de 100 euros au salaire minimum. Il veut aussi étendre la participation des salariés aux bénéfices à toutes les entreprises de plus de 50 salariés.",
+    "citation": "Redistribuer des inactifs vers les actifs",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-12.html",
+        "titre": "Rendre aux Français le pouvoir de vivre — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-retraites",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "retraites",
+    "resume": "Un système à trois étages : minimum garanti par l'État, répartition par points et capitalisation publique.",
+    "detail": "Le premier étage garantirait une retraite minimum. Le deuxième, majoritaire, fonctionnerait par points et par répartition, sous la gestion des partenaires sociaux. Le troisième serait une capitalisation publique à rendement fixe. La réforme serait précédée d'un an de discussion.",
+    "citation": "un système à trois étages obligatoires",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-16.html",
+        "titre": "La démocratie du travail — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-institutions",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "institutions",
+    "resume": "Créer un référendum déclenché par pétition citoyenne, ouvrir le vote à 16 ans et reconnaître le vote blanc.",
+    "detail": "Une pétition validée par le Conseil constitutionnel pourrait déclencher un référendum, hors révision de la Constitution, après au moins un an de débat. Le vote deviendrait un devoir sans sanction, et une majorité de votes blancs obligerait à refaire l'élection.",
+    "citation": "Créer le dispositif du référendum citoyen",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+        "titre": "La démocratie de consentement — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-securite",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "securite",
+    "resume": "Exécuter toutes les peines, y compris par des incarcérations courtes, et créer 15 000 places éducatives fermées pour les primo-délinquants.",
+    "detail": "Le programme veut des peines courtes exécutées dans des centres à sécurité réduite, davantage de semi-liberté et de bracelets électroniques. Les 15 000 places éducatives fermées relèveraient de la Justice et de l'Éducation nationale. Une agence de renseignement serait consacrée au narcotrafic.",
+    "citation": "créer 15 000 places",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-7.html",
+        "titre": "Mettre en sécurité et exercer l’autorité de… — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-immigration",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "immigration",
+    "resume": "Négocier des accords de retour avec les pays d'origine et fixer la politique migratoire après un an de débat public.",
+    "detail": "Le programme veut augmenter les retours de personnes obligées de quitter le territoire grâce à des traités avec les pays d'origine. Il propose un enregistrement biométrique obligatoire des étrangers sans titre de séjour et une loi pluriannuelle, précédée d'une convention citoyenne et d'un débat au Parlement.",
+    "citation": "Conduire une diplomatie migratoire ambitieuse",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+        "titre": "La République courageuse — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-defense",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "defense",
+    "resume": "Viser 3,5 % du PIB pour la défense selon la croissance, et créer un pilier européen dans l'OTAN.",
+    "detail": "Le rythme de la hausse dépendrait de la croissance et du rétablissement des comptes publics. La France resterait dans l'OTAN, réformée pour y inscrire un pilier européen doté de son propre état-major.",
+    "citation": "visant les 3,5 % du PIB consacrés à la défense",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+        "titre": "La République courageuse — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+        "titre": "Retrouvons notre levier d’Archimède européen ! — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-europe",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "europe",
+    "resume": "Créer un conseil de sécurité européen avec l'Allemagne, l'Espagne, l'Italie et la Pologne.",
+    "detail": "Les cinq pays s'engageraient à voter ensemble sur les questions de souveraineté européenne. Le programme prévoit aussi une adhésion par étapes de l'Ukraine à l'Union européenne et un soutien durable à ce pays.",
+    "citation": "Conclure un Pacte de souveraineté européen",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-10.html",
+        "titre": "Retrouvons notre levier d’Archimède européen ! — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-ecologie",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "ecologie",
+    "resume": "Associer nucléaire et renouvelables : poursuivre les six réacteurs prévus et évaluer les coûts avant d'en lancer d'autres.",
+    "detail": "Le programme inscrit l'objectif de neutralité carbone, veut fixer un prix au carbone et produire une électricité décarbonée. Il demande de « prendre en compte l'ensemble des coûts et options » avant de lancer de nouveaux réacteurs après les six premiers.",
+    "citation": "Il faudra poursuivre le programme des six EPR2",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+        "titre": "Et si on se disait tout ? — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "villepin-education",
+    "candidat_id": "dominique-de-villepin",
+    "theme_id": "education",
+    "resume": "Garantir le budget de l'éducation et revaloriser les métiers pédagogiques d'au moins 10 %.",
+    "detail": "Le budget serait maintenu malgré la baisse du nombre d'élèves, ce qui augmenterait la dépense par élève d'environ 20 % en dix ans. Parcoursup deviendrait un outil d'aide pour les conseillers d'orientation.",
+    "citation": "sanctuariser le budget de l’éducation",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-20.html",
+        "titre": "Deuxième fondation de l’avenir — Projet France 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "attal-fiscalite",
+    "candidat_id": "gabriel-attal",
+    "theme_id": "fiscalite",
+    "resume": "Aucune hausse d'impôts pendant cinq ans et 150 milliards d'euros d'économies pour ramener le déficit sous 3 % avant 2032.",
+    "detail": "Les deux tiers des économies porteraient sur les dépenses sociales. Le programme prévoit aussi 100 000 postes publics en moins, sans licenciement, et une règle limitant les déficits inscrite dans la Constitution.",
+    "citation": "Aucune hausse d'impôts pendant les cinq ans du mandat",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+        "titre": "Zéro hausse d'impôts pendant 5 ans | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://attalpresident.fr/programme/mesures/deficit-sous-trois-pour-cent",
+        "titre": "Déficit sous 3 % du PIB avant 2032 | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "attal-securite",
+    "candidat_id": "gabriel-attal",
+    "theme_id": "securite",
+    "resume": "Mettre fin à l'atténuation automatique des peines pour les mineurs et construire des prisons par une loi d'urgence.",
+    "detail": "Les mineurs pourraient être jugés en comparution immédiate. Le programme prévoit une police municipale armée dans chaque ville de plus de 10 000 habitants et la suppression du juge de l'application des peines.",
+    "citation": "Mettre fin au caractère automatique de l'excuse de minorité",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://attalpresident.fr/programme/mesures/excuse-de-minorite-attenuee",
+        "titre": "Excuse de minorité : fin de l'automaticité | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://attalpresident.fr/programme/mesures/comparution-immediate-mineurs",
+        "titre": "Comparution immédiate pour les mineurs | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://attalpresident.fr/programme/mesures/prisons-operation-interet-national",
+        "titre": "Loi d'urgence pour construire prisons et CRA | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "attal-defense",
+    "candidat_id": "gabriel-attal",
+    "theme_id": "defense",
+    "resume": "Porter la défense à 3 % du PIB en 2032 puis 3,5 % en 2035, et bâtir un bouclier antimissile européen.",
+    "detail": "Le bouclier contre les missiles et les drones serait construit avec des pays volontaires. Le programme veut aussi que la France achète davantage d'équipements militaires produits en Europe.",
+    "citation": "Porter le budget de la défense à 3 % du PIB d'ici 2032",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+        "titre": "Budget défense : 3 % du PIB en 2032 | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://attalpresident.fr/programme/mesures/dome-de-fer-europeen",
+        "titre": "Dôme de fer européen contre missiles et drones",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "attal-europe",
+    "candidat_id": "gabriel-attal",
+    "theme_id": "europe",
+    "resume": "Créer les « États-Unis d'Europe » avec un petit groupe de pays volontaires.",
+    "detail": "Le projet rapprocherait les fiscalités, les règles sociales et les marchés de capitaux, en commençant autour des pays fondateurs. La défense et les autres fonctions régaliennes resteraient aux États.",
+    "citation": "Engager une fusion économique, technologique et écologique",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://attalpresident.fr/programme/mesures/etats-unis-d-europe",
+        "titre": "États-Unis d'Europe : le projet d'Attal | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe souveraine de Gabriel Attal",
+        "type": "article-de-presse",
+        "date": "2026-12-16"
+      }
+    ]
+  },
+  {
+    "id": "attal-institutions",
+    "candidat_id": "gabriel-attal",
+    "theme_id": "institutions",
+    "resume": "Organiser chaque année une journée de référendums et renforcer les pouvoirs des maires.",
+    "detail": "Les maires auraient un droit de veto sur la fermeture d'un service public dans leur commune et davantage de prise sur l'urbanisme et les logements sociaux.",
+    "citation": "Une journée par an consacrée à des référendums",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle",
+        "titre": "Référendum annuel : les Français décident | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://attalpresident.fr/programme/mesures/maire-elu-le-plus-puissant",
+        "titre": "Pouvoirs du maire : le programme d'Attal | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "attal-logement",
+    "candidat_id": "gabriel-attal",
+    "theme_id": "logement",
+    "resume": "Étendre la caution de l'État à tous les locataires et fixer un cadre de cinq ans pour le logement.",
+    "detail": "La garantie Visale, réservée aujourd'hui à certains publics, serait ouverte à tous, et l'État se chargerait de recouvrer les impayés. La loi de programmation commencerait par la rénovation énergétique.",
+    "citation": "L'État se porte caution pour tous les locataires",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://attalpresident.fr/programme/mesures/garantie-universelle-des-loyers",
+        "titre": "Garantie universelle des loyers : le projet | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://attalpresident.fr/programme/mesures/loi-programmation-logement",
+        "titre": "Loi logement sur cinq ans : le programme | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "attal-sante",
+    "candidat_id": "gabriel-attal",
+    "theme_id": "sante",
+    "resume": "Fixer pour cinq ans le financement de la santé et ramener la Sécurité sociale à l'équilibre en 2032.",
+    "detail": "La loi couvrirait aussi le budget de la prévention, afin que les établissements n'aient plus à s'adapter à de nouvelles règles chaque année.",
+    "citation": "Une loi de programmation qui fixe pour cinq ans les règles de financement de la santé",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://attalpresident.fr/programme/mesures/financement-sante-cinq-ans",
+        "titre": "Financement de la santé sur cinq ans | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://attalpresident.fr/programme/mesures/equilibre-securite-sociale",
+        "titre": "Équilibrer la Sécurité sociale d'ici 2032 | Gabriel Attal 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "glucksmann-logement",
+    "candidat_id": "raphael-glucksmann",
+    "theme_id": "logement",
+    "resume": "Construire 420 000 logements par an et étendre l'encadrement des loyers dans les zones tendues.",
+    "detail": "Une loi de programmation sur cinq ans fixerait un cadre stable pour la construction. Le candidat veut taxer davantage les logements durablement vacants et abroger la loi dite Kasbarian sur le squat. Son programme complet n'est pas encore publié.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+        "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur",
+        "type": "article-de-presse",
+        "date": "2026-11-16"
+      }
+    ]
+  },
+  {
+    "id": "le-pen-logement",
+    "candidat_id": "marine-le-pen",
+    "theme_id": "logement",
+    "resume": "Donner la priorité aux Français pour les logements sociaux et supprimer les quotas de logements sociaux par commune.",
+    "detail": "La candidate vise 400 000 à 500 000 logements par an en allégeant les normes. Elle veut supprimer les contraintes liées au diagnostic de performance énergétique et remplacer MaPrimeRénov' par un prêt à taux zéro.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+        "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur",
+        "type": "article-de-presse",
+        "date": "2026-11-16"
+      }
+    ]
+  },
+  {
+    "id": "le-pen-europe",
+    "candidat_id": "marine-le-pen",
+    "theme_id": "europe",
+    "resume": "Rester dans l'Union européenne en rendant du pouvoir aux États et en réduisant la contribution française.",
+    "detail": "La candidate défend une « Europe des nations » et refuse tout nouvel élargissement. Elle souhaite limiter la contribution nette de la France à 5 milliards d'euros ; cette baisse demanderait une négociation avec les autres États.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-nations-de-marine-le-pen/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des nations de Marine Le Pen",
+        "type": "article-de-presse",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "le-pen-securite",
+    "candidat_id": "marine-le-pen",
+    "theme_id": "securite",
+    "resume": "Rétablir des peines minimales et construire 30 000 places de prison.",
+    "detail": "Les peines minimales viseraient notamment le trafic de stupéfiants ; un juge ne pourrait descendre en dessous qu'en motivant spécialement sa décision. La candidate est opposée à la légalisation du cannabis. Son programme définitif n'est pas encore publié.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-guerre-contre-les-dealers-cannabis-consommateurs-que",
+        "titre": "Présidentielle 2027 : répression, prévention, légalisation... que proposent les principaux candidats en matière de stupéfiants",
+        "type": "article-de-presse",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "le-pen-defense",
+    "candidat_id": "marine-le-pen",
+    "theme_id": "defense",
+    "resume": "Quitter le commandement intégré de l'OTAN tout en restant dans l'Alliance, et arrêter l'aide régulière à l'Ukraine.",
+    "detail": "La France resterait membre de l'OTAN mais sortirait de son commandement militaire. L'aide à l'Ukraine cesserait, sauf aide matérielle ou humanitaire ponctuelle. La candidate propose une conférence pour la paix à Paris.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.tbsnews.net/worldbiz/europe/le-pen-says-france-should-quit-nato-command-structure-1446331",
+        "titre": "Le Pen says France should quit NATO command structure | The Business Standard",
+        "type": "article-de-presse",
+        "date": "2026-05-23"
+      },
+      {
+        "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "le-pen-ecologie",
+    "candidat_id": "marine-le-pen",
+    "theme_id": "ecologie",
+    "resume": "Suspendre les nouveaux projets éoliens et solaires, et miser sur le nucléaire, l'hydroélectricité et la géothermie.",
+    "detail": "Le contre-budget présenté par la candidate en octobre 2026 supprime les aides aux nouvelles installations et certaines agences, dont l'Ademe et l'Office français de la biodiversité. Son programme complet sur l'énergie n'est pas encore publié.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://vert.eco/chaleurs-actuelles/marine-le-pen-presente-le-contre-budget-du-rn-pour-2027-une-attaque-contre-les-renouvelables-et-les-agences-environnementales/",
+        "titre": "Marine Le Pen présente le «contre-budget» du RN pour 2027, une attaque contre les renouvelables et les agences environnementales — Vert",
+        "type": "article-de-presse",
+        "date": "2026-10-07"
+      },
+      {
+        "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/construire-de-nouveaux-reacteurs-prolonger-la-duree-de-vie-des-centrales-que-proposent-les-candidats-a-la-presidentielle-sur-le-nucleaire_8318088.html",
+        "titre": "Construire de nouveaux réacteurs, prolonger la durée de vie des centrales... Que proposent les candidats à la présidentielle sur le nucléaire ?",
+        "type": "article-de-presse",
+        "date": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "le-pen-pouvoir-d-achat",
+    "candidat_id": "marine-le-pen",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Baisser la TVA sur certains produits plutôt qu'augmenter le SMIC.",
+    "detail": "La candidate cible surtout le coût de la vie. Elle écarte une hausse du SMIC en raison de son poids pour les entreprises.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.publicsenat.fr/actualites/economie/presidentielle-que-proposent-les-candidats-pour-augmenter-les-salaires",
+        "titre": "Présidentielle : que proposent les candidats pour augmenter les salaires ?",
+        "type": "article-de-presse",
+        "date": "2026-10-30"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-sante",
+    "candidat_id": "david-lisnard",
+    "theme_id": "sante",
+    "resume": "Supprimer les agences régionales de santé, garder la liberté d'installation et mieux rembourser dans les zones sans médecins.",
+    "detail": "Le programme veut doubler le nombre d'étudiants en médecine d'ici 2030, redonner aux maires la présidence des hôpitaux et ouvrir l'accès direct aux infirmiers, kinésithérapeutes et pharmaciens. La Sécurité sociale rembourserait mieux les actes dans les zones peu dotées.",
+    "citation": "supprimer les ARS, transférer les responsabilités aux préfets et aux élus",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+        "titre": "Santé : le programme pour 2027 | Nouvelle Énergie",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-education",
+    "candidat_id": "david-lisnard",
+    "theme_id": "education",
+    "resume": "Créer un examen de fin de primaire, supprimer la carte scolaire et donner plus d'autonomie aux établissements.",
+    "detail": "La réussite à l'examen conditionnerait l'entrée au collège. Un « crédit scolarité » suivrait le choix des familles, dans le public ou le privé. Les salaires des professeurs augmenteraient de 20 % en cinq ans, en échange d'une présence plus importante.",
+    "citation": "l’instauration d’un certificat de fin de primaire",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+        "titre": "École : le programme pour 2027 | Nouvelle Énergie",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-securite",
+    "candidat_id": "david-lisnard",
+    "theme_id": "securite",
+    "resume": "Rétablir les peines minimales, fixer la majorité pénale à 16 ans et supprimer les réductions de peine automatiques.",
+    "detail": "L'atténuation des peines pour les mineurs pourrait être écartée dès 13 ans pour les crimes les plus graves. Le programme veut aussi armer les polices municipales des communes volontaires et créer des internats disciplinaires fermés.",
+    "citation": "abaisser la majorité pénale à 16 ans",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+        "titre": "Sécurité : le programme pour 2027 | Nouvelle Énergie",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-immigration",
+    "candidat_id": "david-lisnard",
+    "theme_id": "immigration",
+    "resume": "Choisir l'immigration par quotas, supprimer l'aide médicale d'État et consulter les Français par référendum.",
+    "detail": "L'aide médicale d'État serait remplacée par une aide d'urgence. Les prestations non contributives demanderaient dix ans de résidence régulière. Les demandes d'asile seraient traitées dans les consulats et le droit du sol ne serait plus automatique.",
+    "citation": "Mettre fin à l’automaticité du droit du sol",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+        "titre": "Immigration : le programme pour 2027 | Nouvelle Énergie",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-fiscalite",
+    "candidat_id": "david-lisnard",
+    "theme_id": "fiscalite",
+    "resume": "Supprimer les droits de succession en ligne directe et l'impôt sur la fortune immobilière.",
+    "detail": "Le candidat veut aussi supprimer deux impôts sur les entreprises, la C3S et la CVAE, et baisser de trois points la CSG des actifs.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-21"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      },
+      {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-pouvoir-d-achat",
+    "candidat_id": "david-lisnard",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Baisser la CSG des actifs de trois points et plafonner le cumul des minima sociaux.",
+    "detail": "L'objectif affiché est d'augmenter le salaire net et de garantir un écart entre revenus du travail et aides sociales, avec l'équivalent d'une allocation sociale unique plafonnée.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-institutions",
+    "candidat_id": "david-lisnard",
+    "theme_id": "institutions",
+    "resume": "Élargir le référendum à l'immigration ou à la justice des mineurs et l'ouvrir plus facilement aux citoyens.",
+    "detail": "Le seuil du référendum d'initiative partagée serait abaissé. Le principe de subsidiarité, qui consiste à décider au niveau le plus proche, entrerait dans la Constitution. La volonté populaire primerait sur les arrêts de la Cour européenne des droits de l'homme.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+        "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-europe",
+    "candidat_id": "david-lisnard",
+    "theme_id": "europe",
+    "resume": "Rester dans l'Union européenne en redonnant du pouvoir aux États et au Parlement européen.",
+    "detail": "Le candidat propose un nouveau traité pour limiter le pouvoir de la Commission, de la Cour de justice et de la Banque centrale européennes. En cas de blocage par une règle européenne, les citoyens trancheraient par référendum.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      },
+      {
+        "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+        "titre": "Institutions et dette : le programme | Nouvelle Énergie",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-logement",
+    "candidat_id": "david-lisnard",
+    "theme_id": "logement",
+    "resume": "Refuser l'encadrement des loyers et lever les interdictions de louer liées à la performance énergétique.",
+    "detail": "Le candidat veut remplacer les quotas globaux de logements sociaux par des objectifs sur les constructions neuves, supprimer l'impôt sur la fortune immobilière et accélérer l'expulsion des squatteurs.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-ecologie",
+    "candidat_id": "david-lisnard",
+    "theme_id": "ecologie",
+    "resume": "Donner la priorité au nucléaire et retirer aux énergies renouvelables leurs règles dérogatoires.",
+    "detail": "Le programme veut prolonger les réacteurs jusqu'à 60 ans, en construire de nouveaux et déployer des mini-réacteurs. Les projets renouvelables suivraient les règles ordinaires de prix et d'urbanisme.",
+    "citation": "construction d’EPR de nouvelle génération",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+        "titre": "Le renouveau civique : le programme | Nouvelle Énergie",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "lisnard-defense",
+    "candidat_id": "david-lisnard",
+    "theme_id": "defense",
+    "resume": "Rester dans l'OTAN, réduire la dépendance envers les États-Unis et soutenir l'Ukraine sans y envoyer de troupes combattantes.",
+    "detail": "Le candidat se dit « intransigeant dans le soutien à l'Ukraine » tout en excluant l'envoi de troupes combattantes françaises.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-des-projets-de-david-lisnard/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des projets de David Lisnard",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      },
+      {
+        "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-sante",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "sante",
+    "resume": "Former 50 % de médecins en plus et suspendre pendant cinq ans les fermetures de lits.",
+    "detail": "Des bourses seraient accordées aux étudiants en médecine en échange de cinq ans d'exercice dans une zone sous-dotée. Le projet s'oppose à l'aide à mourir, qui serait abolie par le Parlement ou par référendum.",
+    "citation": "Former 50 % de médecins supplémentaires",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/sante/",
+        "titre": "Santé - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-immigration",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "immigration",
+    "resume": "Supprimer le droit du sol par référendum, sortir de Schengen et réserver certaines aides sociales aux Français.",
+    "detail": "Le projet supprime l'aide médicale d'État, remplacée par des dispensaires d'urgence, et la régularisation des étrangers en situation irrégulière. La naturalisation demanderait au moins dix ans de résidence.",
+    "citation": "Supprimer le droit du sol via un référendum",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "titre": "Immigration et assimilation - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-institutions",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "institutions",
+    "resume": "Créer un référendum d'initiative citoyenne et réduire le nombre de parlementaires.",
+    "detail": "Les citoyens pourraient proposer de modifier la Constitution. L'Assemblée passerait de 577 à 500 députés, le Sénat de 348 à 300 sénateurs, et le Conseil économique, social et environnemental serait supprimé.",
+    "citation": "Instaurer le référendum d’initiative citoyenne constituant (RIC)",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/refonder-et-moraliser-notre-democratie/",
+        "titre": "Refonder et moraliser notre démocratie - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-securite",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "securite",
+    "resume": "Créer 40 000 places de prison, élargir les peines minimales et fixer la majorité pénale à 16 ans.",
+    "detail": "Le projet prévoit 20 000 surveillants de plus et une perpétuité réelle. Le rétablissement de la peine de mort pour les meurtres d'enfants serait soumis à référendum.",
+    "citation": "Mettre fin aux aménagements de peine pour les multirécidivistes",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/securite/",
+        "titre": "Sécurité - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/projet/justice/",
+        "titre": "Justice - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-logement",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "logement",
+    "resume": "Construire 400 000 logements par an et atteindre trois propriétaires sur quatre en vingt ans.",
+    "detail": "Le projet élargit le prêt à taux zéro, abandonne l'interdiction de louer selon la performance énergétique et crée une garantie des loyers impayés financée par une cotisation de 1 % du loyer.",
+    "citation": "Construire 400 000 logements par an",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/logement/",
+        "titre": "Logement - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-education",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "education",
+    "resume": "Augmenter de 30 % les heures de français et de mathématiques et créer un examen d'entrée au collège.",
+    "detail": "Le projet prévoit l'uniforme obligatoire, le retour des filières S, ES et L, et une hausse de 15 % en quatre ans des salaires nets des professeurs. Parcoursup serait réformé, sans être supprimé.",
+    "citation": "Augmenter de 30 % les heures consacrées au français et aux mathématiques",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/instruction-publique/",
+        "titre": "Éducation - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-ecologie",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "ecologie",
+    "resume": "Supprimer les aides aux éoliennes et aux panneaux solaires et relancer le nucléaire.",
+    "detail": "Le projet veut conserver un actionnariat public d'EDF, lancer un grand programme d'isolation des bâtiments et protéger 30 % des eaux françaises.",
+    "citation": "Supprimer les aides de l'État à l'installation des éoliennes et des panneaux solaires",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "titre": "Économie et finances - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/projet/environnement-energie/",
+        "titre": "Environnement et Énergie - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-pouvoir-d-achat",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Porter le SMIC à 1 600 euros net par une baisse des cotisations salariales.",
+    "detail": "La hausse, de 98 euros par mois selon le projet, serait compensée par une baisse des cotisations pour ne pas peser sur les entreprises. Le Livret A rapporterait plus que l'inflation.",
+    "citation": "Augmenter le SMIC à 1600 euros net",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "titre": "Économie et finances - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-fiscalite",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "fiscalite",
+    "resume": "Supprimer les droits de succession sur la résidence principale et baisser les impôts de production.",
+    "detail": "Le projet finance ses mesures par la suppression d'agences de l'État, de l'échelon régional, des aides à l'Ukraine et de la contribution à l'Union européenne.",
+    "citation": "Supprimer les droits de succession sur la résidence principale",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+        "titre": "Économie et finances - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-europe",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "europe",
+    "resume": "Organiser un référendum sur l'appartenance à l'Union européenne et quitter l'espace Schengen.",
+    "detail": "Si les électeurs l'acceptent, la France quitterait l'Union, remplacée par une communauté de nations coopérant projet par projet. Le droit national primerait sur le droit européen.",
+    "citation": "Nous organiserons un référendum sur l'appartenance à l'Union européenne",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/affaires-europeennes/",
+        "titre": "Affaires européennes - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dupont-aignan-defense",
+    "candidat_id": "nicolas-dupont-aignan",
+    "theme_id": "defense",
+    "resume": "Sortir du commandement intégré de l'OTAN et créer un service national de trois mois.",
+    "detail": "Le service pourrait être remplacé par un an sous les drapeaux. L'effort de défense augmenterait et les aides à l'Ukraine seraient arrêtées. Le projet cite deux niveaux de dépense : 2,3 % et 2,5 % du PIB.",
+    "citation": "Sortir du commandement militaire intégré de l’OTAN",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.debout-la-france.fr/projet/affaires-etrangeres/",
+        "titre": "Affaires étrangères - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.debout-la-france.fr/projet/defense/",
+        "titre": "Défense nationale - Debout La France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "roussel-pouvoir-d-achat",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Porter le SMIC à 2 200 euros brut et indexer les salaires et les retraites sur les prix.",
+    "detail": "Le programme plafonne aussi le litre de carburant à 1,60 euro et vise une baisse de 30 % des prix du gaz et de l'électricité.",
+    "citation": "SMIC à 2 200 € brut par mois",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.fabienroussel2027.fr/",
+        "titre": "Fabien Roussel 2027 - accueil",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Fabien Roussel 2027 - les 20 mesures",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "roussel-sante",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "sante",
+    "resume": "Rembourser les soins à 100 % et recruter 100 000 personnels de santé.",
+    "detail": "Ces deux mesures figurent parmi les vingt propositions mises en avant sur le site de campagne.",
+    "citation": "Remboursement des soins à 100 %",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.fabienroussel2027.fr/",
+        "titre": "Fabien Roussel 2027 - accueil",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "roussel-logement",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "logement",
+    "resume": "Produire 2 millions de logements en cinq ans et remettre 1 million de logements vides sur le marché.",
+    "detail": "Le candidat veut renforcer les obligations de construction de logements sociaux, interdire la vente de HLM et encadrer les loyers.",
+    "citation": "produire 2 millions de logements en 5 ans",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.fabienroussel2027.fr/",
+        "titre": "Fabien Roussel 2027 - accueil",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "roussel-ecologie",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "ecologie",
+    "resume": "Doubler la production d'électricité décarbonée d'ici 2050, avec du nucléaire et des renouvelables.",
+    "detail": "Le programme prévoit 20 grands réacteurs et 12 petits. L'énergie serait confiée à un pôle public réunissant EDF, Engie et TotalEnergies, nationalisée.",
+    "citation": "avec la construction de 20 EPR2 et de 12 petits réacteurs",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Fabien Roussel 2027 - les 20 mesures",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://revue-progressistes.org/wp-content/uploads/2026/12/resume_plan_climat-2026.pdf",
+        "titre": "Plan Climat Empreinte 2050 - résumé",
+        "type": "programme-officiel",
+        "date": "2026-12-14"
+      }
+    ]
+  },
+  {
+    "id": "roussel-education",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "education",
+    "resume": "Recruter 90 000 enseignants, supprimer Parcoursup et ouvrir 300 000 places dans le supérieur.",
+    "detail": "La création de places dans l'enseignement supérieur public doit permettre à chaque bachelier de suivre les études de son choix.",
+    "citation": "Recrutement de 90 000 enseignantes et enseignants",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.fabienroussel2027.fr/",
+        "titre": "Fabien Roussel 2027 - accueil",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Fabien Roussel 2027 - les 20 mesures",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "roussel-securite",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "securite",
+    "resume": "Rétablir la police de proximité et recruter 60 000 agents dans la police, la gendarmerie et les douanes.",
+    "detail": "Le candidat refuse que les polices municipales remplacent la police nationale et veut interdire les lanceurs de balles de défense.",
+    "citation": "Rétablissement de la police de proximité",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.fabienroussel2027.fr/",
+        "titre": "Fabien Roussel 2027 - accueil",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "roussel-defense",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "defense",
+    "resume": "Sortir de l'OTAN et geler les budgets militaires.",
+    "detail": "Le candidat estime que ces dépenses manquent aux services publics et à la transition écologique.",
+    "citation": "Sortie de l'OTAN et arrêt de l'alignement sur les Etats-Unis",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.fabienroussel2027.fr/",
+        "titre": "Fabien Roussel 2027 - accueil",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+        "titre": "Fabien Roussel 2027 - les 20 mesures",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "roussel-fiscalite",
+    "candidat_id": "fabien-roussel",
+    "theme_id": "fiscalite",
+    "resume": "Remplacer l'impôt sur la fortune immobilière par un impôt sur la fortune renforcé.",
+    "detail": "La mesure est citée par la presse dans l'examen de son programme sur le logement ; le barème n'est pas précisé dans les sources lues.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-immigration",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "immigration",
+    "resume": "Arrêter l'immigration, supprimer l'aide médicale d'État et organiser un référendum sur la politique migratoire.",
+    "detail": "Le candidat vise « deux millions d'immigrés en moins » à la fin du quinquennat, y compris par l'expulsion d'étrangers au chômage depuis plus de six mois. Les aides non contributives seraient réservées aux Français.",
+    "citation": "Supprimer l’AME qui soigne les clandestins avec votre argent",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ericzemmour.fr/",
+        "titre": "Éric Zemmour : notre avenir sera français",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.cnews.fr/france/2026-11-10/presidentielle-2027-eric-zemmour-annonce-officiellement-sa-candidature-lelection",
+        "titre": "Présidentielle 2027 : Eric Zemmour annonce officiellement sa candidature à l'élection",
+        "type": "article-de-presse",
+        "date": "2026-11-10"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-securite",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "securite",
+    "resume": "Rétablir les peines minimales, supprimer les aménagements de peine et construire 100 000 places de prison.",
+    "detail": "Les places de prison seraient construites en 24 mois, avec 40 000 surveillants recrutés. Les amendes seraient prélevées sur les salaires et les aides sociales.",
+    "citation": "Fin des aménagements de peine et de l’excuse de minorité",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ericzemmour.fr/",
+        "titre": "Éric Zemmour : notre avenir sera français",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-fiscalite",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "fiscalite",
+    "resume": "Supprimer les droits de succession des parents aux enfants et l'impôt sur la fortune immobilière.",
+    "detail": "Le candidat veut supprimer 800 000 postes publics en cinq ans, en épargnant enseignants, policiers, militaires et soignants.",
+    "citation": "la fin des droits de succession et de l’impôt sur la fortune",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ericzemmour.fr/",
+        "titre": "Éric Zemmour : notre avenir sera français",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-21"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-pouvoir-d-achat",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Supprimer la CSG des actifs et baisser de 40 centimes les taxes sur les carburants.",
+    "detail": "Le candidat annonce 10 % de revenu en plus pour les actifs grâce à la suppression de la CSG, financée par une baisse des dépenses publiques.",
+    "citation": "10 % de hausse de revenus pour tous les actifs avec la suppression de la CSG",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ericzemmour.fr/",
+        "titre": "Éric Zemmour : notre avenir sera français",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-logement",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "logement",
+    "resume": "Réserver les logements sociaux aux Français et supprimer les quotas de logements sociaux par commune.",
+    "detail": "Le candidat veut abroger la loi Solidarité et renouvellement urbain (SRU), qui impose une part de logements sociaux à certaines communes.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-education",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "education",
+    "resume": "Mettre fin au collège unique et créer des examens à chaque étape de la scolarité.",
+    "detail": "Les élèves pourraient être orientés vers l'enseignement professionnel dès la quatrième.",
+    "citation": "fin du collège unique , examens exigeants à chaque cycle",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.ericzemmour.fr/",
+        "titre": "Éric Zemmour : notre avenir sera français",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "zemmour-sante",
+    "candidat_id": "eric-zemmour",
+    "theme_id": "sante",
+    "resume": "Exonérer d'impôt les médecins retraités qui reprennent une activité et élargir le rôle des infirmiers et des pharmaciens.",
+    "detail": "Le candidat défend aussi la suppression du numerus clausus, c'est-à-dire de la limite du nombre d'étudiants en médecine.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "melenchon-sante",
+    "candidat_id": "jean-luc-melenchon",
+    "theme_id": "sante",
+    "resume": "Réguler l'installation des médecins et recruter dans les hôpitaux publics.",
+    "detail": "Le programme prévoit un plan de recrutement sur plusieurs années, davantage de places en faculté de médecine et un réseau de pharmacies dans les zones qui en manquent.",
+    "citation": "Réguler l’installation des médecins",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+        "titre": "L'Avenir en commun - Chapitre 4 : Faire de la santé un enjeu global",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "melenchon-logement",
+    "candidat_id": "jean-luc-melenchon",
+    "theme_id": "logement",
+    "resume": "Construire 400 000 logements abordables par an et encadrer les loyers partout.",
+    "detail": "Les communes devraient compter 30 % de logements sociaux. Le candidat veut interdire les expulsions sans relogement, limiter à cinq le nombre de logements par propriétaire et isoler 700 000 logements par an.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
+        "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
+        "type": "article-de-presse",
+        "date": "2026-12-13"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+        "titre": "Présidentielle 2027 : pauvreté, pouvoir d’achat, logement… Le Pen, Melenchon, Glucksmann, Retailleau, Attal confrontent leurs visions de la solidarité aux Restos du Cœur",
+        "type": "article-de-presse",
+        "date": "2026-11-16"
+      },
+      {
+        "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+        "titre": "L'Avenir en commun - Chapitre 3 : Les grands chantiers de la bifurcation écologique",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "melenchon-fiscalite",
+    "candidat_id": "jean-luc-melenchon",
+    "theme_id": "fiscalite",
+    "resume": "Plafonner l'héritage à 12 millions d'euros et créer 14 tranches d'impôt sur le revenu.",
+    "detail": "Les héritages inférieurs à 150 000 euros seraient exonérés. Le programme prévoit aussi un impôt minimal de 2 % sur les patrimoines de plus de cent millions d'euros et le retour de l'impôt sur la fortune.",
+    "citation": "créer un héritage maximal de 12 millions d’euros",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+        "titre": "L'Avenir en commun - Chapitre 2 : Partager les richesses",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "melenchon-institutions",
+    "candidat_id": "jean-luc-melenchon",
+    "theme_id": "institutions",
+    "resume": "Passer à une 6e République rédigée par une Assemblée constituante et créer le référendum d'initiative citoyenne.",
+    "detail": "Un référendum ouvrirait le processus et un autre validerait la nouvelle Constitution. Les citoyens pourraient révoquer des élus, proposer ou abroger une loi. Le droit de vote serait ouvert à 16 ans.",
+    "citation": "Passer à une 6e République",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+        "titre": "L'Avenir en commun - Chapitre 1 : Le pouvoir au peuple",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "melenchon-securite",
+    "candidat_id": "jean-luc-melenchon",
+    "theme_id": "securite",
+    "resume": "Rétablir la police de proximité, doubler les moyens de la police scientifique et légaliser le cannabis.",
+    "detail": "Les polices municipales rejoindraient peu à peu cette police de proximité, sans armes létales. Le cannabis serait vendu sous monopole public. Les lanceurs de balles de défense seraient interdits au quotidien.",
+    "citation": "nous rétablirons enfin la police de proximité",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+        "titre": "L'Avenir en commun - Chapitre 2 : Libertés publiques et sûreté",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
+      {
+        "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-guerre-contre-les-dealers-cannabis-consommateurs-que",
+        "titre": "Présidentielle 2027 : répression, prévention, légalisation... que proposent les principaux candidats en matière de stupéfiants",
+        "type": "article-de-presse",
+        "date": "2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "melenchon-defense",
+    "candidat_id": "jean-luc-melenchon",
+    "theme_id": "defense",
+    "resume": "Quitter le commandement intégré de l'OTAN, puis l'Alliance par étapes, et continuer à soutenir l'Ukraine.",
+    "detail": "Le programme de La France insoumise prévoit un retrait immédiat du commandement ; l'accord conclu avec les Écologistes parle d'une sortie « graduelle », sans calendrier. Le même accord promet de soutenir l'Ukraine tant que dure la guerre.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-en-confrontation-de-jean-luc-melenchon/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe en confrontation de Jean-Luc Mélenchon",
+        "type": "article-de-presse",
+        "date": "2026-12-14"
+      },
+      {
+        "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "philippe-sante",
+    "candidat_id": "edouard-philippe",
+    "theme_id": "sante",
+    "resume": "Demander à chaque médecin une semaine par an dans une zone sous-dotée et former 14 000 médecins par an.",
+    "detail": "L'installation des médecins serait régulée si la concertation échoue. Le programme rend obligatoires de nouvelles vaccinations et prévoit un bilan de santé mentale à six et douze ans.",
+    "citation": "chaque médecin consacrera au moins une semaine par an à des consultations",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.edouardphilippe.fr/programme/sante",
+        "titre": "Santé — Le programme — Avec Édouard 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "philippe-logement",
+    "candidat_id": "edouard-philippe",
+    "theme_id": "logement",
+    "resume": "Construire 4 millions de logements en dix ans et supprimer les « frais de notaire » du premier achat avant 35 ans.",
+    "detail": "Le programme suspend pendant cinq ans les nouvelles normes et l'interdiction de louer les logements les plus énergivores. Chaque maire déciderait d'encadrer ou non les loyers.",
+    "citation": "construire 4 millions de logements en dix ans",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.edouardphilippe.fr/programme/logement",
+        "titre": "Logement — Le programme — Avec Édouard 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "philippe-pouvoir-d-achat",
+    "candidat_id": "edouard-philippe",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Augmenter le salaire net grâce à des économies sur les retraites, le chômage et les arrêts maladie.",
+    "detail": "L'indemnisation du chômage serait limitée à douze mois avant 50 ans et trois jours de carence s'appliqueraient à tous, dans le privé comme dans le public.",
+    "citation": "Augmenter le salaire net en baissant la dépense sociale",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.edouardphilippe.fr/programme/travail",
+        "titre": "Travail et salaires — Le programme — Avec Édouard 2027",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "philippe-europe",
+    "candidat_id": "edouard-philippe",
+    "theme_id": "europe",
+    "resume": "Protéger le marché européen face à la Chine et achever le marché unique.",
+    "detail": "Le candidat veut des transferts de technologie et des quotas de production dans les secteurs stratégiques, et une union des marchés de capitaux pour financer l'innovation.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-combative-d-edouard-philippe/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe combative d'Édouard Philippe",
+        "type": "article-de-presse",
+        "date": "2026-12-01"
+      }
+    ]
+  },
+  {
+    "id": "retailleau-logement",
+    "candidat_id": "bruno-retailleau",
+    "theme_id": "logement",
+    "resume": "Supprimer l'encadrement des loyers et les interdictions de louer liées à la performance énergétique.",
+    "detail": "Le livret prévoit de suspendre les nouvelles normes de construction pendant dix ans, de vendre 10 % d'une partie du parc social et de remplacer les quotas de la loi SRU par des contrats avec les territoires.",
+    "citation": "Nous supprimerons l’encadrement des loyers",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+        "titre": "Se loger mieux et moins cher",
+        "type": "programme-officiel",
+        "date": "2026-05-28"
+      }
+    ]
+  },
+  {
+    "id": "retailleau-pouvoir-d-achat",
+    "candidat_id": "bruno-retailleau",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Supprimer les cotisations sociales sur les heures travaillées au-delà de 1 623 heures par an.",
+    "detail": "Le livret prévoit aussi un compte social unique pour regrouper les aides et une réforme de l'assurance chômage. Il date de décembre 2025, avant l'investiture du candidat.",
+    "citation": "supprimant toutes les cotisations sociales au-delà de 1 623 heures par an",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+        "titre": "Compétitivité et pouvoir d'achat",
+        "type": "programme-officiel",
+        "date": "2026-01-09"
+      }
+    ]
+  },
+  {
+    "id": "retailleau-fiscalite",
+    "candidat_id": "bruno-retailleau",
+    "theme_id": "fiscalite",
+    "resume": "Baisser les droits de succession et ne pas remplacer 400 000 fonctionnaires.",
+    "detail": "Les dons et successions seraient exonérés jusqu'à 150 000 euros pour les moins de 30 ans et 100 000 euros pour les moins de 40 ans. Une partie des postes serait économisée grâce à l'intelligence artificielle.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election",
+        "titre": "Héritages et droits de succession: que proposent les candidats à l'élection présidentielle?",
+        "type": "article-de-presse",
+        "date": "2026-08-27"
+      },
+      {
+        "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+        "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-21"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "retailleau-europe",
+    "candidat_id": "bruno-retailleau",
+    "theme_id": "europe",
+    "resume": "Rester dans l'Union européenne, mais écarter son droit quand il contredit la Constitution.",
+    "detail": "Les juges et l'administration ne pourraient plus appliquer une règle européenne contraire à la Constitution ou hors des compétences de l'Union. Selon Toute l'Europe, cette mesure entrerait en conflit avec la jurisprudence de la Cour de justice.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-l-europe-des-etats-dans-le-programme-de-bruno-retailleau/",
+        "titre": "Programmes de la présidentielle 2027 : l'Europe des États de Bruno Retailleau",
+        "type": "article-de-presse",
+        "date": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "id": "retailleau-sante",
+    "candidat_id": "bruno-retailleau",
+    "theme_id": "sante",
+    "resume": "Réduire la bureaucratie à l'hôpital et mobiliser les médecins retraités dans les zones sous-dotées.",
+    "detail": "Les frais de déplacement des médecins retraités volontaires seraient pris en charge. L'intelligence artificielle servirait à réduire le temps administratif.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "retailleau-defense",
+    "candidat_id": "bruno-retailleau",
+    "theme_id": "defense",
+    "resume": "Maintenir l'aide à l'Ukraine à son niveau actuel, surtout en matériel.",
+    "detail": "Le candidat estime que des négociations de paix ne pourront s'ouvrir que lorsque Vladimir Poutine sera convaincu de ne pas pouvoir gagner militairement.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+        "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+        "type": "article-de-presse",
+        "date": "2026-12-23"
+      }
+    ]
+  },
+  {
+    "id": "riner-retraites",
+    "candidat_id": "teddy-riner",
+    "theme_id": "retraites",
+    "resume": "Réformer les retraites en gardant la répartition et en tenant compte de la pénibilité.",
+    "detail": "Le candidat n'exclut pas « une part de capitalisation ». Aucun âge de départ n'est donné dans les sources lues.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
+        "titre": "Le judoka Teddy Riner annonce sa candidature à l'élection présidentielle de 2027",
+        "type": "article-de-presse",
+        "date": "2026-11-09"
+      }
+    ]
+  },
+  {
+    "id": "philippot-europe",
+    "candidat_id": "florian-philippot",
+    "theme_id": "europe",
+    "resume": "Quitter l'Union européenne, l'euro et l'espace Schengen.",
+    "detail": "Le projet fait du « Frexit » sa mesure centrale et prévoit le retour à une monnaie nationale.",
+    "citation": "en quittant toutes les instances supranationales",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "philippot-defense",
+    "candidat_id": "florian-philippot",
+    "theme_id": "defense",
+    "resume": "Quitter l'OTAN et cesser l'aide à l'Ukraine.",
+    "detail": "Le projet présente l'appartenance à l'OTAN comme un risque pour la France et défend une diplomatie indépendante.",
+    "citation": "Cesser d'entretenir la guerre en",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "philippot-ecologie",
+    "candidat_id": "florian-philippot",
+    "theme_id": "ecologie",
+    "resume": "Investir massivement dans le nucléaire et arrêter les éoliennes sur terre et en mer.",
+    "detail": "Le projet défend aussi l'hydroélectricité et le maintien des voitures thermiques après 2035.",
+    "citation": "Investir massivement dans le nucléaire",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+        "titre": "Grandes orientations pour un projet patriote, édition 2026-2027",
+        "type": "programme-officiel",
+        "date": "2026-09-24"
+      }
+    ]
+  },
+  {
+    "id": "asselineau-europe",
+    "candidat_id": "francois-asselineau",
+    "theme_id": "europe",
+    "resume": "Quitter l'Union européenne, l'euro et l'OTAN.",
+    "detail": "Le candidat défend cette « triple libération » comme préalable à ses autres mesures. Son programme pour 2027 n'a pas été trouvé ; seule la page d'accueil actuelle de son parti est utilisée ici.",
+    "citation": "Libérons-nous de l'UE, de l'€, de l'OTAN",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://upr.fr/",
+        "titre": "Union Populaire Républicaine",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "glucksmann-institutions",
+    "candidat_id": "raphael-glucksmann",
+    "theme_id": "institutions",
+    "resume": "Instaurer la proportionnelle pour les législatives, puis dissoudre l'Assemblée nationale.",
+    "detail": "La réforme serait votée « avant toute élection législative ». Elle suppose l'accord du Parlement. Le candidat a aussi intégré à son projet le droit de vote à 16 ans.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+        "titre": "Présidentielle: élu, Raphaël Glucksmann fera voter la proportionnelle, avant de dissoudre l'Assemblée nationale",
+        "type": "article-de-presse",
+        "date": "2026-12-07"
+      }
+    ]
+  },
+  {
+    "id": "glucksmann-securite",
+    "candidat_id": "raphael-glucksmann",
+    "theme_id": "securite",
+    "resume": "Renforcer les enquêtes contre le narcotrafic et organiser une convention citoyenne sur les drogues.",
+    "detail": "La convention examinerait notamment la légalisation du cannabis, sur laquelle le candidat n'a pas de position arrêtée. Il défend aussi une présence policière continue, notamment dans les quartiers populaires.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-guerre-contre-les-dealers-cannabis-consommateurs-que",
+        "titre": "Présidentielle 2027 : répression, prévention, légalisation... que proposent les principaux candidats en matière de stupéfiants",
+        "type": "article-de-presse",
+        "date": "2026-12-17"
+      },
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+        "titre": "Présidentielle 2027 : santé, justice, éducation, culture…Que retenir du grand oral des candidats sur les services publics",
+        "type": "article-de-presse",
+        "date": "2026-11-12"
+      }
+    ]
+  },
+  {
+    "id": "le-pen-institutions",
+    "candidat_id": "marine-le-pen",
+    "theme_id": "institutions",
+    "resume": "Revenir au septennat et créer un référendum d'initiative populaire à partir de 2 millions de signatures.",
+    "detail": "La candidate veut faire adopter par référendum un projet de loi modifiant la Constitution. Le président du Conseil constitutionnel conteste cette méthode.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
+        "titre": "Le Pen toujours pour le \"référendum d'initiative populaire\", mais à partir de 2 millions de signatures | La Gazette France",
+        "type": "article-de-presse",
+        "date": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "le-pen-immigration",
+    "candidat_id": "marine-le-pen",
+    "theme_id": "immigration",
+    "resume": "Inscrire la « priorité nationale » dans la Constitution et supprimer le droit du sol par référendum.",
+    "detail": "Ces mesures feraient partie d'un projet de loi soumis directement aux électeurs. Le président du Conseil constitutionnel conteste cette méthode, que la candidate estime validée par son éventuelle élection.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lagazettefrance.fr/article/le-pen-toujours-pour-le-referendum-d-initiative-populaire-mais-a-partir-de-2-millions-de-signatures",
+        "titre": "Le Pen toujours pour le \"référendum d'initiative populaire\", mais à partir de 2 millions de signatures | La Gazette France",
+        "type": "article-de-presse",
+        "date": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "arthaud-pouvoir-d-achat",
+    "candidat_id": "nathalie-arthaud",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Porter le SMIC à 2 200 euros net par mois.",
+    "detail": "La candidate a défendu cette mesure lors de son premier meeting de campagne, en septembre 2026.",
+    "citation": null,
+    "nature": "declaration_publique",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.lagazettefrance.fr/article/plus-leon-trotski-que-leon-xiv-premier-meeting-de-campagne-pour-arthaud-et-lo",
+        "titre": "\"Plus Léon Trotski que Léon XIV\": premier meeting de campagne pour Arthaud et LO | La Gazette France",
+        "type": "article-de-presse",
+        "date": "2026-09-26"
+      }
+    ]
   }
 ]
