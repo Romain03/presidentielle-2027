@@ -33,6 +33,7 @@ import {
   GENRES,
   ajouterArticle,
   ajouterConstat,
+  lienMort,
   candidatsCites,
   enRetard,
   genreDuTitre,
@@ -247,8 +248,6 @@ async function parcourir<T>(liste: T[], adresse: (t: T) => string, faire: (t: T)
   );
 }
 
-const REFUS = [401, 403, 429];
-
 /**
  * Interroge un fichier sans le télécharger. Les documents de programme pèsent
  * jusqu'à 37 Mo : les rapatrier deux fois par jour serait inutile et impoli
@@ -401,20 +400,23 @@ const sources = new Map<string, Source>();
 for (const p of propositions) for (const s of p.sources) sources.set(s.url, s);
 for (const c of candidats) for (const s of c.statut_sources) sources.set(s.url, s);
 
+/** Une panne de réseau ou un refus ne dit rien de la page : seul le rapport le mentionne. */
+function signalerLien(url: string, statut: number): void {
+  if (lienMort(statut)) constater(`lien ${url}`, 'source', url, `Lien mort (${statut})`, jour);
+  else nonControles.push(`${url} (${statut || 'injoignable'})`);
+}
+
 async function verifierLesSources(): Promise<void> {
   await parcourir([...sources.values()], (s) => s.url, async (source) => {
     // Un PDF s'interroge sans être téléchargé : certains pèsent 37 Mo.
     if (/\.pdf$/i.test(source.url)) {
       const pdf = await interroger(source.url);
-      if ('erreur' in pdf && !REFUS.includes(pdf.statut)) {
-        constater(`lien ${source.url}`, 'source', source.url, `Lien mort (${pdf.statut || 'injoignable'})`, jour);
-      }
+      if ('erreur' in pdf) signalerLien(source.url, pdf.statut);
       return;
     }
     const reponse = await recuperer(source.url);
     if ('erreur' in reponse) {
-      if (REFUS.includes(reponse.statut)) return;
-      constater(`lien ${source.url}`, 'source', source.url, `Lien mort (${reponse.statut || 'injoignable'})`, jour);
+      signalerLien(source.url, reponse.statut);
       return;
     }
     const accueil = new URL(reponse.adresse).pathname === '/' && new URL(source.url).pathname !== '/';
@@ -430,14 +432,15 @@ async function verifierLesDocuments(): Promise<void> {
   await parcourir(documents, (d) => d.url, async (document) => {
     if (document.format === 'page') {
       const page = await recuperer(document.url);
-      if ('erreur' in page ? !REFUS.includes(page.statut) : pageIntrouvable(page.html)) {
+      if ('erreur' in page && !lienMort(page.statut)) nonControles.push(`${document.id} : ${document.url}`);
+      else if ('erreur' in page || pageIntrouvable(page.html)) {
         constater(`document ${document.id}`, 'source', document.id, `Document injoignable : ${document.url}`, jour);
       } else await comparer(document.url, document.id);
       return;
     }
     const reponse = await interroger(document.url);
     if ('erreur' in reponse) {
-      if (REFUS.includes(reponse.statut)) nonControles.push(`${document.id} : ${document.url}`);
+      if (!lienMort(reponse.statut)) nonControles.push(`${document.id} : ${document.url}`);
       else constater(`document ${document.id}`, 'source', document.id, `Document injoignable : ${document.url}`, jour);
       return;
     }
@@ -582,7 +585,7 @@ async function principal(): Promise<void> {
     if (liste.length > 0) lignes.push(`## ${titre}`, '', ...liste.slice(0, 20).map((l) => `- ${l}`), '');
   };
   annexe('Fils muets', fluxMuets);
-  annexe('Documents à contrôler à la main', nonControles);
+  annexe('Liens non contrôlés (accès refusé ou réseau)', nonControles);
   annexe('Autres articles du jour', mentions);
   // GitHub refuse un ticket de plus de 65 536 caractères.
   console.log(lignes.join('\n').slice(0, 60_000));

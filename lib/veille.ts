@@ -214,3 +214,8 @@ export function pageIntrouvable(html: string): boolean {
     /\b(404|page (?:introuvable|non trouvee|inexistante)|not found|n'existe (?:pas|plus))\b/.test(t),
   );
 }
+
+/** Seul un serveur qui répond « absent » prouve qu'une page a disparu. */
+export function lienMort(statut: number): boolean {
+  return statut === 404 || statut === 410;
+}

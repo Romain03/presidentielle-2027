@@ -5,6 +5,7 @@ import {
   candidatsCites,
   enRetard,
   genreDuTitre,
+  lienMort,
   ouverts,
   pageIntrouvable,
   passages,
@@ -74,5 +75,12 @@ describe('pages', () => {
   it('reconnaît une page d’erreur servie en 200', () => {
     expect(pageIntrouvable('<h1>Page introuvable</h1>')).toBe(true);
     expect(pageIntrouvable('<title>Notre programme</title><p>404 mesures</p>')).toBe(false);
+  });
+});
+
+describe('lien mort', () => {
+  it('ne confond pas une page disparue avec une panne ou un refus', () => {
+    expect([404, 410].every(lienMort)).toBe(true);
+    expect([0, 401, 403, 429, 500, 503].some(lienMort)).toBe(false);
   });
 });
