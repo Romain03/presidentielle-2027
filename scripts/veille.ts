@@ -1,84 +1,92 @@
 /**
  * Veille automatique sur les sources du site.
  *
- *   npm run veille            # rapport complet, avec appels réseau
- *   npm run veille -- --hors-ligne
- *   npm run veille -- --ecrire   # enregistre les empreintes observées
+ *   npm run veille               # rapport, avec appels réseau
+ *   npm run veille -- --ecrire   # enregistre aussi la file d'attente
  *
- * Ce script ne publie rien et ne modifie aucune donnée de /data. Il prépare le
- * travail : il dit ce qui a changé, ce qui est mort, ce qui a vieilli et ce
- * qu'il reste à sourcer. La décision d'écrire une proposition suppose d'avoir
- * lu l'article, et cela ne s'automatise pas sans renoncer à ce qui fait la
- * valeur du site.
+ * Ce script ne modifie aucune donnée de /data. Il range dans
+ * veille/file-attente.json ce qui demande une lecture : un statut, une
+ * candidature, un programme, une mesure, une source cassée. Un élément y reste
+ * jusqu'à ce qu'une décision soit écrite (npm run veille:file).
  *
- * Trois choses que lui seul peut voir :
- *
- *   1. Un lien mort. Une source qui ne répond plus n'est plus vérifiable par le
- *      lecteur, et le site cesse alors de tenir sa promesse sans rien afficher.
- *   2. Une page vivante qui a changé. Les pages de programme n'ont pas de date
- *      de publication : elles sont réécrites sous une citation qui, elle, ne
- *      bouge pas. C'est le risque le plus sournois de ce jeu de données.
- *   3. Une page de programme qui apparaît. C'est l'événement que le site
- *      attend : le jour où un candidat publie son programme, ses propositions
- *      doivent cesser de passer par une rédaction.
+ * Écrire une position suppose d'avoir lu l'article : cela ne s'automatise pas
+ * ici, sans renoncer à ce qui fait la valeur du site.
  */
 
-import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
+import { execFile } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { appendFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import {
   Candidats,
   DocumentsProgramme,
   Partis,
   Propositions,
-  Themes,
-  HOTES_PAYANTS,
   hoteDe,
   type Source,
 } from '../lib/schemas.ts';
+import {
+  JOURS_AVANT_RETARD,
+  JOURS_SANS_DONNEE,
+  LIBELLES_GENRE,
+  GENRES,
+  ajouterArticle,
+  ajouterConstat,
+  candidatsCites,
+  enRetard,
+  genreDuTitre,
+  joursEntre,
+  ouverts,
+  pageIntrouvable,
+  passages,
+  type File,
+  type Genre,
+} from '../lib/veille.ts';
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CHEMIN_EMPREINTES = join(racine, 'veille', 'empreintes.json');
 const CHEMIN_ARTICLES = join(racine, 'veille', 'articles-vus.json');
+const CHEMIN_FILE = join(racine, 'veille', 'file-attente.json');
+
+const ecrire = process.argv.includes('--ecrire');
+const jour = new Date().toISOString().slice(0, 10);
 
 /**
- * Fils d'actualité des rédactions librement accessibles.
- *
- * La veille des sources citées ne voyait pas les événements : le 11 octobre
- * 2026, Raphaël Glucksmann a remporté la primaire du pôle socialiste et le site
- * a continué d'afficher cinq candidatures déclarées, parce qu'aucune page citée
- * n'avait changé. Un résultat d'élection n'est pas une modification de source,
- * c'est une information nouvelle - et elle passe par les fils.
- *
- * LCP n'expose pas de flux : ses articles sont trouvés par la recherche, pas
- * par cette veille.
+ * Fils d'actualité. Vingt rédactions plutôt que trois : un même fait vu par
+ * deux d'entre elles donne d'emblée la seconde source qu'exige un statut. Les
+ * titres payants servent à repérer, jamais de source unique.
  */
-const FLUX = [
-  { nom: 'franceinfo - politique', url: 'https://www.franceinfo.fr/politique.rss' },
-  { nom: 'franceinfo - présidentielle', url: 'https://www.franceinfo.fr/elections/presidentielle.rss' },
-  { nom: 'Public Sénat', url: 'https://www.publicsenat.fr/feed' },
+const FLUX: [string, string][] = [
+  ['franceinfo', 'https://www.franceinfo.fr/politique.rss'],
+  ['franceinfo', 'https://www.franceinfo.fr/elections/presidentielle.rss'],
+  ['Public Sénat', 'https://www.publicsenat.fr/feed'],
+  ['LCP', 'https://lcp.fr/rss.xml'],
+  ['France 24', 'https://www.france24.com/fr/france/rss'],
+  ['RFI', 'https://www.rfi.fr/fr/france/rss'],
+  ['20 Minutes', 'https://www.20minutes.fr/feeds/rss-politique.xml'],
+  ['Le Monde', 'https://www.lemonde.fr/politique/rss_full.xml'],
+  ['Le Monde', 'https://www.lemonde.fr/election-presidentielle-2027/rss_full.xml'],
+  ['Le Figaro', 'https://www.lefigaro.fr/rss/figaro_politique.xml'],
+  ['Le Figaro', 'https://www.lefigaro.fr/rss/figaro_elections.xml'],
+  ['Libération', 'https://www.liberation.fr/arc/outboundfeeds/rss-all/category/politique/?outputType=xml'],
+  ['BFMTV', 'https://www.bfmtv.com/rss/politique/'],
+  ['BFMTV', 'https://www.bfmtv.com/rss/politique/elections/presidentielle/'],
+  ['Le HuffPost', 'https://www.huffingtonpost.fr/politique/rss_headline.xml'],
+  ['Le Nouvel Obs', 'https://www.nouvelobs.com/politique/rss.xml'],
+  ['La Croix', 'https://www.la-croix.com/RSS/UNIVERS'],
+  ['L’Express', 'https://www.lexpress.fr/arc/outboundfeeds/rss/politique.xml'],
+  ['Sud Ouest', 'https://www.sudouest.fr/politique/rss.xml'],
+  ['Euronews', 'https://fr.euronews.com/rss?level=theme&name=news'],
 ];
 
+/** Un article plus ancien n'est plus une actualité : il est ignoré. */
+const JOURS_D_ACTUALITE = 21;
+
 /**
- * Titres qui annoncent un changement d'état, et non un commentaire.
- *
- * Ce sont ceux qui rendent le site faux sans rien y toucher : une investiture,
- * un retrait, un résultat, la parution d'un programme. Ils sont signalés à
- * part, parce qu'ils demandent une correction et pas seulement une lecture.
- */
-/**
- * Panoramas de rédaction recensant l'ensemble des candidatures.
- *
- * Ils répondent à un angle mort propre à cette veille : `NOMS_SUIVIS` est
- * construit à partir des candidats déjà enregistrés, donc un titre comme
- * « Natacha Polony annonce sa candidature » était écarté en silence - le nom
- * n'étant pas dans le fichier, l'article ne « concernait pas le site ». La
- * veille savait voir un changement de statut ; elle était aveugle à une
- * candidature nouvelle. Natacha Polony s'est déclarée le 14 octobre 2026 et
- * n'a été repérée que douze jours plus tard, par un lecteur.
- *
- * Ces pages sont donc relues à chaque passage, et tout nom de personne qu'on
- * y trouve sans le connaître est signalé.
+ * Panoramas de rédaction recensant les candidatures. Seul contrôle qui ne
+ * dépende pas de ce que le site sait déjà : Natacha Polony, déclarée le
+ * 14 octobre 2026, n'avait été repérée que douze jours plus tard.
  */
 const PANORAMAS = [
   {
@@ -91,24 +99,10 @@ const PANORAMAS = [
   },
 ];
 
-/**
- * Une annonce de candidature, reconnue sans connaître le nom de l'intéressé.
- *
- * Volontairement distinct de MOTS_EVENEMENT, qui ne s'applique qu'aux noms
- * déjà suivis : celui-ci s'applique à tous les titres des fils, et c'est le
- * seul filet qui attrape un entrant.
- */
-const MOTS_NOUVELLE_CANDIDATURE =
-  /\b(?:annonce sa candidature|d[ée]clare sa candidature|se d[ée]clare candidat|se lance dans la course|officialise sa candidature|est candidat[e]? [àa] l'[ée]lection pr[ée]sidentielle|candidat[e]? [àa] la pr[ée]sidentielle)\b/i;
-
-const MOTS_EVENEMENT =
-  /\b(investi|investiture|d[ée]sign[ée]|remporte|vainqueur|[ée]limin[ée]|se retire|retire sa candidature|renonce|jette l'[ée]ponge|annonce sa candidature|se d[ée]clare|candidat[e]? [àa] l'[ée]lection|r[ée]sultats?|d[ée]voile (?:son|ses)|pr[ée]sente (?:son|ses)|programme|parrainages?|exclu[e]? (?:du|de)|quitte (?:le|les))\b/i;
-
-const horsLigne = process.argv.includes('--hors-ligne');
-const ecrire = process.argv.includes('--ecrire');
-
-/** Au-delà, une proposition mérite d'être revérifiée. */
+/** Au-delà, une position mérite d'être relue. */
 const JOURS_AVANT_PEREMPTION = 45;
+/** Positions à relire proposées à chaque passage : un peu chaque jour. */
+const RELECTURES_PAR_PASSAGE = 4;
 
 /** Types de source qui désignent une page vivante, réécrite sans préavis. */
 const TYPES_PAGE_VIVANTE = ['programme-officiel', 'site-de-campagne', 'site-de-parti'];
@@ -153,7 +147,7 @@ function normaliser(url: string): string {
   return url.replace(/\/+$/, '');
 }
 
-/* ------------------------------------------------------------------ données */
+/* ---------------------------------------------------------------- données */
 
 function lire<T>(schema: { parse: (v: unknown) => T }, fichier: string): T {
   return schema.parse(JSON.parse(readFileSync(join(racine, 'data', fichier), 'utf8')));
@@ -162,69 +156,98 @@ function lire<T>(schema: { parse: (v: unknown) => T }, fichier: string): T {
 const candidats = lire(Candidats, 'candidats.json');
 const partis = lire(Partis, 'partis.json');
 const propositions = lire(Propositions, 'propositions.json');
-const themes = lire(Themes, 'themes.json');
 const documents = lire(DocumentsProgramme, 'documents.json');
+const journal: { date: string }[] = JSON.parse(readFileSync(join(racine, 'data', 'journal.json'), 'utf8'));
 
-/* ---------------------------------------------------------------- empreintes */
+/** `blocs` et `anciens` : condensés de dix caractères, mis bout à bout. */
+type Empreinte = { hachage: string; vu: string; blocs?: string; anciens?: string };
+const decouper = (suite = '') => suite.match(/.{10}/g) ?? [];
 
-type Empreinte = { hachage: string; caracteres: number; vu: string };
-type Empreintes = Record<string, Empreinte>;
+function memoire<T>(chemin: string): Record<string, T> {
+  return existsSync(chemin) ? JSON.parse(readFileSync(chemin, 'utf8')) : {};
+}
+const empreintes = memoire<Empreinte>(CHEMIN_EMPREINTES);
+const articlesVus = memoire<string>(CHEMIN_ARTICLES);
+const file: File = memoire(CHEMIN_FILE);
+const mentions: string[] = [];
+const nonControles: string[] = [];
+const fluxMuets: string[] = [];
+const nouveaux: string[] = [];
 
-const empreintesConnues: Empreintes = existsSync(CHEMIN_EMPREINTES)
-  ? JSON.parse(readFileSync(CHEMIN_EMPREINTES, 'utf8'))
-  : {};
-const empreintesObservees: Empreintes = {};
-
-/** URL des articles déjà passés dans un rapport, pour ne les signaler qu'une fois. */
-const premierPassage = !existsSync(CHEMIN_ARTICLES);
-const articlesVus: Record<string, string> = premierPassage
-  ? {}
-  : JSON.parse(readFileSync(CHEMIN_ARTICLES, 'utf8'));
-
-/**
- * Empreinte du texte d'une page, et non de son HTML : les attributs, les
- * scripts et les identifiants de cache changent à chaque déploiement sans que
- * le contenu bouge, et feraient sonner l'alarme en permanence.
- */
-async function empreinteDe(html: string): Promise<Empreinte> {
-  const texte = html
-    .replace(/<(script|style|noscript)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
-    .replace(/<!--[\s\S]*?-->/g, ' ')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&[a-z]+;|&#\d+;/gi, ' ')
-    .replace(/\s+/g, ' ')
-    .trim();
-  const octets = new TextEncoder().encode(texte);
-  const condense = await crypto.subtle.digest('SHA-256', octets);
-  return {
-    hachage: [...new Uint8Array(condense)].map((o) => o.toString(16).padStart(2, '0')).join(''),
-    caracteres: texte.length,
-    vu: new Date().toISOString().slice(0, 10),
-  };
+function constater(
+  cle: string,
+  genre: Genre,
+  sujet: string,
+  detail: string,
+  date: string,
+): void {
+  if (ajouterConstat(file, cle, genre, sujet, detail, date)) nouveaux.push(genre);
 }
 
-/* -------------------------------------------------------------------- réseau */
+/* ------------------------------------------------------------------ réseau */
 
-type Reponse = { statut: number; html: string } | { statut: number; erreur: string };
+const AGENT = 'presidentielle-2027-veille (+https://github.com/Romain03/presidentielle-2027)';
 
-async function recuperer(url: string): Promise<Reponse> {
-  try {
-    const reponse = await fetch(url, {
-      redirect: 'follow',
-      headers: {
-        // Un agent identifiable : un site qui ne veut pas de cette veille doit
-        // pouvoir la refuser, et savoir qui frappe à sa porte.
-        'user-agent': 'presidentielle-2027-veille (+https://github.com/Romain03/presidentielle-2027)',
-        accept: 'text/html,application/xhtml+xml',
+type Reponse = { statut: number; html: string; adresse: string } | { statut: number; erreur: string };
+
+/** Quelques sites coupent la connexion de Node et répondent à curl, même agent. */
+function parCurl(url: string): Promise<Reponse> {
+  return new Promise((fin) => {
+    execFile(
+      'curl',
+      ['-sL', '--proto', '=http,https', '--max-time', '20', '-A', AGENT, '-w', '\n%{http_code} %{url_effective}', '--', url],
+      { maxBuffer: 20_000_000 },
+      (erreur, sortie) => {
+        const coupe = sortie.lastIndexOf('\n');
+        const [code, adresse] = sortie.slice(coupe + 1).split(' ');
+        const statut = Number(code) || 0;
+        if (erreur || statut < 200 || statut >= 300) fin({ statut, erreur: 'injoignable' });
+        else fin({ statut, html: sortie.slice(0, coupe), adresse });
       },
-      signal: AbortSignal.timeout(20_000),
-    });
-    if (!reponse.ok) return { statut: reponse.status, erreur: reponse.statusText || 'réponse non OK' };
-    return { statut: reponse.status, html: await reponse.text() };
-  } catch (cause) {
-    return { statut: 0, erreur: cause instanceof Error ? cause.message : String(cause) };
-  }
+    );
+  });
 }
+
+const enCours = new Map<string, Promise<Reponse>>();
+
+/** Une adresse n'est demandée qu'une fois par passage. */
+function recuperer(url: string): Promise<Reponse> {
+  let promesse = enCours.get(url);
+  if (!promesse) {
+    promesse = (async () => {
+      try {
+        const reponse = await fetch(url, {
+          redirect: 'follow',
+          headers: { 'user-agent': AGENT, accept: 'text/html,application/xhtml+xml,application/xml' },
+          signal: AbortSignal.timeout(20_000),
+        });
+        if (!reponse.ok) return { statut: reponse.status, erreur: reponse.statusText || 'réponse non OK' };
+        return { statut: reponse.status, html: await reponse.text(), adresse: reponse.url };
+      } catch {
+        return parCurl(url);
+      }
+    })();
+    enCours.set(url, promesse);
+  }
+  return promesse;
+}
+
+/** Huit adresses à la fois, une seule par site : rapide sans être impoli. */
+async function parcourir<T>(liste: T[], adresse: (t: T) => string, faire: (t: T) => Promise<void>) {
+  const parHote = new Map<string, T[]>();
+  for (const t of liste) {
+    const hote = hoteDe(adresse(t));
+    parHote.set(hote, [...(parHote.get(hote) ?? []), t]);
+  }
+  const files = [...parHote.values()];
+  await Promise.all(
+    Array.from({ length: 8 }, async () => {
+      for (let lot = files.shift(); lot; lot = files.shift()) for (const t of lot) await faire(t);
+    }),
+  );
+}
+
+const REFUS = [401, 403, 429];
 
 /**
  * Interroge un fichier sans le télécharger. Les documents de programme pèsent
@@ -236,7 +259,7 @@ type Fichier = { statut: number; octets: number | null; signature: string | null
 
 async function interroger(url: string): Promise<Fichier | { statut: number; erreur: string }> {
   const entetes = {
-    'user-agent': 'presidentielle-2027-veille (+https://github.com/Romain03/presidentielle-2027)',
+    'user-agent': AGENT,
     accept: 'application/pdf',
   };
   try {
@@ -271,9 +294,7 @@ async function interroger(url: string): Promise<Fichier | { statut: number; erre
   }
 }
 
-/* ------------------------------------------------------------- fils d'actualité */
-
-type Article = { titre: string; url: string; date: string; flux: string };
+/* ------------------------------------------------------- fils d'actualité */
 
 /** Décode les entités XML d'un titre : les fils les échappent deux fois. */
 function detexter(brut: string): string {
@@ -297,113 +318,167 @@ function champ(bloc: string, nom: string): string {
   return m ? detexter(m[1]) : '';
 }
 
-async function lireFlux(flux: { nom: string; url: string }): Promise<Article[]> {
-  const reponse = await recuperer(flux.url);
-  if ('erreur' in reponse) return [];
-  const blocs = reponse.html.split(/<(?:item|entry)[\s>]/i).slice(1);
-  const articles: Article[] = [];
-  for (const bloc of blocs) {
+type Depeche = { titre: string; url: string; date: string; media: string };
+
+async function lireFlux([media, adresse]: [string, string]): Promise<Depeche[]> {
+  const reponse = await recuperer(adresse);
+  const blocs = 'erreur' in reponse ? [] : reponse.html.split(/<(?:item|entry)[\s>]/i).slice(1);
+  if (blocs.length === 0) fluxMuets.push(`${media} : ${adresse}`);
+  return blocs.flatMap((bloc) => {
     const titre = champ(bloc, 'title');
-    // Atom met l'adresse dans un attribut, RSS dans un élément.
-    const lien =
-      champ(bloc, 'link') ||
-      (bloc.match(/<link[^>]*href="([^"]+)"/i)?.[1] ?? '');
-    if (!titre || !lien) continue;
-    articles.push({
-      titre,
-      // Les fils ajoutent un marqueur de provenance (?xtor=, #xtor=) : sans le
-      // retirer, la même adresse serait signalée à chaque changement de marqueur.
-      url: lien.split(/[?#]/)[0],
-      date: (champ(bloc, 'pubDate') || champ(bloc, 'updated') || champ(bloc, 'published')).slice(0, 25),
-      flux: flux.nom,
-    });
+    const lien = champ(bloc, 'link') || (bloc.match(/<link[^>]*href="([^"]+)"/i)?.[1] ?? '');
+    const date = new Date(champ(bloc, 'pubDate') || champ(bloc, 'updated') || champ(bloc, 'published'));
+    if (!titre || !lien || Number.isNaN(date.getTime())) return [];
+    // Les fils ajoutent un marqueur de provenance (?xtor=) : il est retiré.
+    return [{ titre, url: lien.split(/[?#]/)[0], date: date.toISOString().slice(0, 10), media }];
+  });
+}
+
+async function relireLesFils(): Promise<void> {
+  const depeches = (await Promise.all(FLUX.map(lireFlux))).flat();
+  for (const article of depeches.sort((a, b) => a.date.localeCompare(b.date))) {
+    if (articlesVus[article.url] || joursEntre(article.date, jour) > JOURS_D_ACTUALITE) continue;
+    const cites = candidatsCites(article.titre, candidats);
+    const genre = genreDuTitre(article.titre, cites.length > 0);
+    if (cites.length === 0 && genre === null) continue;
+    articlesVus[article.url] = jour;
+    if (genre === null) {
+      mentions.push(`${article.titre} (${article.media}) ${article.url}`);
+      continue;
+    }
+    const sujets = cites.length > 0 ? cites.map((c) => c.id) : ['inconnu'];
+    for (const sujet of sujets) {
+      if (ajouterArticle(file, genre, sujet, article, jour)) nouveaux.push(genre);
+    }
   }
-  return articles;
 }
 
-/* ------------------------------------------------------------- contrôles secs */
+/* ------------------------------------------------------ sources et programmes */
 
-const aujourdhui = new Date();
-function joursDepuis(date: string): number {
-  return Math.floor((aujourdhui.getTime() - new Date(date).getTime()) / 86_400_000);
-}
-
-const perimees = propositions
-  .map((p) => ({ id: p.id, jours: joursDepuis(p.derniere_verification) }))
-  .filter((p) => p.jours > JOURS_AVANT_PEREMPTION)
-  .sort((a, b) => b.jours - a.jours);
-
-const sourceUnique = propositions.filter((p) => p.sources.length === 1);
-
-const payantesSeules = propositions.filter(
-  (p) => !p.sources.some((s) => !HOTES_PAYANTS.includes(hoteDe(s.url))),
-);
-
-const idsAvecProposition = new Set(propositions.map((p) => p.candidat_id));
-const engagesSansProposition = candidats
-  .filter((c) => (c.statut === 'investi' || c.statut === 'declare') && !idsAvecProposition.has(c.id))
-  .map((c) => `${c.prenom} ${c.nom}`);
-
-const themesVides = themes
-  .filter((t) => !propositions.some((p) => p.theme_id === t.id))
-  .map((t) => t.libelle);
+const court = (texte: string) => createHash('sha256').update(texte).digest('hex').slice(0, 10);
 
 /**
- * Une adresse de programme déjà connue mais qu'aucune proposition ne cite :
- * la source primaire est à portée de main et le site s'en passe encore.
+ * Compare les passages d'une page à ceux déjà vus. Un hachage de la page
+ * entière sonnait à chaque déploiement (« +0 caractères ») : ici, seul un
+ * passage jamais lu, ou la disparition d'un dixième du texte, est signalé.
  */
-const urlsCitees = new Set(propositions.flatMap((p) => p.sources.map((s) => s.url)));
-const programmesNonExploites = candidats
-  .flatMap((c) =>
-    c.liens_officiels
-      .filter((l) => candidateProgramme(l.url) && !urlsCitees.has(l.url))
-      .map((l) => `${c.prenom} ${c.nom} - ${l.libelle} : ${l.url}`),
-  )
-  .sort();
-
-/* ----------------------------------------------------------- contrôles réseau */
-
-/**
- * Patronymes des candidatures recensées, et libellés des partis engagés.
- * Un titre qui n'en contient aucun ne concerne pas ce site.
- */
-const NOMS_SUIVIS = [
-  ...new Set([
-    ...candidats.map((c) => c.nom),
-    ...partis.filter((p) => candidats.some((c) => c.parti_id === p.id)).map((p) => p.sigle),
-  ]),
-].filter((n) => n.length >= 4);
-
-function concerneLeSite(titre: string): string | null {
-  return NOMS_SUIVIS.find((nom) => new RegExp(`\\b${nom.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(titre)) ?? null;
+async function comparer(url: string, sujet: string): Promise<void> {
+  const reponse = await recuperer(url);
+  if ('erreur' in reponse) return;
+  const textes = passages(reponse.html);
+  const blocs = textes.map(court);
+  const hachage = court(blocs.join());
+  const connue = empreintes[url];
+  if (connue?.hachage === hachage) return;
+  if (connue?.blocs) {
+    const avant = decouper(connue.blocs);
+    const vus = new Set([...avant, ...decouper(connue.anciens)]);
+    const inedits = textes.filter((t) => !vus.has(court(t)));
+    const presents = new Set(blocs);
+    const disparus = avant.filter((b) => !presents.has(b)).length;
+    if (inedits.length > 0 || disparus > Math.max(2, avant.length / 10)) {
+      const extrait = inedits.slice(0, 3).map((t) => `« ${t.slice(0, 140)} »`).join(' ');
+      constater(
+        `page ${sujet} ${hachage}`,
+        'programme',
+        sujet,
+        `Page réécrite : ${inedits.length} passage(s) nouveau(x), ${disparus} retiré(s). ${extrait} ${url}`,
+        jour,
+      );
+    }
+    empreintes[url] = {
+      hachage,
+      vu: jour,
+      blocs: blocs.join(''),
+      anciens: [...vus].filter((b) => !presents.has(b)).slice(-300).join(''),
+    };
+    return;
+  }
+  empreintes[url] = { hachage, vu: jour, blocs: blocs.join('') };
 }
 
-const evenements: string[] = [];
-const actualites: string[] = [];
-const liensMorts: string[] = [];
-const pagesModifiees: string[] = [];
-const pagesNouvelles: string[] = [];
-const programmesDecouverts: string[] = [];
-const documentsAbsents: string[] = [];
-const documentsRemplaces: string[] = [];
-const documentsNonControlables: string[] = [];
-const candidaturesInconnues: string[] = [];
-const nomsInconnus: string[] = [];
+const sources = new Map<string, Source>();
+for (const p of propositions) for (const s of p.sources) sources.set(s.url, s);
+for (const c of candidats) for (const s of c.statut_sources) sources.set(s.url, s);
 
-/**
- * Déduplication globale, et non par site : melenchon2027.fr est atteint à la
- * fois comme site de parti et comme lien officiel du candidat, et ses pages de
- * programme apparaissaient deux fois dans le rapport.
- */
-const dejaSignalees = new Set<string>();
-
-/** Toutes les sources citées, dédoublonnées, avec leur type le plus primaire. */
-const sourcesUniques = new Map<string, Source>();
-for (const proposition of propositions) {
-  for (const source of proposition.sources) sourcesUniques.set(source.url, source);
+async function verifierLesSources(): Promise<void> {
+  await parcourir([...sources.values()], (s) => s.url, async (source) => {
+    // Un PDF s'interroge sans être téléchargé : certains pèsent 37 Mo.
+    if (/\.pdf$/i.test(source.url)) {
+      const pdf = await interroger(source.url);
+      if ('erreur' in pdf && !REFUS.includes(pdf.statut)) {
+        constater(`lien ${source.url}`, 'source', source.url, `Lien mort (${pdf.statut || 'injoignable'})`, jour);
+      }
+      return;
+    }
+    const reponse = await recuperer(source.url);
+    if ('erreur' in reponse) {
+      if (REFUS.includes(reponse.statut)) return;
+      constater(`lien ${source.url}`, 'source', source.url, `Lien mort (${reponse.statut || 'injoignable'})`, jour);
+      return;
+    }
+    const accueil = new URL(reponse.adresse).pathname === '/' && new URL(source.url).pathname !== '/';
+    if (pageIntrouvable(reponse.html) || accueil) {
+      constater(`lien ${source.url}`, 'source', source.url, 'La page n’existe plus, bien qu’elle réponde.', jour);
+      return;
+    }
+    if (TYPES_PAGE_VIVANTE.includes(source.type)) await comparer(source.url, hoteDe(source.url));
+  });
 }
-for (const candidat of candidats) {
-  for (const source of candidat.statut_sources) sourcesUniques.set(source.url, source);
+
+async function verifierLesDocuments(): Promise<void> {
+  await parcourir(documents, (d) => d.url, async (document) => {
+    if (document.format === 'page') {
+      const page = await recuperer(document.url);
+      if ('erreur' in page ? !REFUS.includes(page.statut) : pageIntrouvable(page.html)) {
+        constater(`document ${document.id}`, 'source', document.id, `Document injoignable : ${document.url}`, jour);
+      } else await comparer(document.url, document.id);
+      return;
+    }
+    const reponse = await interroger(document.url);
+    if ('erreur' in reponse) {
+      if (REFUS.includes(reponse.statut)) nonControles.push(`${document.id} : ${document.url}`);
+      else constater(`document ${document.id}`, 'source', document.id, `Document injoignable : ${document.url}`, jour);
+      return;
+    }
+    // Un PDF remplacé garde son adresse : c'est son poids qui le trahit.
+    if (reponse.octets === null) return;
+    const attendu = document.poids_ko! * 1024;
+    if (Math.abs(reponse.octets - attendu) / attendu > 0.02) {
+      const ko = Math.round(reponse.octets / 1024);
+      constater(
+        `document ${document.id} ${ko}`,
+        'programme',
+        document.id,
+        `Fichier remplacé : ${ko} ko en ligne, ${document.poids_ko} ko dans les données. ${document.url}`,
+        jour,
+      );
+    }
+  });
+}
+
+/** Une page de programme est-elle apparue sur un site officiel ? */
+async function visiterLesSites(): Promise<void> {
+  const connues = new Set([...sources.keys(), ...documents.map((d) => d.url)].map(normaliser));
+  const sites = new Set([
+    ...partis.flatMap((p) => (p.site_officiel ? [p.site_officiel] : [])),
+    ...candidats.flatMap((c) => c.liens_officiels.map((l) => l.url)),
+  ]);
+  await parcourir([...sites], (s) => s, async (site) => {
+    const reponse = await recuperer(site);
+    if ('erreur' in reponse) return;
+    for (const [, href] of reponse.html.matchAll(/href="([^"#?]+)"/gi)) {
+      let lien: string;
+      try {
+        lien = normaliser(new URL(href, site).toString());
+      } catch {
+        continue;
+      }
+      if (!candidateProgramme(lien) || connues.has(lien) || empreintes[lien]) continue;
+      empreintes[lien] = { hachage: 'decouvert', vu: jour };
+      constater(`programme ${lien}`, 'programme', hoteDe(site), `Page de programme apparue : ${lien}`, jour);
+    }
+  });
 }
 
 /**
@@ -438,104 +513,7 @@ const CANDIDATS_CONNUS = new Set(
 /** Les patronymes seuls, pour reconnaître « M. Glucksmann » sans son prénom. */
 const PATRONYMES_CONNUS = new Set(candidats.map((c) => normaliserNom(c.nom)));
 
-async function surveiller(): Promise<void> {
-  // 1. Liens morts, sur l'ensemble des sources citées.
-  for (const [url] of sourcesUniques) {
-    const reponse = await recuperer(url);
-    if ('erreur' in reponse) {
-      // Les hôtes payants et les murs anti-robot répondent 401/403 à une
-      // requête automatique sans que l'article ait disparu : ce n'est pas un
-      // lien mort, et le signaler chaque semaine noierait les vrais.
-      const refusAttendu = [401, 403, 429].includes(reponse.statut);
-      if (!refusAttendu) liensMorts.push(`${url} → ${reponse.statut || 'injoignable'} ${reponse.erreur}`);
-    }
-  }
-
-  // 2. Pages vivantes citées : le texte sous la citation a-t-il changé ?
-  const pagesVivantes = [...sourcesUniques.values()].filter((s) =>
-    TYPES_PAGE_VIVANTE.includes(s.type),
-  );
-  for (const source of pagesVivantes) {
-    const reponse = await recuperer(source.url);
-    if ('erreur' in reponse) continue;
-    const observee = await empreinteDe(reponse.html);
-    empreintesObservees[source.url] = observee;
-    const connue = empreintesConnues[source.url];
-    if (!connue) {
-      pagesNouvelles.push(`${source.url} (${observee.caracteres} caractères)`);
-    } else if (connue.hachage !== observee.hachage) {
-      const delta = observee.caracteres - connue.caracteres;
-      pagesModifiees.push(
-        `${source.url} — vue le ${connue.vu}, ${delta >= 0 ? '+' : ''}${delta} caractères`,
-      );
-    }
-  }
-
-  // 3. Fils d'actualité : un événement a-t-il eu lieu ?
-  for (const flux of FLUX) {
-    for (const article of await lireFlux(flux)) {
-      if (articlesVus[article.url]) continue;
-      const nom = concerneLeSite(article.titre);
-      if (nom === null) {
-        // Le nom n'est pas suivi, mais le titre annonce une candidature : c'est
-        // précisément le cas que la veille ratait. On le signale sans savoir de
-        // qui il s'agit, plutôt que de l'écarter parce qu'on ne le sait pas.
-        if (MOTS_NOUVELLE_CANDIDATURE.test(article.titre)) {
-          articlesVus[article.url] = new Date().toISOString().slice(0, 10);
-          candidaturesInconnues.push(
-            `${article.titre}\n  ${article.flux} · ${article.date} · ${article.url}`,
-          );
-        }
-        continue;
-      }
-      articlesVus[article.url] = new Date().toISOString().slice(0, 10);
-      const ligne = `**${nom}** — ${article.titre}\n  ${article.flux} · ${article.date} · ${article.url}`;
-      // Au premier passage, les fils contiennent des semaines d'archives :
-      // tout signaler noierait le rapport. Seuls les changements d'état le sont.
-      if (MOTS_EVENEMENT.test(article.titre)) evenements.push(ligne);
-      else if (!premierPassage) actualites.push(ligne);
-    }
-  }
-
-  // 4. Sites officiels : une page de programme est-elle apparue ?
-  const sitesOfficiels = [
-    ...partis.flatMap((p) => (p.site_officiel ? [p.site_officiel] : [])),
-    ...candidats.flatMap((c) => c.liens_officiels.map((l) => l.url)),
-  ];
-  for (const site of [...new Set(sitesOfficiels)]) {
-    const reponse = await recuperer(site);
-    if ('erreur' in reponse) continue;
-    const liens = [...reponse.html.matchAll(/href="([^"#?]+)"/gi)]
-      .map((m) => m[1])
-      .map((h) => {
-        try {
-          return normaliser(new URL(h, site).toString());
-        } catch {
-          return null;
-        }
-      })
-      .filter((u): u is string => u !== null && candidateProgramme(u) && !urlsCitees.has(u));
-    for (const lien of [...new Set(liens)]) {
-      if (dejaSignalees.has(lien)) continue;
-      dejaSignalees.add(lien);
-      if (!empreintesConnues[lien]) programmesDecouverts.push(`${hoteDe(site)} → ${lien}`);
-      // Ne jamais remplacer une empreinte de contenu par le marqueur : une
-      // page listée dans documents.json est lue en entier à l'étape 5, et son
-      // empreinte vaut mieux que « vue passer dans un lien ».
-      empreintesObservees[lien] =
-        empreintesObservees[lien]
-        ?? (empreintesConnues[lien]?.hachage !== undefined
-            && empreintesConnues[lien].hachage !== 'decouvert'
-          ? empreintesConnues[lien]
-          : { hachage: 'decouvert', caracteres: 0, vu: new Date().toISOString().slice(0, 10) });
-    }
-  }
-
-  // 5 bis. Panoramas de rédaction : un nom de candidat nous manque-t-il ?
-  //
-  // C'est le seul contrôle qui ne dépend pas de ce que le site sait déjà. Il
-  // relit des pages qui recensent l'ensemble des candidatures et signale tout
-  // nom de personne absent de candidats.json.
+async function relireLesPanoramas(): Promise<void> {
   for (const panorama of PANORAMAS) {
     const reponse = await recuperer(panorama.url);
     if ('erreur' in reponse) continue;
@@ -543,261 +521,97 @@ async function surveiller(): Promise<void> {
       .replace(/<(script|style|noscript)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
       .replace(/<[^>]+>/g, ' ')
       .replace(/&[a-z]+;|&#\d+;/gi, ' ');
-    const vus = new Set<string>();
     for (const trouve of texte.matchAll(NOM_PROPRE)) {
       const brut = trouve[1].replace(/\s+/g, ' ').trim();
-      if (PAS_UN_NOM.test(brut)) continue;
-      // « Ce XIXe » : un ordinal en chiffres romains n'est pas un patronyme.
-      if (/\b[IVXLC]+(?:e|er|ème)\b/i.test(brut)) continue;
+      if (PAS_UN_NOM.test(brut) || /\b[IVXLC]+(?:e|er|ème)\b/i.test(brut)) continue;
       const cle = normaliserNom(brut);
-      if (cle.split(' ').length < 2 || vus.has(cle)) continue;
-      vus.add(cle);
-      if (CANDIDATS_CONNUS.has(cle)) continue;
-      // Une page de rédaction porte un menu, des crédits photo et des noms de
-      // rubriques. Un nom n'est retenu que s'il paraît au voisinage du mot
-      // « candidat » : c'est ce qui sépare « Natacha Polony » de « Accueil
-      // Actualités » sans entretenir une liste d'exclusions sans fin.
-      const autour = texte.slice(
-        Math.max(0, (trouve.index ?? 0) - 220),
-        (trouve.index ?? 0) + brut.length + 220,
-      );
-      if (!/candidat/i.test(autour)) continue;
-      // Un patronyme déjà suivi écarte les variantes d'orthographe du prénom :
-      // Public Sénat écrit « Annasse Kazib » là où le site écrit « Anasse ».
-      const patronyme = cle.split(' ').slice(-1)[0];
-      if (PATRONYMES_CONNUS.has(patronyme)) continue;
-      nomsInconnus.push(`${brut} — relevé sur ${panorama.nom}\n  ${panorama.url}`);
-    }
-  }
-
-  // 5. Documents de programme : sont-ils toujours là, et les mêmes ?
-  //
-  // Un PDF vit à une adresse stable et peut être remplacé sans que rien ne
-  // l'indique : une « v2 » publiée sous le même nom, et le nombre de pages
-  // affiché ici devient faux. La taille annoncée par l'hébergeur est comparée
-  // au poids relevé à la main dans /data, ce qui attrape les deux cas - le
-  // fichier remplacé, et le chiffre erroné de notre côté.
-  //
-  // Une page de programme, elle, se suit par empreinte de son texte : elle est
-  // réécrite sans préavis, et c'est le risque propre à ce support.
-  for (const document of documents) {
-    // Une page de programme n'a ni poids ni pagination : ce qui la caractérise
-    // est son texte, et c'est l'empreinte qui le suit. La comparer par la
-    // taille de la réponse HTTP ferait sonner l'alarme à chaque déploiement du
-    // site, sans qu'une mesure ait changé.
-    if (document.format === 'page') {
-      const page = await recuperer(document.url);
-      if ('erreur' in page) {
-        if (![401, 403, 429].includes(page.statut)) {
-          documentsAbsents.push(
-            `${document.id} → ${page.statut || 'injoignable'} ${page.erreur}\n  ${document.url}`,
-          );
-        }
-        continue;
-      }
-      const observee = await empreinteDe(page.html);
-      empreintesObservees[document.url] = observee;
-      const connue = empreintesConnues[document.url];
-      // « decouvert » est le marqueur posé par l'étape 4 quand elle repère une
-      // page de programme sans la lire. Le prendre pour une empreinte de
-      // contenu faisait annoncer une réécriture de +1 763 caractères là où la
-      // page était simplement lue pour la première fois.
-      if (connue !== undefined && connue.hachage !== 'decouvert'
-          && connue.hachage !== observee.hachage) {
-        const delta = observee.caracteres - connue.caracteres;
-        documentsRemplaces.push(
-          `${document.id} — page réécrite depuis le ${connue.vu},`
-            + ` ${delta >= 0 ? '+' : ''}${delta} caractères\n  ${document.url}`,
-        );
-      }
-      continue;
-    }
-    const reponse = await interroger(document.url);
-    if ('erreur' in reponse) {
-      // Un 403 ne veut pas dire que le fichier a disparu : plusieurs
-      // hébergeurs refusent toute requête automatique alors que le même
-      // fichier s'ouvre sans difficulté dans un navigateur. Le signaler comme
-      // lien mort serait faux - mais le passer sous silence laisserait croire
-      // que le document est surveillé alors qu'il ne l'est pas. Il change donc
-      // de colonne au lieu de disparaître.
-      if ([401, 403, 429].includes(reponse.statut)) {
-        documentsNonControlables.push(
-          `${document.id} — l'hébergeur refuse la requête automatique (${reponse.statut}),`
-            + ` à vérifier à la main\n  ${document.url}`,
-        );
-      } else {
-        documentsAbsents.push(
-          `${document.id} → ${reponse.statut || 'injoignable'} ${reponse.erreur}\n  ${document.url}`,
-        );
-      }
-      continue;
-    }
-    if (reponse.octets === null) continue;
-    const attendus = document.poids_ko! * 1024;
-    // Une tolérance de 2 %, parce que le poids est arrondi au kilo-octet et que
-    // certains hébergeurs recompressent à la volée.
-    const ecart = Math.abs(reponse.octets - attendus) / attendus;
-    if (ecart > 0.02) {
-      const observes = Math.round(reponse.octets / 1024);
-      documentsRemplaces.push(
-        `${document.id} — ${observes} ko en ligne, ${document.poids_ko} ko dans les données`
-          + ` (écart de ${Math.round(ecart * 100)} %)\n  ${document.url}`,
-      );
+      if (cle.split(' ').length < 2 || CANDIDATS_CONNUS.has(cle)) continue;
+      // Les menus et les crédits photo portent aussi des noms : seul compte
+      // celui qui paraît au voisinage du mot « candidat ».
+      const debut = trouve.index ?? 0;
+      if (!/candidat/i.test(texte.slice(Math.max(0, debut - 220), debut + brut.length + 220))) continue;
+      if (PATRONYMES_CONNUS.has(cle.split(' ').slice(-1)[0])) continue;
+      constater(`nom ${cle}`, 'candidature', brut, `Nom relevé sur ${panorama.nom} : ${panorama.url}`, jour);
     }
   }
 }
 
-/* ------------------------------------------------------------------- rapport */
+/* ----------------------------------------------------------------- rapport */
 
-function bloc(titre: string, lignes: string[], vide: string): string {
-  if (lignes.length === 0) return `### ${titre}\n\n${vide}\n`;
-  return `### ${titre}\n\n${lignes.map((l) => `- ${l}`).join('\n')}\n`;
-}
+const enLice = new Set(
+  candidats.filter((c) => c.statut === 'investi' || c.statut === 'declare').map((c) => c.id),
+);
 
 async function principal(): Promise<void> {
-  if (!horsLigne) await surveiller();
+  await Promise.all([
+    relireLesFils(),
+    verifierLesSources().then(verifierLesDocuments).then(visiterLesSites),
+    relireLesPanoramas(),
+  ]);
 
-  const aAgir =
-    evenements.length +
-    liensMorts.length +
-    pagesModifiees.length +
-    programmesDecouverts.length +
-    documentsAbsents.length +
-    documentsRemplaces.length +
-    candidaturesInconnues.length +
-    nomsInconnus.length +
-    payantesSeules.length;
+  const attente = ouverts(file);
+  const retard = enRetard(file, jour);
+  const sansDonnee = joursEntre(journal[0].date, jour);
+  const perimees = propositions
+    .filter((p) => enLice.has(p.candidat_id) && joursEntre(p.derniere_verification, jour) > JOURS_AVANT_PEREMPTION)
+    .sort((a, b) => a.derniere_verification.localeCompare(b.derniere_verification));
 
-  const rapport = [
-    `# Veille des sources — ${aujourdhui.toISOString().slice(0, 10)}`,
+  const lignes = [
+    `# Veille du ${jour}`,
     '',
-    horsLigne
-      ? '_Exécution hors ligne : seuls les contrôles sur les données ont été faits._'
-      : `_${sourcesUniques.size} sources citées, ${documents.length} documents de programme`
-        + ` et ${PANORAMAS.length} panoramas de rédaction contrôlés._`,
+    `${attente.length} élément(s) à traiter, dont ${retard.length} depuis ${JOURS_AVANT_RETARD} jours ou plus. `
+      + `Dernière donnée modifiée il y a ${sansDonnee} jour(s).`,
     '',
-    '## Ce qui demande une action',
-    '',
-    bloc(
-      'Changements d’état annoncés dans la presse',
-      evenements,
-      'Aucune investiture, aucun retrait, aucun résultat annoncé depuis la dernière veille.',
-    ),
-    bloc(
-      'Candidatures annoncées par un nom que le site ne connaît pas',
-      candidaturesInconnues,
-      'Aucune annonce de candidature émanant d’un nom inconnu du site.',
-    ),
-    bloc(
-      'Noms relevés dans un panorama de rédaction et absents des données',
-      nomsInconnus,
-      'Les panoramas relus ne nomment personne que le site ignore.',
-    ),
-    bloc(
-      'Pages de programme apparues',
-      programmesDecouverts,
-      'Aucune nouvelle page de programme détectée.',
-    ),
-    bloc(
-      'Pages vivantes modifiées sous une citation',
-      pagesModifiees,
-      'Aucune page citée n’a changé depuis la dernière veille.',
-    ),
-    bloc('Liens morts', liensMorts, 'Toutes les sources joignables répondent.'),
-    bloc(
-      'Documents de programme injoignables',
-      documentsAbsents,
-      'Les documents de programme répondent tous.',
-    ),
-    bloc(
-      'Documents de programme remplacés ou réécrits',
-      documentsRemplaces,
-      'Aucun document n’a été remplacé sous son adresse.',
-    ),
-    bloc(
-      'Propositions sans aucune source en accès libre',
-      payantesSeules.map((p) => p.id),
-      'Aucune : la règle sur les articles payants est tenue.',
-    ),
-    '## Ce qui attend du travail',
-    '',
-    bloc(
-      'Documents de programme que la veille ne peut pas contrôler',
-      documentsNonControlables,
-      'Tous les documents listés sont contrôlables automatiquement.',
-    ),
-    bloc(
-      'Autres articles mentionnant une candidature suivie',
-      actualites.slice(0, 25),
-      premierPassage
-        ? 'Premier passage : les archives des fils ne sont pas listées.'
-        : 'Aucun.',
-    ),
-    bloc(
-      'Programmes connus mais non exploités',
-      programmesNonExploites,
-      'Aucune adresse de programme connue n’est laissée de côté.',
-    ),
-    bloc(
-      `Propositions non vérifiées depuis plus de ${JOURS_AVANT_PEREMPTION} jours`,
-      perimees.map((p) => `${p.id} (${p.jours} jours)`),
-      'Toutes les propositions ont été vérifiées récemment.',
-    ),
-    bloc(
-      'Propositions à source unique',
-      [`${sourceUnique.length} sur ${propositions.length}`],
-      '',
-    ),
-    bloc(
-      'Candidatures engagées sans aucune proposition',
-      engagesSansProposition,
-      'Toutes les candidatures engagées portent au moins une proposition.',
-    ),
-    bloc('Thèmes sans aucune position', themesVides, 'Tous les thèmes sont couverts.'),
-    '## Pages nouvellement surveillées',
-    '',
-    bloc('Premières empreintes', pagesNouvelles, 'Aucune.'),
-  ].join('\n');
+  ];
+  for (const genre of GENRES) {
+    const groupe = attente.filter(([, e]) => e.genre === genre);
+    if (groupe.length === 0) continue;
+    lignes.push(`## ${LIBELLES_GENRE[genre]}`, '');
+    for (const [cle, e] of groupe) {
+      lignes.push(`- **${e.sujet}**, vu le ${e.vu} (\`${cle}\`)${e.detail ? ` : ${e.detail}` : ''}`);
+      for (const a of e.articles.slice(0, 6)) lignes.push(`  - ${a.date}, ${a.media} : [${a.titre.replace(/[[\]]/g, '')}](${a.url})`);
+    }
+    lignes.push('');
+  }
+  if (perimees.length > 0) {
+    lignes.push(`## Positions à relire (${perimees.length} de plus de ${JOURS_AVANT_PEREMPTION} jours)`, '');
+    for (const p of perimees.slice(0, RELECTURES_PAR_PASSAGE)) lignes.push(`- ${p.id}, relue le ${p.derniere_verification}`);
+    lignes.push('');
+  }
+  const annexe = (titre: string, liste: string[]) => {
+    if (liste.length > 0) lignes.push(`## ${titre}`, '', ...liste.slice(0, 20).map((l) => `- ${l}`), '');
+  };
+  annexe('Fils muets', fluxMuets);
+  annexe('Documents à contrôler à la main', nonControles);
+  annexe('Autres articles du jour', mentions);
+  // GitHub refuse un ticket de plus de 65 536 caractères.
+  console.log(lignes.join('\n').slice(0, 60_000));
 
-  console.log(rapport);
-
-  if (ecrire && !horsLigne) {
-    mkdirSync(dirname(CHEMIN_EMPREINTES), { recursive: true });
-    const fusion = { ...empreintesConnues, ...empreintesObservees };
-    const triees = Object.fromEntries(Object.entries(fusion).sort(([a], [b]) => a.localeCompare(b)));
-    writeFileSync(CHEMIN_EMPREINTES, `${JSON.stringify(triees, null, 2)}\n`);
-
-    // Les articles sont oubliés au bout de 120 jours : la mémoire sert à ne pas
-    // signaler deux fois, pas à archiver la campagne.
-    const limite = new Date(Date.now() - 120 * 86_400_000).toISOString().slice(0, 10);
-    const recents = Object.fromEntries(
-      Object.entries(articlesVus)
-        .filter(([, vu]) => vu >= limite)
-        .sort(([a], [b]) => a.localeCompare(b)),
-    );
-    writeFileSync(CHEMIN_ARTICLES, `${JSON.stringify(recents, null, 2)}\n`);
-    console.error(
-      `\nEmpreintes : ${Object.keys(triees).length} · articles mémorisés : ${Object.keys(recents).length}`,
+  if (ecrire) {
+    mkdirSync(dirname(CHEMIN_FILE), { recursive: true });
+    const enregistrer = (chemin: string, objet: object, trier = true) => {
+      const entrees = Object.entries(objet);
+      if (trier) entrees.sort(([a], [b]) => a.localeCompare(b));
+      writeFileSync(chemin, `${JSON.stringify(Object.fromEntries(entrees), null, 1)}\n`);
+    };
+    const recent = (date: string) => joursEntre(date, jour) <= 120;
+    enregistrer(CHEMIN_EMPREINTES, empreintes);
+    enregistrer(CHEMIN_ARTICLES, Object.fromEntries(Object.entries(articlesVus).filter(([, vu]) => recent(vu))));
+    // Les noms écartés restent : les panoramas les répéteraient sinon.
+    enregistrer(
+      CHEMIN_FILE,
+      Object.fromEntries(
+        Object.entries(file).filter(([, e]) => e.etat === 'a-traiter' || e.articles.length === 0 || recent(e.traite_le!)),
+      ),
+      false,
     );
   }
 
-  /*
-    Deux signaux distincts, sur la sortie d'erreur pour ne pas polluer le
-    rapport :
-
-    - `evenements` compte les changements d'état annoncés dans la presse. Le
-      workflow s'en sert pour n'appeler un modèle que les jours où il y a
-      vraiment quelque chose à vérifier. Sans ce compteur, la vérification
-      tournerait deux fois par jour pour conclure « rien à faire », et serait
-      facturée pour ça.
-    - `a_agir` couvre tout ce qui demande une lecture, événements compris.
-  */
-  console.error(`evenements=${evenements.length}`);
-  console.error(`a_agir=${aAgir}`);
-
-  // Code de sortie non nul quand quelque chose demande une action : le
-  // workflow s'en sert pour ouvrir un ticket plutôt que passer inaperçu.
-  process.exitCode = aAgir > 0 ? 1 : 0;
+  const enPanne = retard.length > 0 || sansDonnee >= JOURS_SANS_DONNEE;
+  const urgents = nouveaux.filter((g) => g === 'statut' || g === 'candidature').length;
+  const compteurs = `a_agir=${attente.length}\nretard=${enPanne ? 1 : 0}\nurgents=${urgents}\n`;
+  console.error(compteurs);
+  if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, compteurs);
 }
 
 await principal();

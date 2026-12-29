@@ -270,74 +270,42 @@ Les positions évoluent. Reprendre chaque source, mettre `derniere_verification`
 ## Veille automatique
 
 ```bash
-npm run veille                 # rapport complet, avec appels réseau
-npm run veille -- --hors-ligne # seulement les contrôles sur les données
-npm run veille -- --ecrire     # enregistre les empreintes observées
+npm run veille                 # rapport, avec appels réseau (moins d'une minute)
+npm run veille -- --ecrire     # enregistre aussi la file d'attente
+npm run veille:file            # ce qui attend une décision
+npm run veille:file -- <clé> applique|ecarte|consigne "pourquoi"
 ```
 
-Un workflow (`.github/workflows/veille.yml`) l'exécute **deux fois par jour**,
-à 6 h et 18 h UTC, et ouvre ou complète un ticket GitHub dès que quelque chose
-demande une lecture.
+Un workflow (`.github/workflows/veille.yml`) l'exécute **trois fois par jour**,
+à 6 h, 12 h et 18 h UTC. Il ne publie rien et ne touche pas à `data/` : il
+remplit `veille/file-attente.json`, dont chaque élément reste ouvert jusqu'à une
+décision écrite.
 
-La cadence hebdomadaire ne suffisait pas. Le 11 octobre 2026, le résultat de la
-primaire du pôle socialiste a été proclamé un dimanche à 18 h 23 : le site aurait
-affiché cinq candidatures déclarées, alors qu'une seule restait en course,
-jusqu'au lundi matin suivant.
-
-### Ce qu'elle automatise
-
-| Contrôle | Pourquoi il ne peut pas être fait à l'œil |
+| Contrôle | Ce qui entre dans la file |
 |---|---|
-| **Changements d'état annoncés dans la presse** | Les fils de franceinfo et de Public Sénat sont lus et filtrés sur les patronymes des candidatures recensées. Un titre qui annonce une investiture, un retrait, un résultat ou la parution d'un programme est signalé à part : ce sont ceux qui rendent le site faux **sans que rien n'y change**. C'est exactement ce que la veille des sources ne voyait pas. |
-| **Pages de programme apparues** | Les sites officiels de 26 partis et des candidats sont parcourus. C'est l'événement que le site attend : le jour où un programme paraît, les propositions doivent cesser de passer par une rédaction. |
-| **Pages vivantes modifiées** | Une page de programme n'a pas de date de publication. Elle est réécrite sous une citation qui, elle, ne bouge pas. Une empreinte du texte est comparée à celle de la semaine précédente. |
-| **Liens morts** | Une source qui ne répond plus n'est plus vérifiable par le lecteur, et le site cesse de tenir sa promesse sans rien afficher. |
-| **Propositions périmées** | Au-delà de 45 jours sans revérification. |
-| **Lacunes** | Candidatures engagées sans proposition, thèmes sans position, programmes connus mais non cités. |
+| **Une vingtaine de fils de presse** | Changements de statut, candidatures inconnues, programmes et mesures annoncés, regroupés par candidat. |
+| **Panoramas de rédaction** | Les noms de candidats que le site ne connaît pas. |
+| **Sites officiels** | Les pages de programme qui apparaissent. |
+| **Pages et documents cités** | Les passages nouveaux ou retirés, avec un extrait, et les fichiers remplacés. |
+| **Sources** | Les liens morts, y compris les pages d'erreur qui répondent « 200 ». |
 
-### Ce qu'elle n'automatise pas, et pourquoi
-
-**Elle ne publie rien et ne touche pas à `/data`.** Écrire une proposition
-suppose d'avoir lu l'article, vérifié sa date, vérifié que la mesure y figure
-bien et dans ces termes. Un robot qui déduirait une proposition d'une page de
-programme produirait exactement ce que ce dépôt interdit : une affirmation que
-personne n'a vérifiée. La règle « ne jamais inventer une proposition » n'a de
-valeur que si rien ne l'écrit à notre place.
-
-La veille fait donc tout le travail jusqu'à la décision, et s'arrête là. Elle
-transforme une surveillance impossible à tenir à la main - 32 pages de
-programme, une soixantaine de sources, des pages sans date - en une liste de
-lectures à faire.
-
-### Mémoire
+Deux tickets GitHub en rendent compte : l'état de la file, réécrit à chaque
+passage, et un ticket de **retard**, ouvert quand un élément attend depuis trois
+jours ou qu'aucune donnée n'a changé depuis sept. Les règles de tri sont dans
+`lib/veille.ts` et testées.
 
 `veille/empreintes.json` et `veille/articles-vus.json` sont la mémoire de la
-veille : sans elles, la même page serait signalée comme modifiée et le même
-article comme nouveau à chaque exécution. Les articles sont oubliés au bout de
-120 jours - la mémoire sert à ne pas signaler deux fois, pas à archiver la
-campagne. Ces fichiers vivent **hors de
-`data/`**, parce que le journal des données se construit sur l'historique Git de
-ce dossier et qu'un commit de veille y ajouterait une entrée trompeuse. Pour la
-même raison, le déploiement ignore les commits marqués `[veille]`.
+veille. Ces fichiers vivent hors de `data/`, et le déploiement ignore les
+commits marqués `[veille]`.
 
 ---
 
 ## Mise à jour autonome
 
-La veille signale ; elle n'écrit pas. La correction est faite par une **tâche
-planifiée de l'application Claude**, deux fois par jour, qui **applique les
-corrections établies** : vérifier une annonce auprès de deux rédactions, puis
-mettre à jour un statut de candidature, un processus de désignation ou une
-proposition.
-
-Elle tourne **sur l'abonnement, sans clé API ni facturation à l'usage**. En
-contrepartie elle ne s'exécute que si l'application est ouverte ; si elle était
-fermée à l'heure prévue, la tâche part au lancement suivant.
-
-Cette asymétrie est voulue : le **signal** doit être fiable même machine éteinte,
-et c'est le rôle du workflow GitHub, qui ne coûte rien. La **correction**, elle,
-demande de lire des articles et de juger - elle peut attendre que l'application
-soit ouverte.
+La veille signale, elle n'écrit pas. Une **tâche planifiée de l'application
+Claude** traite la file chaque matin : elle lit les articles, vérifie, met à
+jour les données et tranche chaque élément. Elle ne tourne que si l'application
+est ouverte. Un **relais dans le cloud** prend la suite machine éteinte.
 
 Les règles qu'il suit sont dans [`PROTOCOLE_AUTONOME.md`](PROTOCOLE_AUTONOME.md)
 et n'ont rien d'implicite : ce qu'il peut modifier seul, ce qu'il ne doit jamais

@@ -15,22 +15,33 @@ jamais l'inverse.
 
 À chaque exécution, dans cet ordre :
 
-0. `git pull --rebase origin main`. La veille de GitHub tourne de son côté et
-   pousse sa mémoire : partir d'une copie en retard ferait échouer le `git push`
-   de la fin.
-1. `npm ci` puis `npm run veille -- --ecrire` - le rapport dit ce qui a bougé.
-   **S'arrêter ici si `a_agir` vaut zéro**, et non si `evenements` vaut zéro :
-   voir §7, la différence a déjà coûté six candidatures.
-2. Traiter le rapport **section par section**, et pas seulement les changements
-   d'état : une candidature annoncée par un nom inconnu, un nom relevé dans un
-   panorama, une page de programme apparue sont autant de signaux distincts.
-   Appliquer à chacun le test de véracité du §3.
-3. Appliquer les modifications que le §2 autorise, et elles seules.
-4. `npm run valider` puis `npm test`. **Si un seul test échoue, ne rien
-   pousser** : committer le travail sur une branche, ouvrir un ticket, s'arrêter.
-5. `python3 scripts/generer-journal.py`, committer, pousser sur `main`.
-6. Rendre compte dans le ticket de veille : ce qui a été changé, ce qui a été
-   écarté, et pourquoi.
+0. `git fetch --unshallow || true` puis `git pull --rebase origin main`. La
+   veille de GitHub pousse sa mémoire trois fois par jour, et un clone
+   superficiel fausse le journal.
+1. **Vérifier que l'écriture est possible** : `git push --dry-run origin HEAD:main`.
+   Si elle est refusée, le dire en première ligne du compte rendu, avec le
+   message d'erreur, et s'arrêter : lire vingt articles sans pouvoir rien
+   enregistrer ne sert à rien.
+2. `npm ci` puis `npm run veille -- --ecrire`.
+3. `npm run veille:file` : la **file d'attente**. La traiter dans l'ordre
+   affiché : statuts, candidatures, programmes, mesures, sources cassées.
+   Appliquer à chacun le test de véracité du §3, et les seules modifications
+   que le §2 autorise.
+4. **Trancher chaque élément lu**, sans exception :
+   `npm run veille:file -- <clé> applique|ecarte|consigne "ce qui a été fait et pourquoi"`.
+   Un élément non tranché revient le lendemain, et ouvre un ticket de retard
+   au bout de trois jours. Ce qui n'a pas pu être lu reste ouvert.
+5. Relire les positions listées sous « Positions à relire ». Si la source la
+   plus récente dit la même chose, mettre à jour `derniere_verification` ; si le
+   candidat a changé d'avis, voir §2.
+6. Le lundi, chercher sur le web les annonces récentes des **cinq candidats
+   déclarés qui ont le moins de positions** : les fils d'actualité parlent peu
+   d'eux, et le même effort leur est dû.
+7. `npm run valider` puis `npm test`. **Si un seul test échoue, ne rien
+   pousser** : committer sur une branche, ouvrir un ticket, s'arrêter.
+8. Écrire l'entrée du jour en tête de `data/journal.json` si des données ont
+   changé, committer avec le préfixe `[auto]`, pousser sur `main`.
+9. Rendre compte (§6).
 
 ---
 
@@ -40,7 +51,7 @@ jamais l'inverse.
 |---|---|
 | **Statut d'une candidature** (`statut`, `statut_date`, `statut_sources`) | Test de véracité réussi, §3 |
 | **Processus de désignation** d'un parti | Test de véracité réussi |
-| **Ajout** d'une proposition | Article lu en entier, §3 et §4 |
+| **Ajout** d'une proposition, thème absent ou mesure nouvelle | Article lu en entier, §3 et §4 |
 | **Ajout d'une source** à une proposition existante | Article lu, et il porte bien la mesure décrite |
 | **Ajout d'un document** à `documents.json` | Fichier ouvert, daté, et postérieur au 1ᵉʳ janvier 2026 |
 | **Précision factuelle** sur une fiche | Source lue |
@@ -58,9 +69,10 @@ jamais l'inverse.
   humain n'a plus qu'à valider ;
 - **supprimer** une proposition, une candidature, un parti ou une source. Un
   retrait de données se demande, il ne se décide pas la nuit ;
-- modifier un **résumé** ou un **détail** existant autrement qu'en y **ajoutant**
-  ce qu'une nouvelle source atteste. Réécrire, c'est substituer son jugement à
-  celui qui a lu l'article ;
+- réécrire un **résumé** ou un **détail** hors du cas suivant : le candidat a
+  annoncé, dans une source plus récente et lue en entier, une mesure qui
+  **remplace ou précise** la sienne. Le nouveau résumé décrit alors cette
+  mesure, la source est ajoutée en tête, et l'ancienne source reste ;
 - toucher à `lib/`, `app/`, `components/`, aux tests, aux schémas, aux workflows.
   Ce protocole porte sur les **données**, pas sur le code ;
 - changer la **couleur**, la **famille politique** ou la **nuance** d'un parti :
@@ -201,74 +213,31 @@ façon de vérifier que le protocole a été suivi.
 
 ---
 
-## 7. Qui exécute ce protocole, et ce que ça coûte
+## 7. Qui exécute ce protocole
 
-Trois dispositifs, aux rôles différents, et aucun ne suffit seul.
+**La veille**, dans `.github/workflows/veille.yml`, tourne chez GitHub à 6 h,
+12 h et 18 h UTC, même machine éteinte, sans modèle et sans coût. Elle lit une
+vingtaine de fils de presse, les sources citées, les documents et les sites
+officiels, et remplit `veille/file-attente.json`. Elle n'écrit jamais dans
+`data/`. Elle tient deux tickets : l'état de la file, et un ticket de
+**retard** qui s'ouvre quand un élément attend depuis trois jours ou qu'aucune
+donnée n'a changé depuis sept.
 
-**La veille**, dans `.github/workflows/veille.yml`, tourne chez GitHub deux fois
-par jour, à 6 h et 18 h UTC. C'est un script Node : il n'appelle aucun modèle,
-il ne coûte rien, et il tourne même machine éteinte. Il **signale** - il n'écrit
-jamais dans `data/`.
+**La tâche locale** `presidentielle-veille`, dans l'application Claude, applique
+ce protocole chaque matin. Elle ne tourne que si l'application est ouverte ;
+sinon elle part au lancement suivant.
 
-**Ce protocole**, exécuté par une tâche planifiée de l'application Claude
-(`presidentielle-veille`, **une fois par jour à 8 h 40 en heure locale**). Elle
-tourne sur l'abonnement : **aucune facturation à l'usage, aucune clé API**. En
-contrepartie elle ne s'exécute **que si l'application est ouverte** ; si elle
-était fermée à l'heure prévue, la tâche part au lancement suivant.
+**Le relais**, une routine cloud (`trig_01Y64gmf4Rf2ePqjxLdCsB8q`, 8 h 40 UTC),
+fait le même travail machine éteinte. Si la file est déjà vide, il s'arrête. Il
+lui faut l'accès en écriture au dépôt, donné en installant l'application GitHub
+de Claude : jusqu'au 29 décembre 2026, son `git push` était refusé (403) et
+deux mois de travail quotidien ont été perdus. Certains médias lui sont fermés
+(lemonde.fr, 20minutes.fr) : passer par une autre rédaction, ne jamais écrire
+qu'un lien est mort parce que cet environnement n'y accède pas.
 
-Le passage du matin traite donc tout ce que la journée précédente a produit,
-annonces de fin de soirée comprises - c'est ce que la veille de 18 h UTC a déjà
-relevé de son côté.
-
-**Le relais**, une routine cloud (`trig_01Y64gmf4Rf2ePqjxLdCsB8q`, 8 h 40 UTC,
-soit une heure après la tâche locale), existe pour le cas où l'application
-serait restée fermée. Elle tourne chez Anthropic, machine éteinte, clone le
-dépôt, lit ce protocole et l'applique. Si la tâche locale a déjà fait le
-travail, le relais ne trouve rien à faire et s'arrête tout de suite.
-
-**Deux réglages restent à ouvrir pour que le relais serve.** Son premier essai,
-le 26 octobre 2026, l'a montré sans ambiguïté :
-
-1. **L'accès réseau sortant de l'environnement cloud est fermé.** Les sites de
-   presse sont injoignables - `curl` renvoie un 403 sur le tunnel, `WebFetch`
-   échoue en résolution DNS - et seuls `api.anthropic.com`, `registry.npmjs.org`
-   et quelques dépôts de paquets passent. Conséquence : la veille a signalé
-   `a_agir=76`, dont **55 faux liens morts et 21 faux documents injoignables**.
-   À ouvrir dans les réglages de l'environnement (menu de l'environnement cloud
-   dans la barre de titre de la session, puis *Edit*, puis *Network access*),
-   au minimum pour les médias du §3 et les sites officiels des candidats.
-2. **L'écriture sur les tickets GitHub est refusée** : `403 Resource not
-   accessible by integration`. La lecture fonctionne. À corriger dans les
-   droits de l'application GitHub installée sur le dépôt (*Issues: write*).
-
-Tant que le premier point n'est pas levé, le relais ne peut rien vérifier. Il
-ne fait pour autant aucun dégât, et son premier essai l'a prouvé : constatant
-que les 76 signalements tombaient tous en échec de connexion, il a refusé de
-les inscrire dans `DONNEES_A_VERIFIER.md` - « y inscrire ces 76 adresses aurait
-fait passer une limite de cette session pour une vraie information » - et n'a
-touché ni à `data/` ni au reste. C'est exactement la cinquième condition d'arrêt
-du §5.
-
-Cette asymétrie est voulue. Le signal doit être fiable même machine éteinte, et
-c'est le rôle de la veille sur GitHub. La correction, elle, demande de lire des
-articles et de juger : elle peut attendre que l'application soit ouverte.
-
-`scripts/veille.ts` écrit deux compteurs sur sa sortie d'erreur, et **c'est
-`a_agir` qui décide, jamais `evenements`**. `evenements` ne compte que les
-changements d'état annoncés dans la presse sous un nom déjà présent dans les
-données ; `a_agir` y ajoute les candidatures annoncées par un nom inconnu, les
-noms relevés dans un panorama de rédaction et absents des données, les pages de
-programme apparues, les documents injoignables ou réécrits et les liens morts.
-C'est aussi `a_agir` qui fixe le code de sortie du script et déclenche
-l'ouverture du ticket.
-
-La distinction n'est pas théorique : le 26 octobre 2026, une exécution a
-affiché `evenements=0` quand `a_agir=7` incluait **six candidatures absentes du
-site**, dont celle de Natacha Polony, déclarée douze jours plus tôt et repérée
-par un lecteur. S'arrêter sur `evenements` les aurait toutes manquées.
-
-Si `a_agir` vaut zéro, le cycle s'arrête après l'étape 1 : inutile de lire quoi
-que ce soit.
+`veille.ts` écrit trois compteurs sur sa sortie d'erreur : `a_agir` (éléments
+ouverts), `retard` (0 ou 1), `urgents` (statuts et candidatures du jour). **Si
+`a_agir` vaut zéro**, passer directement à l'étape 5.
 
 ## 8. Arrêter l'automatisation
 

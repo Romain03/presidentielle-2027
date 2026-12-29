@@ -1,21 +1,12 @@
 name: Veille des sources
 
-# La veille tourne seule ; elle ne publie rien. Elle ouvre un ticket quand
-# quelque chose demande une lecture humaine : une investiture, un retrait, un
-# résultat de scrutin, un programme paru, une page citée réécrite, un lien mort.
-# Écrire une proposition ou changer un statut suppose d'avoir lu l'article, et
-# c'est précisément ce qui ne doit pas être automatisé.
+# La veille tourne seule et ne publie rien. Elle range dans
+# veille/file-attente.json ce qui demande une lecture, et tient à jour un ticket
+# unique. Un second ticket s'ouvre quand la file prend du retard.
 on:
   schedule:
-    # Deux fois par jour, 6 h et 18 h UTC.
-    #
-    # L'hebdomadaire ne suffisait pas : le 11 octobre 2026, le résultat de la
-    # primaire du pôle socialiste a été proclamé un dimanche à 18 h 23 heure de
-    # Paris, et le site serait resté faux jusqu'au lundi matin suivant - cinq
-    # candidatures affichées comme déclarées alors qu'une seule restait en
-    # course. Une campagne produit des annonces tous les jours, souvent en fin
-    # de journée : le passage de 18 h UTC les voit le soir même.
-    - cron: '0 6,18 * * *'
+    # 6 h, 12 h et 18 h UTC : les annonces tombent souvent en fin de journée.
+    - cron: '0 6,12,18 * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,6 +20,7 @@ concurrency:
 jobs:
   surveiller:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -39,43 +31,59 @@ jobs:
 
       - run: npm ci
 
-      # Le script sort en code 1 quand quelque chose demande une action : on
-      # récupère ce code sans faire échouer le job, qui a encore du travail.
+      # Écrit aussi a_agir, retard et urgents dans GITHUB_OUTPUT.
       - id: veille
         run: |
-          set +e
-          npm run veille --silent -- --ecrire > rapport.md 2> empreintes.log
-          echo "action=$?" >> "$GITHUB_OUTPUT"
-          set -e
-          cat empreintes.log || true
+          npm run veille --silent -- --ecrire > rapport.md
           cat rapport.md
 
-      # Les empreintes sont la mémoire de la veille : sans elles, la même page
-      # serait signalée comme « modifiée » à chaque exécution. Elles vivent hors
-      # de /data pour ne pas polluer le journal des données, qui se construit
-      # sur l'historique Git de ce dossier.
-      - name: Mémoriser les empreintes
+      - name: Enregistrer la file d'attente
         run: |
-          if [ -n "$(git status --porcelain veille/)" ]; then
-            git config user.name  'github-actions[bot]'
-            git config user.email 'github-actions[bot]@users.noreply.github.com'
-            git add veille/
-            git commit -m '[veille] empreintes des pages surveillées'
-            git push
-          else
-            echo 'Aucune empreinte modifiée.'
+          if [ -z "$(git status --porcelain veille/)" ]; then
+            echo 'Rien de nouveau.'
+            exit 0
           fi
+          git config user.name  'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add veille/
+          git commit -m '[veille] file d’attente'
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push
 
-      - name: Ouvrir ou compléter le ticket de veille
-        if: steps.veille.outputs.action != '0'
+      # Le ticket est réécrit, pas commenté : il montre toujours l'état présent.
+      # Un commentaire ne part que pour un statut ou une candidature.
+      - name: Mettre à jour le ticket de veille
         env:
           GH_TOKEN: ${{ github.token }}
+          URGENTS: ${{ steps.veille.outputs.urgents }}
         run: |
           titre='Veille des sources : éléments à vérifier'
-          numero=$(gh issue list --state open --search "$titre in:title" \
-                     --json number --jq '.[0].number // empty')
+          numero=$(gh issue list --state open --search "$titre in:title" --json number --jq '.[0].number // empty')
           if [ -n "$numero" ]; then
-            gh issue comment "$numero" --body-file rapport.md
+            gh issue edit "$numero" --body-file rapport.md
           else
-            gh issue create --title "$titre" --body-file rapport.md
+            numero=$(gh issue create --title "$titre" --body-file rapport.md | grep -oE '[0-9]+$')
+          fi
+          if [ "${URGENTS:-0}" -gt 0 ]; then
+            gh issue comment "$numero" --body "$URGENTS annonce(s) de statut ou de candidature à vérifier : voir le haut du ticket."
+          fi
+
+      - name: Signaler ou lever le retard
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETARD: ${{ steps.veille.outputs.retard }}
+        run: |
+          titre='Retard : la mise à jour du site n’avance plus'
+          numero=$(gh issue list --state open --search "$titre in:title" --json number --jq '.[0].number // empty')
+          if [ "$RETARD" = '1' ] && [ -z "$numero" ]; then
+            {
+              echo 'Des éléments attendent depuis trois jours ou plus, ou aucune donnée n’a changé depuis une semaine.'
+              echo
+              sed -n '3p' rapport.md
+              echo
+              echo 'À vérifier : la tâche « presidentielle-veille » dans l’application Claude, puis le relais sur https://claude.ai/code/routines. Ce ticket se ferme seul une fois le retard rattrapé.'
+            } > retard.md
+            gh issue create --title "$titre" --body-file retard.md --assignee "$GITHUB_REPOSITORY_OWNER"
+          elif [ "$RETARD" = '0' ] && [ -n "$numero" ]; then
+            gh issue close "$numero" --comment 'Retard rattrapé.'
           fi
