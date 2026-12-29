@@ -189,8 +189,8 @@
     "id": "le-pen-retraites",
     "candidat_id": "marine-le-pen",
     "theme_id": "retraites",
-    "resume": "Âge légal de départ à 62 ans avec 42 annuités de cotisation, et départ possible dès 60 ans pour les personnes ayant commencé à travailler avant 20 ans et totalisant 40 annuités.",
-    "detail": "La candidate propose un âge légal de 62 ans pour la majorité des actifs. Les personnes ayant commencé à travailler avant 20 ans pourraient partir dès 60 ans, à condition de totaliser 40 annuités. Son parti défend ainsi une distinction fondée sur l'âge d'entrée dans la vie active, plutôt qu'un retour général à 60 ans.",
+    "resume": "Départ entre 60 et 62 ans selon l'âge d'entrée dans la vie active, avec 40 à 42 annuités, et création d'un étage obligatoire de retraite par capitalisation.",
+    "detail": "La réforme présentée le 17 novembre 2026 ferait partir à 60 ans, après 40 annuités, les personnes ayant commencé avant 20 ans, et à 62 ans celles ayant débuté à 21 ans et demi. Les trimestres seraient plus difficiles à valider, les critères de pénibilité et la majoration de 10 % des pères de trois enfants seraient supprimés. Un étage obligatoire de capitalisation compléterait la répartition.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [
@@ -219,26 +219,26 @@
         "valeur_comparable": 40
       }
     ],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.publicsenat.fr/actualites/politique/reculer-ou-avancer-lage-legal-avec-ou-sans-capitalisation-ce-que-proposent-les-principaux-candidats-a-lelection-presidentielle-sur-les-retraites",
-        "titre": "Reculer ou avancer l’âge légal, avec ou sans capitalisation : ce que proposent les principaux candidats à l’élection présidentielle sur les retraites",
+        "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/la-reforme-des-retraites-de-marine-le-pen-decryptee-un-depart-a-60-ans-mais-a-quelles-conditions-et-a-quel-prix_8266760.html",
+        "titre": "La réforme des retraites de Marine Le Pen décryptée : un départ à 60 ans mais à quelles conditions et à quel prix ?",
         "type": "article-de-presse",
-        "date": "2026-09-30"
+        "date": "2026-11-18"
       },
       {
-        "url": "https://lcp.fr/actualites/presidentielle-2027-qui-propose-quoi-sur-les-retraites-437864",
-        "titre": "Présidentielle 2027 : qui propose quoi sur les retraites ?",
+        "url": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/comment-marine-le-pen-veut-elle-financer-son-plan-pour-les-retraites_8287178.html",
+        "titre": "Comment Marine Le Pen veut-elle financer son plan pour les retraites ?",
         "type": "article-de-presse",
-        "date": "2026-06-19"
+        "date": "2026-11-17"
       },
       {
-        "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
-        "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ?",
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+        "titre": "Présidentielle 2027 : que contient la réforme des retraites présentée par Marine Le Pen ?",
         "type": "article-de-presse",
-        "date": "2026-09-30"
+        "date": "2026-11-17"
       }
     ]
   },
@@ -1324,14 +1324,20 @@
     "id": "glucksmann-ecologie",
     "candidat_id": "raphael-glucksmann",
     "theme_id": "ecologie",
-    "resume": "Une « République écologique » dont la clé de voûte serait la sortie des énergies fossiles : renouvelables, électrification des usages, leasing social pour les voitures électriques, rénovation thermique, agroécologie et politique du train.",
-    "detail": "Le candidat défend l'instauration d'une « République écologique ». « Je serai le président de la transformation écologique. La clé de voûte sera la sortie des énergies fossiles », a-t-il développé le 26 août 2026, en listant ses principales mesures : « développement rapide des énergies renouvelables, électrification des usages, leasing social sur les voitures électriques, rénovation thermique des bâtiments, agroécologie, politique du train ». Sa stratégie énergétique associe les renouvelables au maintien du nucléaire, auquel il accorde une place « fondamentale ».",
-    "citation": "Je serai le président de la transformation écologique.",
-    "nature": "declaration_publique",
+    "resume": "Investir 200 milliards d'euros publics en cinq ans pour sortir des énergies fossiles, avec un million de voitures électriques et de pompes à chaleur.",
+    "detail": "Le livret présenté le 9 novembre 2026 prévoit un chèque énergie de 200 à 500 euros, une location de voiture électrique à 100 euros par mois et au moins un doublement des capacités renouvelables d'ici 2035. Les réacteurs existants seraient prolongés. Une contribution exceptionnelle sur les plus hauts patrimoines rapporterait 50 milliards d'euros.",
+    "citation": "200 milliards d'euros d'argent public",
+    "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_100_jours_revolution_ecologique_accessible.pdf",
+        "titre": "Révolution écologique : les premiers 100 jours",
+        "type": "programme-officiel",
+        "date": "2026-11-09"
+      },
       {
         "url": "https://www.franceinfo.fr/elections/presidentielle/on-ne-decouvre-rien-les-candidats-a-la-presidentielle-ont-ils-adapte-leur-programme-apres-les-canicules-d-un-ete-apocalyptique_8174960.html",
         "titre": "« On ne découvre rien » : les candidats à la présidentielle ont-ils adapté leur programme après les canicules d'un été « apocalyptique » ?",
@@ -2239,21 +2245,21 @@
     "id": "batho-ecologie",
     "candidat_id": "delphine-batho",
     "theme_id": "ecologie",
-    "resume": "Un « programme décroissant sur les questions environnementales et ferme sur les questions régaliennes », pour « reconstruire une écologie capable de gouverner ».",
-    "detail": "En annonçant sa candidature, la candidate dit vouloir défendre « un programme décroissant sur les questions environnementales et ferme sur les questions régaliennes », et « reconstruire une écologie capable de gouverner ». Elle justifie une candidature autonome par son désaccord avec le ralliement des Écologistes à une primaire élargie de la gauche, démarche qu'elle juge centrée sur « l'échafaudage » plutôt que sur le contenu.\n\nL'article ne rapporte ni chiffrage, ni mesure sur l'énergie ou le nucléaire : ce qui circule à ce sujet relève de la primaire écologiste de 2021 et n'est pas repris ici.",
-    "citation": "un programme décroissant sur les questions environnementales et ferme sur les questions régaliennes",
-    "nature": "declaration_publique",
-    "programme_anterieur": null,
+    "resume": "Investir dans la sortie des énergies fossiles et la sobriété : rénover les logements, dépendre moins de la voiture, développer la géothermie.",
+    "detail": "La candidate propose de réduire la consommation d'énergie, de développer l'autoconsommation collective et l'économie circulaire, et de créer une « sécurité sociale climatique » face aux dégâts des catastrophes. Le budget de la transition serait fixé sur plusieurs années.",
+    "citation": "Pour réduire les factures et vaincre la spirale de l’explosion de la dette, il faut investir dans la sortie des énergies fossiles et la sobriété",
+    "nature": "programme_officiel",
     "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.franceinfo.fr/politique/eelv/l-ex-ministre-delphine-batho-candidate-a-la-presidentielle-pour-reconstruire-une-ecologie-capable-de-gouverner_7639496.html",
-        "titre": "L'ex-ministre Delphine Batho candidate à la présidentielle « pour reconstruire une écologie capable de gouverner »",
-        "type": "article-de-presse",
-        "date": "2025-11-25"
+        "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+        "titre": "Sécurité climatique : transition énergétique et paix | Delphine Batho",
+        "type": "programme-officiel",
+        "date": "2026-10-08"
       }
-    ],
-    "derniere_verification": "2026-10-10"
+    ]
   },
   {
     "id": "cazeneuve-sante",
@@ -2487,10 +2493,10 @@
     "id": "polony-institutions",
     "candidat_id": "natacha-polony",
     "theme_id": "institutions",
-    "resume": "Ouvrir un « chantier majeur » contre la corruption et les conflits d'intérêts : encadrer strictement les passages entre fonctions publiques stratégiques et intérêts privés, et protéger les lanceurs d'alerte.",
-    "detail": "La candidate définit la corruption plus largement que le délit : « la corruption, ce n'est pas seulement une enveloppe de billets. C'est aussi un responsable public qui prépare son avenir chez ceux qu'il est chargé de contrôler. » Elle désigne « ces portes tournantes entre cabinets ministériels, haute administration, banques et multinationales », et des « intérêts privés qui disposent d'un accès à la décision publique que le citoyen ordinaire n'aura jamais ». Trois engagements en découlent, formulés sur son site de campagne : lutter contre les conflits d'intérêts, protéger les lanceurs d'alerte, et encadrer strictement les passages entre fonctions publiques stratégiques et intérêts privés - « la règle doit être la même pour les puissants et pour les autres ». S'y ajoute un engagement sur le référendum : elle veut « une France où le peuple est consulté et où le résultat d'un référendum est respecté ». Son diagnostic est chiffré sur la même page : 17 millions de Français estimant que voter ne sert plus à rien, et 53 % ne se reconnaissant pas dans l'offre politique existante. Aucun véhicule législatif, aucune autorité de contrôle et aucun calendrier ne sont précisés.",
-    "citation": "Quand servir l'État devient une étape dans un plan de carrière privé, la République se corrompt.",
-    "nature": "declaration_publique",
+    "resume": "Créer un référendum d'initiative citoyenne : 500 000 signatures pour proposer ou abroger une loi, un million pour modifier la Constitution.",
+    "detail": "Le référendum serait inspiré du modèle suisse. Les lois budgétaires en seraient exclues. La candidate veut aussi encadrer strictement les passages entre fonctions publiques stratégiques et intérêts privés, et mieux protéger les lanceurs d'alerte.",
+    "citation": "Inspiré du modèle suisse, le référendum d’initiative citoyenne leur permettra de proposer une modification de la Constitution avec un million de signatures en dix-huit mois",
+    "nature": "programme_officiel",
     "indicateurs": [
       {
         "libelle": "Français estimant que voter ne sert plus à rien",
@@ -2505,9 +2511,15 @@
         "valeur_comparable": 53
       }
     ],
-    "derniere_verification": "2026-10-26",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      },
       {
         "url": "https://www.npolony.fr/vision",
         "titre": "Ma vision pour la France - Natacha Polony 2027",
@@ -2526,10 +2538,10 @@
     "id": "polony-fiscalite",
     "candidat_id": "natacha-polony",
     "theme_id": "fiscalite",
-    "resume": "Décréter un « état d'urgence de la production » : orienter la commande publique vers ceux qui produisent en France, et réserver l'argent public à ceux qui y investissent, forment et produisent.",
-    "detail": "La production est le pivot de sa candidature, posée comme la condition de tout le reste : « Nous voulons financer notre école et notre hôpital ? Il faut produire. Nous voulons préserver notre modèle social ? Il faut produire. » Elle fixe un horizon de dix ans pour que la France ait « retrouvé sa puissance industrielle » - produire son énergie, ses médicaments essentiels, « les machines et les technologies dont dépend notre souveraineté », et une alimentation de qualité. Le levier annoncé est l'État : il « doit redevenir stratège », planifier les investissements essentiels, protéger les infrastructures et les filières vitales, et surtout réorienter la dépense - « l'argent public doit servir ceux qui investissent, forment et produisent en France ». Au lendemain de sa déclaration, elle a précisé le mécanisme auprès de France 24 : « il faut que la puissance publique règle la question des normes, qu'elle utilise la commande publique vers ces gens qui se battent pour produire et inventer sur le sol français », et qu'il faut « défendre nos filières et faire en sorte de ne pas nous laisser imposer une concurrence déloyale ». Elle parle d'« état d'urgence de la production ». Ni le montant de la commande publique visée, ni les normes concernées, ni la trajectoire budgétaire ne sont chiffrés.",
-    "citation": "L'argent public doit servir ceux qui investissent, forment et produisent en France.",
-    "nature": "declaration_publique",
+    "resume": "Ramener le déficit sous 3 % du PIB d'ici 2032, réduire les niches fiscales de 30 milliards d'euros et taxer davantage les très hauts patrimoines.",
+    "detail": "La réforme des très hauts patrimoines et des héritages de plusieurs millions d'euros rapporterait 5 milliards d'euros, sans toucher aux actifs productifs. Une partie des cotisations sociales basculerait vers une CSG élargie aux revenus du capital, et une contribution porterait sur les gains de l'intelligence artificielle. Le chiffrage complet est annoncé pour janvier 2027.",
+    "citation": "ramener le déficit public sous les 3 % du PIB d’ici 2032",
+    "nature": "programme_officiel",
     "indicateurs": [
       {
         "libelle": "Horizon annoncé pour le retour de la puissance industrielle",
@@ -2538,26 +2550,14 @@
         "valeur_comparable": 10
       }
     ],
-    "derniere_verification": "2026-10-26",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.npolony.fr/vision",
-        "titre": "Ma vision pour la France - Natacha Polony 2027",
-        "type": "site-de-campagne",
-        "date": "2026-10-26"
-      },
-      {
-        "url": "https://www.france24.com/fr/info-en-continu/20261015-pr%C3%A9sidentielle-polony-dit-son-%C3%A9motion-de-porter-la-voix-de-ceux-qui-ne-sont-pas-r%C3%A9sign%C3%A9s",
-        "titre": "Présidentielle : Polony dit son « émotion » de porter la voix de ceux qui « ne sont pas résignés »",
-        "type": "article-de-presse",
-        "date": "2026-10-15"
-      },
-      {
-        "url": "https://www.franceinfo.fr/elections/presidentielle/l-essayiste-natacha-polony-annonce-sa-candidature-a-l-election-presidentielle_8236714.html",
-        "titre": "L'essayiste Natacha Polony annonce sa candidature à l'élection présidentielle",
-        "type": "article-de-presse",
-        "date": "2026-10-14"
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -2565,19 +2565,19 @@
     "id": "polony-education",
     "candidat_id": "natacha-polony",
     "theme_id": "education",
-    "resume": "Faire de l'école « le lieu où l'enfant s'émancipe de ce qui le détermine à la naissance » : transmission des connaissances, de la langue, de l'histoire et de la capacité à raisonner.",
-    "detail": "Ancienne enseignante, la candidate place l'école parmi les trois reconstructions qu'elle annonce, à côté de l'industrie et de la République. Son constat est que « notre école ne tient plus sa promesse d'émancipation ». L'objectif qu'elle énonce est double : transmettre « des connaissances, une langue, une histoire, une capacité à raisonner », et rétablir l'égalité des parcours - l'école « doit permettre à l'enfant d'ouvrier comme à l'enfant de médecin d'aller aussi loin que son travail et son talent le permettent. C'est la promesse républicaine. » Elle rattache cette exigence à sa propre trajectoire : « Je suis devenue journaliste parce que je voulais comprendre et transmettre [...] Transmettre, pour moi, a toujours signifié la même chose, donner à chacun les moyens d'être libre. » Dans son hommage à Samuel Paty et Dominique Bernard, publié sur son site le 16 octobre 2026, elle associe l'école à la fermeté face à l'islamisme. Aucun moyen, aucun effectif et aucune réforme de structure ne sont précisés à ce stade.",
-    "citation": "L'école doit redevenir le lieu où l'enfant s'émancipe de ce qui le détermine à la naissance.",
-    "nature": "declaration_publique",
+    "resume": "Recréer les Écoles normales, augmenter les professeurs d'au moins 20 % et créer des certifications nationales anonymes de la sixième à la terminale.",
+    "detail": "Les professeurs suivraient 100 heures de formation par an. Le niveau en lecture, écriture ou calcul serait attesté par des épreuves nationales, passées quand l'élève est prêt. Une loi de programmation sur quinze ans adapterait les places de formation aux métiers dont le pays a besoin.",
+    "citation": "Recréer les Écoles normales",
+    "nature": "programme_officiel",
     "indicateurs": [],
-    "derniere_verification": "2026-10-26",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
       {
-        "url": "https://www.npolony.fr/vision",
-        "titre": "Ma vision pour la France - Natacha Polony 2027",
-        "type": "site-de-campagne",
-        "date": "2026-10-26"
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
       }
     ]
   },
@@ -4630,6 +4630,552 @@
         "titre": "\"Plus Léon Trotski que Léon XIV\": premier meeting de campagne pour Arthaud et LO | La Gazette France",
         "type": "article-de-presse",
         "date": "2026-09-26"
+      }
+    ]
+  },
+  {
+    "id": "polony-immigration",
+    "candidat_id": "natacha-polony",
+    "theme_id": "immigration",
+    "resume": "Durcir le regroupement familial, traiter les demandes d'asile hors du territoire et rétablir le délit de séjour irrégulier.",
+    "detail": "Le regroupement familial demanderait cinq ans de résidence et des revenus équivalents à deux SMIC brut. Les visas et l'aide au développement dépendraient de la coopération des pays d'origine sur les expulsions. La candidate cite la méthode danoise et veut renégocier les accords de Schengen.",
+    "citation": "conditionnement du regroupement familial à cinq années de résidence",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "polony-logement",
+    "candidat_id": "natacha-polony",
+    "theme_id": "logement",
+    "resume": "Plafonner les loyers selon un système national de points, inspiré des Pays-Bas, puis geler les loyers plafonnés pendant cinq ans.",
+    "detail": "Le loyer maximal dépendrait des caractéristiques et de la qualité du logement. Un plan national accélérerait la construction, avec un contrôle très strict des locations de courte durée, la mobilisation de bureaux vides et une taxation importante des multipropriétaires en zone tendue.",
+    "citation": "Encadrer les loyers et geler les loyers plafonnés pendant cinq ans",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "polony-pouvoir-d-achat",
+    "candidat_id": "natacha-polony",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Augmenter de 250 euros net par mois les salaires allant jusqu'à 4 500 euros brut, en remplaçant une partie des cotisations par la CSG.",
+    "detail": "La hausse viendrait d'une bascule de cotisations salariales et patronales vers une CSG appliquée à davantage de revenus. La candidate propose aussi une taxe flottante sur les carburants, qui baisserait quand le prix hors taxe augmente.",
+    "citation": "J’augmenterai de 250 € le salaire net mensuel des Français jusqu’à 4 500 € brut",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "polony-sante",
+    "candidat_id": "natacha-polony",
+    "theme_id": "sante",
+    "resume": "Imposer trois ans de service aux nouveaux médecins des spécialités en tension, pour envoyer 20 000 médecins dans les déserts médicaux.",
+    "detail": "Le service concernerait 10 000 généralistes et 10 000 spécialistes. S'y ajouteraient 4 000 places de médecine par an, une hausse de la rémunération des internes et des généralistes, et un droit à une solution de garde dès six mois avec 200 000 places d'accueil.",
+    "citation": "Un service territorial obligatoire de trois ans pour les nouveaux médecins des spécialités en tension",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "polony-securite",
+    "candidat_id": "natacha-polony",
+    "theme_id": "securite",
+    "resume": "Créer des peines minimales de prison ferme dès la première condamnation pour violence, usage d'une arme ou trafic de drogue.",
+    "detail": "Les peines seraient courtes, immédiates et sans attendre la récidive. La lutte contre la pédocriminalité et l'inceste deviendrait grande cause du quinquennat : crimes et agressions sexuels sur mineurs imprescriptibles et interdiction de travailler avec des enfants après une condamnation.",
+    "citation": "Des peines planchers de prison ferme, courtes, immédiates et incompressibles",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "polony-retraites",
+    "candidat_id": "natacha-polony",
+    "theme_id": "retraites",
+    "resume": "Ne plus indexer sur les prix les pensions de retraite supérieures à 2 500 euros par mois.",
+    "detail": "La mesure figure parmi les premières sources de financement du projet et vise à préserver le pouvoir d'achat des retraités les plus modestes. Aucune position sur l'âge de départ ne figure dans ces 15 mesures ; le programme complet est annoncé pour janvier 2027.",
+    "citation": "Une désindexation des pensions de retraite supérieures à 2 500 euros par mois",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "polony-ecologie",
+    "candidat_id": "natacha-polony",
+    "theme_id": "ecologie",
+    "resume": "Lancer un grand plan pour l'eau : rénover les canalisations et multiplier par dix la réutilisation des eaux usées d'ici 2030.",
+    "detail": "Le plan renforcerait la protection des nappes et des milieux aquatiques. L'État financerait un plan d'urgence pour garantir l'eau potable 24 heures sur 24 dans les outre-mer d'ici 2032.",
+    "citation": "Nous multiplierons par dix la réutilisation des eaux usées traitées d’ici 2030",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.npolony.fr/projet/mesures",
+        "titre": "15 mesures pour changer la France",
+        "type": "programme-officiel",
+        "date": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-institutions",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "institutions",
+    "resume": "Élire les députés avec une part de proportionnelle, tirer le Sénat au sort parmi les élus locaux et limiter chaque fonction à deux mandats.",
+    "detail": "Le président se concentrerait sur un rôle de garant. Les départements et les intercommunalités seraient remplacés par 350 « pays de France ». Les maires des petites communes échapperaient à la limite de mandats, et les atteintes graves à la probité entraîneraient une inéligibilité définitive.",
+    "citation": "L’exercice des mandats électifs sera limité dans le temps, à deux mandats pour une même fonction",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/programme-2027",
+        "titre": "Parti Équinoxe - Programme 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-ecologie",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "ecologie",
+    "resume": "Créer une taxe carbone dont 80 % reviendraient chaque mois aux ménages, et une Chambre citoyenne tirée au sort pour le climat.",
+    "detail": "Le prix du carbone viserait au moins 100 euros la tonne en 2030, et chaque ménage recevrait la même somme quelles que soient ses émissions. La Chambre citoyenne compterait 150 personnes et pourrait s'opposer aux lois contraires à la trajectoire écologique.",
+    "citation": "80% des bénéfices de cette taxe sont redistribués aux ménages",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/programme-2027",
+        "titre": "Parti Équinoxe - Programme 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-retraites",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "retraites",
+    "resume": "Créer un compte individuel de retraite et permettre un départ libre à partir de 63 ans, avec une pension qui dépend de la carrière.",
+    "detail": "À partir de 2029, chaque euro cotisé serait inscrit sur un compte, dans un système qui reste par répartition. L'exposition à des métiers pénibles permettrait de partir jusqu'à trois ans plus tôt. Un fonds de réserve collectif prendrait le relais quand la population active diminuera.",
+    "citation": "Un départ libre à partir de 63 ans, avec une pension qui dépend de la carrière",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/reforme-retraites/",
+        "titre": "Équinoxe - Notre réforme des retraites",
+        "type": "programme-officiel",
+        "date": "2026-12-18"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-fiscalite",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "fiscalite",
+    "resume": "Rétablir un impôt sur la fortune, taxer davantage les grands héritages et ramener le déficit à 3,9 % du PIB dès 2027.",
+    "detail": "Ces mesures viennent d'un « contre-budget d'urgence » limité à 2027. Il prévoit 59 milliards d'euros de recettes, 46 milliards d'économies, dont 25 sur les pensions nettes supérieures à 1 650 euros par mois, et 32 milliards d'investissements ou de mesures pour les ménages.",
+    "citation": "Nous rétablissons un ISF sur le patrimoine non professionnel, selon le barème d’avant 2018",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+        "titre": "Équinoxe - Contre-budget 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-education",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "education",
+    "resume": "Augmenter les professeurs des écoles de 200 euros net par mois et ouvrir plus de formations dans les secteurs vitaux.",
+    "detail": "La hausse concernerait les 366 000 enseignants du premier degré, dans le public et le privé sous contrat, dès 2027. Le programme veut aussi mieux valoriser les voies technologiques et professionnelles.",
+    "citation": "Nous augmentons de 200€ net par mois (environ 250€ brut) les 366 000 enseignants du premier degré",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+        "titre": "Équinoxe - Contre-budget 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
+      },
+      {
+        "url": "https://parti-equinoxe.fr/programme-2027",
+        "titre": "Parti Équinoxe - Programme 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-sante",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "sante",
+    "resume": "Lier l'installation des médecins libéraux aux besoins de chaque territoire et donner plus de place à la prévention.",
+    "detail": "Un bilan de prévention serait entièrement pris en charge et un Défenseur de la santé suivrait les nouvelles lois. Le programme prévoit une taxe sur les produits gras, salés, sucrés, alcoolisés et ultra-transformés, et un Nutri-Score obligatoire.",
+    "citation": "les installations de médecins libéraux sont conditionnées aux besoins prioritaires",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/programme-2027",
+        "titre": "Parti Équinoxe - Programme 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-05"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-logement",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "logement",
+    "resume": "Consacrer un milliard d'euros de plus à la rénovation des logements dès 2027.",
+    "detail": "Le contre-budget répartit la somme entre MaPrimeRénov' (600 millions), le parc social (200 millions) et le contrôle de la qualité des travaux (200 millions). Des prêts de 300 millions d'euros avanceraient ce qui reste à payer aux ménages.",
+    "citation": "un milliard d’euros de budget pour renforcer MaPrimeRénov’",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+        "titre": "Équinoxe - Contre-budget 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
+      }
+    ]
+  },
+  {
+    "id": "mikolajczak-pouvoir-d-achat",
+    "candidat_id": "antoine-mikolajczak",
+    "theme_id": "pouvoir-d-achat",
+    "resume": "Moins taxer l'électricité, élargir et augmenter le chèque énergie, et faciliter l'accès à une voiture électrique.",
+    "detail": "Le contre-budget y consacre 7 milliards d'euros en 2027, financés par des recettes sur le patrimoine et les hauts revenus.",
+    "citation": "une électricité moins taxée, un chèque énergie plus large et plus élevé",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+        "titre": "Équinoxe - Contre-budget 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-18"
+      }
+    ]
+  },
+  {
+    "id": "batho-sante",
+    "candidat_id": "delphine-batho",
+    "theme_id": "sante",
+    "resume": "Encadrer l'installation des médecins, créer des centres de santé et sortir des pesticides en cinq ans.",
+    "detail": "Les autorisations des pesticides cancérigènes ou perturbateurs endocriniens seraient retirées immédiatement. À la fin du quinquennat, les aides agricoles seraient réservées au bio et à l'agroécologie. Le Nutri-Score deviendrait obligatoire et la publicité pour les produits nocifs serait interdite.",
+    "citation": "Une proposition de loi détaillée est prête, pour réguler l’installation des médecins et créer des centres de santé",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.delphinebatho.fr/priorites/la-pleine-sante/",
+        "titre": "La pleine santé : santé environnementale | Delphine Batho",
+        "type": "programme-officiel",
+        "date": "2026-10-08"
+      }
+    ]
+  },
+  {
+    "id": "batho-institutions",
+    "candidat_id": "delphine-batho",
+    "theme_id": "institutions",
+    "resume": "Réduire le pouvoir du président, donner plus de moyens aux collectivités et faire voter une loi séparant les lobbies de l'État.",
+    "detail": "L'État se concentrerait sur la défense, la sécurité et les grands services publics. Les territoires recevraient des ressources autonomes pour s'adapter au changement climatique. Des états généraux seraient organisés pour les outre-mer.",
+    "citation": "Le Parlement sera saisi d’une loi de séparation des lobbies et de l’État",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.delphinebatho.fr/priorites/la-republique-terrestre/",
+        "titre": "République terrestre et écologie | Delphine Batho 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-02"
+      }
+    ]
+  },
+  {
+    "id": "batho-securite",
+    "candidat_id": "delphine-batho",
+    "theme_id": "securite",
+    "resume": "Créer un ministère de la sécurité civile et fixer le budget des pompiers sur plusieurs années.",
+    "detail": "La mesure vise la protection de la population face aux événements extrêmes. Elle s'accompagnerait d'une meilleure reconnaissance du volontariat et du bénévolat.",
+    "citation": "Je donnerai aux pompiers la loi de programmation budgétaire qu’ils réclament",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://www.delphinebatho.fr/priorites/la-securite-climatique-et-la-paix/",
+        "titre": "Sécurité climatique : transition énergétique et paix | Delphine Batho",
+        "type": "programme-officiel",
+        "date": "2026-10-08"
+      }
+    ]
+  },
+  {
+    "id": "egger-institutions",
+    "candidat_id": "clara-egger",
+    "theme_id": "institutions",
+    "resume": "Permettre aux citoyens de modifier la Constitution par référendum, à partir de 700 000 signatures réunies en 18 mois.",
+    "detail": "C'est la « promesse numéro un » du programme : une révision de l'article 89, soumise à référendum dans la semaine suivant la nomination du Premier ministre. Toute révision de la Constitution passerait aussi par un vote des citoyens. Le reste du programme se limite aux pouvoirs du président.",
+    "citation": "un seuil de signatures de 700 000 citoyens en 18 mois",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "egger-fiscalite",
+    "candidat_id": "clara-egger",
+    "theme_id": "fiscalite",
+    "resume": "Soumettre chaque année le budget à référendum et interdire tout déficit sans l'accord des électeurs.",
+    "detail": "Le Parlement adopterait le budget avant la fin novembre et les électeurs voteraient à la mi-décembre. En cas de rejet, les dépenses de fonctionnement de l'année précédente seraient reconduites jusqu'à un nouveau vote.",
+    "citation": "la loi de finances adoptée par le Parlement sera soumise à référendum",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "egger-retraites",
+    "candidat_id": "clara-egger",
+    "theme_id": "retraites",
+    "resume": "Soumettre à référendum les principales réformes des retraites et publier un état des lieux des régimes spéciaux.",
+    "detail": "Le programme ne propose ni âge de départ ni durée de cotisation : la décision reviendrait aux citoyens. L'enquête porterait en particulier sur les hauts fonctionnaires et les responsables politiques.",
+    "citation": "les principales réformes soient systématiquement expliquées et soumises à référendum",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "egger-europe",
+    "candidat_id": "clara-egger",
+    "theme_id": "europe",
+    "resume": "Laisser les citoyens décider des engagements européens de la France, y compris d'une éventuelle sortie de l'Union.",
+    "detail": "Le programme salue la coopération européenne mais regrette qu'elle se soit faite « sans les Français ». En l'absence de vote contraire, la présidente défendrait une Union où les peuples choisissent eux-mêmes leurs coopérations.",
+    "citation": "si les Français décident que la France doit quitter l’Union européenne, ce qui est leur droit, le président respectera leur volonté",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "egger-immigration",
+    "candidat_id": "clara-egger",
+    "theme_id": "immigration",
+    "resume": "Dresser un bilan de trente ans de politique migratoire et soumettre les grandes décisions à référendum si assez de citoyens le demandent.",
+    "detail": "Le bilan serait réalisé la première année. Le programme demande que les personnes installées régulièrement soient bien accueillies, et que la France définisse ses priorités sur l'asile dans le respect de ses engagements internationaux.",
+    "citation": "seront soumises à référendum si suffisamment de Français le demandent",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "egger-ecologie",
+    "candidat_id": "clara-egger",
+    "theme_id": "ecologie",
+    "resume": "Soumettre à référendum les grandes politiques environnementales et la place du nucléaire.",
+    "detail": "La présidente ne prendrait pas position sur le nucléaire : le gouvernement proposerait un projet de loi, tranché par les électeurs. Le programme s'inscrit dans le respect des accords de Paris et demande un bilan des politiques actuelles.",
+    "citation": "Les principales politiques environnementales du gouvernement et du Parlement",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "egger-defense",
+    "candidat_id": "clara-egger",
+    "theme_id": "defense",
+    "resume": "Rendre transparentes les décisions de défense et permettre aux citoyens de remettre en cause une intervention armée par un vote.",
+    "detail": "La transparence s'appliquerait dans la limite des intérêts stratégiques du pays. Aucun traité engageant durablement la France ne serait ratifié sans l'accord des citoyens, et les traités en vigueur seraient respectés.",
+    "citation": "pourront être remises en cause par un vote populaire",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "egger-education",
+    "candidat_id": "clara-egger",
+    "theme_id": "education",
+    "resume": "Mieux mesurer et publier les résultats des politiques d'éducation.",
+    "detail": "Le programme rappelle que l'éducation relève du gouvernement et du Parlement. La présidente demanderait des données fiables et comparables avec l'étranger, et consulterait les élus locaux sur le partage des responsabilités.",
+    "citation": "améliorer les instruments d’évaluation des politiques d’éducation",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
+      }
+    ]
+  },
+  {
+    "id": "egger-sante",
+    "candidat_id": "clara-egger",
+    "theme_id": "sante",
+    "resume": "Publier un bilan régulier du système de santé et soumettre à référendum les décisions les plus importantes.",
+    "detail": "Le bilan porterait sur l'accès aux soins, la prévention, les délais et la répartition des soignants. En cas de crise, les décisions sanitaires devraient être expliquées publiquement et réévaluées.",
+    "citation": "Les décisions les plus importantes, notamment l’investissement sur les systèmes de santé, seront soumises à référendum",
+    "nature": "programme_officiel",
+    "indicateurs": [],
+    "derniere_verification": "2026-12-29",
+    "programme_anterieur": null,
+    "sources": [
+      {
+        "url": "https://solutiondemocratique.fr/wp-content/uploads/2026/11/Programme-de-Solution-Democratique-a-lelection-presidentielle-2027.pdf",
+        "titre": "Programme de Solution Démocratique à l'élection présidentielle 2027",
+        "type": "programme-officiel",
+        "date": "2026-11-04"
       }
     ]
   }

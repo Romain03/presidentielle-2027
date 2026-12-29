@@ -38,6 +38,10 @@
     "precisions": [],
     "liens_officiels": [
       {
+        "libelle": "Site de campagne",
+        "url": "https://nathalie-arthaud.info/"
+      },
+      {
         "libelle": "Site de la candidate",
         "url": "https://www.nathalie-arthaud.info/"
       }
@@ -861,6 +865,10 @@
     "soutiens": [],
     "precisions": [],
     "liens_officiels": [
+      {
+        "libelle": "Site de campagne",
+        "url": "https://www.delphinebatho.fr/"
+      },
       {
         "libelle": "Site de Génération Écologie",
         "url": "https://www.generationecologie.fr/"
@@ -4018,8 +4026,8 @@
     "nom": "Le Maire",
     "prenom": "Bruno",
     "parti_id": "renaissance",
-    "statut": "pressenti",
-    "statut_date": null,
+    "statut": "retire",
+    "statut_date": "2026-12-01",
     "parcours": [
       {
         "debut": 2025,
@@ -4114,9 +4122,19 @@
       }
     ],
     "soutiens": [],
-    "precisions": [],
+    "precisions": [
+      {
+        "libelle": "Il annonce le 1er décembre 2026 sur LCI qu'il n'est pas candidat, et le confirme au Figaro le 21 décembre. Il avait présenté un projet en novembre sans jamais se déclarer.",
+        "source": {
+          "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html",
+          "titre": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
+          "type": "article-de-presse",
+          "date": "2026-12-22"
+        }
+      }
+    ],
     "liens_officiels": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "photo": {
       "fichier": "bruno-le-maire.webp",
       "auteur": "Belgian Presidency of the Council of the EU 2024 from Belgium",
@@ -4208,10 +4226,16 @@
     },
     "statut_sources": [
       {
-        "url": "https://fr.wikipedia.org/wiki/Candidatures_%C3%A0_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
-        "titre": "Candidatures à l'élection présidentielle française de 2027",
-        "type": "encyclopedie",
-        "date": "2026-10-04"
+        "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-le-maire-annonce-quil-ne-sera-pas-candidat-a-lelection-et-blame-la-droite-qui-va-dans-le-mur-en-klaxonnant-408baefa-ed5e-11f1-abac-4b71c6510ef6",
+        "titre": "Présidentielle 2027 : Bruno Le Maire annonce qu’il ne sera pas candidat à l’élection et blâme la droite qui va « dans le mur en klaxonnant »",
+        "type": "article-de-presse",
+        "date": "2026-12-01"
+      },
+      {
+        "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html",
+        "titre": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
+        "type": "article-de-presse",
+        "date": "2026-12-22"
       }
     ]
   },

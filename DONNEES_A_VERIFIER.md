@@ -30,7 +30,9 @@ partis, 44 candidats, 75 propositions, 16 documents de programme.
   confirme pas.
 - **Jean Lassalle** : candidature confirmée par LCP et franceinfo, mais **jour de
   la déclaration inconnu** : `statut_date` reste nul.
-- **Xavier Bertrand** et **Bruno Le Maire** : à surveiller, rien de formel relevé.
+- **Xavier Bertrand** : il dit qu'il sera candidat, sans déclaration formelle. Les
+  pages « programme » de nousfrance.fr datent de 2021 à 2024 : **ne pas les
+  reprendre**. Son programme 2027 est annoncé comme prêt (L'Opinion, 10 décembre).
 - **Marine Le Pen** : son programme 2027 n'est pas publié. Ses positions viennent
   de la presse. Le moratoire éolien et la fin des subventions viennent du
   « contre-budget » qu'elle a présenté. Sa position sur les nouveaux réacteurs

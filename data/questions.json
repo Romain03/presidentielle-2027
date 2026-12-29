@@ -30,12 +30,12 @@
       {
         "candidat_id": "marine-le-pen",
         "avis": "favorable",
-        "extrait": "le retour à un âge légal à 62 ans",
+        "extrait": "Elle propose de ramener l'âge de départ à 62 voire 60 ans",
         "source": {
-          "url": "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751",
-          "titre": "Présidentielle: que proposent les candidats à l'Élysée sur les retraites?",
+          "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/la-reforme-des-retraites-de-marine-le-pen-decryptee-un-depart-a-60-ans-mais-a-quelles-conditions-et-a-quel-prix_8266760.html",
+          "titre": "La réforme des retraites de Marine Le Pen décryptée : un départ à 60 ans mais à quelles conditions et à quel prix ?",
           "type": "article-de-presse",
-          "date": "2026-09-16"
+          "date": "2026-11-18"
         }
       },
       {
@@ -102,6 +102,17 @@
           "titre": "L'ambition française : le programme | Nouvelle Énergie",
           "type": "programme-officiel",
           "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "antoine-mikolajczak",
+        "avis": "oppose",
+        "extrait": "Un départ libre à partir de 63 ans",
+        "source": {
+          "url": "https://parti-equinoxe.fr/reforme-retraites/",
+          "titre": "Équinoxe - Notre réforme des retraites",
+          "type": "programme-officiel",
+          "date": "2026-12-18"
         }
       }
     ]
@@ -198,6 +209,28 @@
           "titre": "Changement de système, passage à 60 ou à 65 ans, capitalisation... Que proposent les principaux candidats à l'élection présidentielle pour les retraites ?",
           "type": "article-de-presse",
           "date": "2026-09-30"
+        }
+      },
+      {
+        "candidat_id": "marine-le-pen",
+        "avis": "favorable",
+        "extrait": "Marine Le Pen introduit de la capitalisation. Elle en fait un pilier obligatoire",
+        "source": {
+          "url": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/la-reforme-des-retraites-de-marine-le-pen-decryptee-un-depart-a-60-ans-mais-a-quelles-conditions-et-a-quel-prix_8266760.html",
+          "titre": "La réforme des retraites de Marine Le Pen décryptée : un départ à 60 ans mais à quelles conditions et à quel prix ?",
+          "type": "article-de-presse",
+          "date": "2026-11-18"
+        }
+      },
+      {
+        "candidat_id": "antoine-mikolajczak",
+        "avis": "nuance",
+        "extrait": "Ce fonds ne transforme pas le système en régime par capitalisation",
+        "source": {
+          "url": "https://parti-equinoxe.fr/reforme-retraites/",
+          "titre": "Équinoxe - Notre réforme des retraites",
+          "type": "programme-officiel",
+          "date": "2026-12-18"
         }
       }
     ]
@@ -525,6 +558,17 @@
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
+      },
+      {
+        "candidat_id": "antoine-mikolajczak",
+        "avis": "favorable",
+        "extrait": "Nous rétablissons un ISF sur le patrimoine non professionnel",
+        "source": {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "titre": "Équinoxe - Contre-budget 2027",
+          "type": "programme-officiel",
+          "date": "2026-11-18"
+        }
       }
     ]
   },
@@ -640,6 +684,28 @@
         "source": {
           "url": "https://www.debout-la-france.fr/projet/economie-travail/",
           "titre": "Économie et finances - Debout La France",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "antoine-mikolajczak",
+        "avis": "favorable",
+        "extrait": "Taxer les grands héritages",
+        "source": {
+          "url": "https://parti-equinoxe.fr/contre-budget-2027/",
+          "titre": "Équinoxe - Contre-budget 2027",
+          "type": "programme-officiel",
+          "date": "2026-11-18"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "favorable",
+        "extrait": "une réforme de la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d’euros",
+        "source": {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "titre": "15 mesures pour changer la France",
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
@@ -1630,6 +1696,17 @@
         "source": {
           "url": "https://www.edouardphilippe.fr/programme/logement",
           "titre": "Logement — Le programme — Avec Édouard 2027",
+          "type": "programme-officiel",
+          "date": "2026-12-29"
+        }
+      },
+      {
+        "candidat_id": "natacha-polony",
+        "avis": "favorable",
+        "extrait": "Encadrer les loyers, et geler les loyers plafonnés cinq ans",
+        "source": {
+          "url": "https://www.npolony.fr/projet/mesures",
+          "titre": "15 mesures pour changer la France",
           "type": "programme-officiel",
           "date": "2026-12-29"
         }
