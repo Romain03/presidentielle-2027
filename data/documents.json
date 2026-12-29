@@ -435,6 +435,23 @@
     "derniere_verification": "2026-12-29"
   },
   {
+    "id": "villepin-vingt-propositions",
+    "candidat_id": "dominique-de-villepin",
+    "titre": "Le calendrier du projet en 20 propositions",
+    "nature": "programme",
+    "format": "page",
+    "publie_par": "candidat",
+    "editeur": "La France humaniste",
+    "url": "https://lafrancehumaniste.fr/programme/mesures.html",
+    "page_source": null,
+    "pages": null,
+    "poids_ko": null,
+    "date_document": null,
+    "origine_date": null,
+    "themes": [],
+    "derniere_verification": "2026-12-29"
+  },
+  {
     "id": "roussel-propositions",
     "candidat_id": "fabien-roussel",
     "titre": "Nos propositions",

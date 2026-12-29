@@ -1,6 +1,17 @@
 [
   {
     "date": "2026-12-29",
+    "resume": "40 positions ajoutées ou mises à jour · 11 documents de programme ajoutés · 1 candidature modifiée — réforme des retraites de Marine Le Pen, septennat de David Lisnard, votations d'Édouard Philippe ; Bruno Le Maire ne concourt plus",
+    "fichiers": [
+      "candidats.json",
+      "documents.json",
+      "propositions.json",
+      "questions.json"
+    ],
+    "commit": "47ea8c602f"
+  },
+  {
+    "date": "2026-12-29",
     "resume": "89 propositions ajoutées · 5 candidatures ajoutées · 2 partis ajoutés · 5 documents de programme ajoutés — entrée de Teddy Riner, Augustin Billetdoux, Joël Chevé, Christian Collovati et Erwan Rohou ; Dominique de Villepin et Jean Lassalle passent à « Candidature déclarée »",
     "fichiers": [
       "candidats.json",

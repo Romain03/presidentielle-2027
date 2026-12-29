@@ -71,7 +71,7 @@
     "citation": "Je veux changer la Constitution pour redonner la parole au peuple",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
       {
@@ -92,14 +92,20 @@
     "id": "retailleau-institutions",
     "candidat_id": "bruno-retailleau",
     "theme_id": "institutions",
-    "resume": "Révision de la Constitution pour élargir le recours au référendum, présentée comme un moyen de redonner le pouvoir aux Français.",
-    "detail": "Au lendemain de sa désignation par les adhérents des Républicains, le candidat s'engage, s'il accède à l'Élysée, à réviser la Constitution pour « redonner le pouvoir aux Français, par le biais du référendum ». Il défend dans le même temps un État « fort mais pas obèse ».",
+    "resume": "Réviser la Constitution dès 2027 pour ouvrir le référendum à toutes les lois et permettre de passer outre une censure du Conseil constitutionnel.",
+    "detail": "Le texte serait soumis à référendum à la rentrée 2027. Après une censure, le président pourrait redonner la parole aux Français ou au Congrès. Le référendum d'initiative partagée demanderait environ 2,5 millions de signatures, contre près de 5 millions. Le droit français primerait dans certains cas sur le droit européen.",
     "citation": "réviser la Constitution pour redonner le pouvoir aux Français, par le biais du référendum",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+        "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
+        "type": "article-de-presse",
+        "date": "2026-09-03"
+      },
       {
         "url": "https://www.europe1.fr/politique/presidentielle-bruno-retailleau-presente-sa-fiche-de-route-pour-2027-926683",
         "titre": "Présidentielle : Bruno Retailleau présente sa fiche de route pour 2027",
@@ -112,14 +118,20 @@
     "id": "retailleau-securite",
     "candidat_id": "bruno-retailleau",
     "theme_id": "securite",
-    "resume": "État d'urgence pour les quartiers gangrenés par le narcotrafic, annoncé parmi les grandes lignes de son programme.",
-    "detail": "En officialisant sa candidature dans un entretien au Figaro, le candidat cite parmi les grandes lignes de son projet un état d'urgence pour les quartiers gangrenés par le narcotrafic, aux côtés d'un référendum sur l'immigration, d'une réforme des retraites et d'une suppression de normes pour les entreprises.",
+    "resume": "Inscrire dans la Constitution des peines minimales pour certains crimes et délits graves, et déclarer un état d'urgence contre le narcotrafic dans certains quartiers.",
+    "detail": "Une « Charte de l'ordre républicain » prévoirait aussi la rétention de sûreté, après leur peine, de personnes jugées dangereuses, et plus de sécurité dans les prisons.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-bruno-retailleau-veut-renverser-la-table-avec-une-profonde-reforme-constitutionnelle",
+        "titre": "Présidentielle 2027 : Bruno Retailleau veut « renverser la table » avec une profonde réforme constitutionnelle",
+        "type": "article-de-presse",
+        "date": "2026-09-03"
+      },
       {
         "url": "https://www.europe1.fr/politique/je-trace-ma-route-candidat-a-la-presidentielle-2027-bruno-retailleau-devoile-les-grandes-lignes-de-son-programme-895492",
         "titre": "« Je trace ma route » : candidat à la présidentielle 2027, Bruno Retailleau dévoile les grandes lignes de son programme",
@@ -1561,14 +1573,20 @@
     "id": "philippe-institutions",
     "candidat_id": "edouard-philippe",
     "theme_id": "institutions",
-    "resume": "Le recours au référendum n'est pas écarté : « S'il faut modifier la Constitution, le peuple peut [le faire] », mais ce n'est pas la voie privilégiée pour réduire l'immigration légale.",
-    "detail": "Interrogé sur l'immigration, le candidat n'écarte pas totalement le recours au référendum : « S'il faut modifier la Constitution, le peuple peut [le faire]. » Il place toutefois cette option en réserve plutôt qu'au cœur de sa campagne : son objectif de « diviser par deux l'immigration légale », tout en conservant une « immigration de travail », passerait d'abord par le regroupement familial, sans nécessairement exiger une révision constitutionnelle.",
-    "citation": "S'il faut modifier la Constitution, le peuple peut [le faire]",
+    "resume": "Créer des votations annuelles, sur le modèle suisse, pour consulter les Français sur les grandes orientations.",
+    "detail": "Un nouvel article 11 bis de la Constitution le permettrait. Le Parlement devrait ensuite tenir compte du résultat pour voter les lois. Le candidat n'écarte pas non plus le référendum pour modifier la Constitution.",
+    "citation": "un article 11bis [de la Constitution] qui permet aux Français de s'exprimer à intervalles réguliers par votation",
     "nature": "declaration_publique",
     "indicateurs": [],
-    "derniere_verification": "2026-10-09",
+    "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+        "titre": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
+        "type": "article-de-presse",
+        "date": "2026-12-11"
+      },
       {
         "url": "https://www.franceinfo.fr/politique/edouard-philippe/immigration-retraites-allocations-familiales-parcoursup-ce-qu-il-faut-retenir-de-l-interview-d-edouard-philippe-dans-l-emission-l-heure-de-verite_8228416.html",
         "titre": "Immigration, allocations familiales, Parcoursup... Ce qu'il faut retenir de l'interview d'Édouard Philippe dans l'émission « L'Heure de vérité » sur France 2",
@@ -2838,7 +2856,7 @@
     "candidat_id": "dominique-de-villepin",
     "theme_id": "education",
     "resume": "Garantir le budget de l'éducation et revaloriser les métiers pédagogiques d'au moins 10 %.",
-    "detail": "Le budget serait maintenu malgré la baisse du nombre d'élèves, ce qui augmenterait la dépense par élève d'environ 20 % en dix ans. Parcoursup deviendrait un outil d'aide pour les conseillers d'orientation.",
+    "detail": "Le budget serait maintenu malgré la baisse du nombre d'élèves, ce qui augmenterait la dépense par élève d'environ 20 % en dix ans. Parcoursup deviendrait un outil d'aide pour les conseillers d'orientation. Les 18-25 ans qui ont un projet d'études, professionnel ou d'entreprise recevraient une avance de 400 euros par mois pendant un à deux ans.",
     "citation": "sanctuariser le budget de l’éducation",
     "nature": "programme_officiel",
     "indicateurs": [],
@@ -2850,6 +2868,12 @@
         "titre": "Deuxième fondation de l’avenir — Projet France 2027",
         "type": "programme-officiel",
         "date": "2026-12-29"
+      },
+      {
+        "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+        "titre": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+        "type": "article-de-presse",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -3209,8 +3233,8 @@
     "id": "lisnard-sante",
     "candidat_id": "david-lisnard",
     "theme_id": "sante",
-    "resume": "Supprimer les agences régionales de santé, garder la liberté d'installation et mieux rembourser dans les zones sans médecins.",
-    "detail": "Le programme veut doubler le nombre d'étudiants en médecine d'ici 2030, redonner aux maires la présidence des hôpitaux et ouvrir l'accès direct aux infirmiers, kinésithérapeutes et pharmaciens. La Sécurité sociale rembourserait mieux les actes dans les zones peu dotées.",
+    "resume": "Mettre l'assurance maladie en concurrence, supprimer les agences régionales de santé et garder la liberté d'installation des médecins.",
+    "detail": "Chacun choisirait son organisme, qui ne pourrait pas refuser de rembourser un panier de soins obligatoire, sur le modèle des Pays-Bas. Le programme veut doubler le nombre d'étudiants en médecine d'ici 2030, redonner aux maires la présidence des hôpitaux et ouvrir l'accès direct aux infirmiers, kinésithérapeutes et pharmaciens. La Sécurité sociale rembourserait mieux les actes dans les zones peu dotées.",
     "citation": "supprimer les ARS, transférer les responsabilités aux préfets et aux élus",
     "nature": "programme_officiel",
     "indicateurs": [],
@@ -3228,6 +3252,12 @@
         "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
         "type": "article-de-presse",
         "date": "2026-12-14"
+      },
+      {
+        "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
+        "titre": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?",
+        "type": "article-de-presse",
+        "date": "2026-12-10"
       }
     ]
   },
@@ -3359,14 +3389,20 @@
     "id": "lisnard-institutions",
     "candidat_id": "david-lisnard",
     "theme_id": "institutions",
-    "resume": "Élargir le référendum à l'immigration ou à la justice des mineurs et l'ouvrir plus facilement aux citoyens.",
-    "detail": "Le seuil du référendum d'initiative partagée serait abaissé. Le principe de subsidiarité, qui consiste à décider au niveau le plus proche, entrerait dans la Constitution. La volonté populaire primerait sur les arrêts de la Cour européenne des droits de l'homme.",
-    "citation": null,
+    "resume": "Revenir au septennat, renouvelable une fois, et élargir le référendum, y compris à la demande des citoyens.",
+    "detail": "Le candidat gouvernerait « largement » par ordonnances dès l'été 2027. Le référendum pourrait porter sur l'immigration ou la justice des mineurs, et le seuil du référendum d'initiative partagée serait abaissé. Il veut aussi interdire le Syndicat de la magistrature.",
+    "citation": "Je rétablirai le septennat, renouvelable une fois",
     "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
+        "titre": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",
+        "type": "article-de-presse",
+        "date": "2026-12-28"
+      },
       {
         "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
         "titre": "Présidentielle 2027: que propose le candidat David Lisnard?",
@@ -3406,13 +3442,19 @@
     "candidat_id": "david-lisnard",
     "theme_id": "logement",
     "resume": "Refuser l'encadrement des loyers et lever les interdictions de louer liées à la performance énergétique.",
-    "detail": "Le candidat veut remplacer les quotas globaux de logements sociaux par des objectifs sur les constructions neuves, supprimer l'impôt sur la fortune immobilière et accélérer l'expulsion des squatteurs.",
+    "detail": "Le candidat veut remplacer les quotas globaux de logements sociaux par des objectifs sur les constructions neuves, supprimer l'impôt sur la fortune immobilière et accélérer l'expulsion des squatteurs. Il retirerait leur logement social aux familles qui hébergent un délinquant.",
     "citation": null,
     "nature": "declaration_publique",
     "indicateurs": [],
     "derniere_verification": "2026-12-29",
     "programme_anterieur": null,
     "sources": [
+      {
+        "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+        "titre": "Présidentielle 2027 : David Lisnard confirme qu’il veut expulser des HLM les familles de « délinquants »",
+        "type": "article-de-presse",
+        "date": "2026-12-24"
+      },
       {
         "url": "https://www.cnews.fr/france/2026-12-13/presidentielle-2027-que-proposent-les-principaux-candidats-sur-le-logement",
         "titre": "Présidentielle 2027 : que proposent les principaux candidats sur le logement ?",
