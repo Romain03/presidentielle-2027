@@ -63,7 +63,7 @@ export default async function PageFamille({ params }: { params: Promise<{ slug: 
           {f.nombrePropositions}{' '}
           {pluriel(f.nombrePropositions, 'proposition sourcée', 'propositions sourcées')}
         </p>
-        <p className="max-w-2xl rounded-xl border border-amber-700/20 bg-amber-50/70 p-4 text-sm leading-relaxed text-stone-700 dark:border-amber-500/20 dark:bg-amber-950/20 dark:text-stone-300">
+        <p className="max-w-2xl note text-sm leading-relaxed text-stone-700 dark:text-stone-300">
           Cette page dit <strong className="font-semibold">qui compose cette famille et ce que ses
           candidats ont déclaré</strong>. Elle ne dit pas ce que la famille « pense » :
           l’appartenance n’implique aucun accord entre ses membres. Le regroupement est une

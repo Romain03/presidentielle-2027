@@ -62,7 +62,7 @@ export default function BadgeNature({ proposition }: { proposition: Proposition 
       {/* Une mesure reprise d'un scrutin antérieur n'engage pas de la même
           façon : le dire dans le détail replié ne suffisait pas. */}
       {proposition.programme_anterieur !== null && (
-        <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-800/30 bg-amber-50 px-2.5 py-0.5 text-xs font-medium text-amber-900 dark:border-amber-400/30 dark:bg-amber-950/40 dark:text-amber-100">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-stone-900/30 bg-creme-ombre px-2.5 py-0.5 text-xs font-medium text-stone-800 dark:border-white/30 dark:bg-nuit dark:text-stone-200">
           <span aria-hidden="true" className="text-[0.75em]">
             ↺
           </span>

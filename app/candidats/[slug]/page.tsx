@@ -22,7 +22,9 @@ import {
   propositionsDuCandidat,
   themes,
 } from '@/lib/data';
-import { formaterDate, nomComplet, elider } from '@/lib/format';
+import { questionsActives } from '@/lib/test';
+import { LIBELLES_AVIS } from '@/lib/schemas';
+import { formaterDate, nomComplet, elider, pluriel } from '@/lib/format';
 
 export function generateStaticParams() {
   return candidats.map((c) => ({ slug: c.id }));
@@ -50,8 +52,19 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
   const parti = getParti(candidat.parti_id);
   const couverts = themes.filter((t) => propositionsDuCandidat(candidat.id, t.id).length > 0);
   const docs = documentsDuCandidat(candidat.id);
+  // La fiche et ses positions sont relevées séparément : la plus récente fait foi.
+  const releve = [candidat, ...propositionsDuCandidat(candidat.id)]
+    .map((e) => e.derniere_verification)
+    .sort()
+    .at(-1)!;
   const muets = themes.filter(
     (theme) => propositionsDuCandidat(candidat.id, theme.id).length === 0,
+  );
+
+  const avis = questionsActives().flatMap(({ question, positions }) =>
+    positions
+      .filter((p) => p.candidat_id === candidat.id)
+      .map((position) => ({ question, position })),
   );
 
   return (
@@ -64,15 +77,10 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
             chemin={`/candidats/${candidat.id}/`}
           />
         </div>
-        <DerniereMiseAJour date={candidat.derniere_verification} />
+        <DerniereMiseAJour date={releve} />
 
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-6">
-          <span
-            className="block w-fit shrink-0 rounded-full p-1"
-            style={parti ? { boxShadow: `inset 0 0 0 3px ${parti.couleur}` } : undefined}
-          >
-            <PortraitCandidat candidat={candidat} taille={112} prioritaire />
-          </span>
+          <PortraitCandidat candidat={candidat} taille={112} prioritaire />
           <div className="min-w-0 space-y-2">
             <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">
               {nomComplet(candidat)}
@@ -129,13 +137,41 @@ export default async function PageCandidat({ params }: { params: Promise<{ slug:
         </section>
       )}
 
+      {avis.length > 0 && (
+        <section aria-labelledby="avis" className="space-y-3">
+          <h2 id="avis" className="text-lg font-semibold">
+            Pour ou contre
+          </h2>
+          <dl className="grid gap-x-8 md:grid-cols-2">
+            {avis.map(({ question, position }) => (
+              <div
+                key={question.id}
+                className="flex items-baseline justify-between gap-4 border-b border-stone-900/10 py-2.5 text-sm dark:border-white/15"
+              >
+                <dt>
+                  <Link
+                    href={`/pour-ou-contre/${question.id}/`}
+                    className="underline-offset-2 hover:underline"
+                  >
+                    {question.intitule}
+                  </Link>
+                </dt>
+                <dd className="shrink-0 font-semibold">
+                  {position.avis === 'nuance' ? 'Entre les deux' : LIBELLES_AVIS[position.avis]}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
+
       <section aria-labelledby="positions" className="space-y-4">
         <h2 id="positions" className="text-lg font-semibold">
           Positions par thème
         </h2>
         <p className="text-sm text-stone-600 dark:text-stone-400">
-          {couverts.length} des {themes.length} thèmes suivis portent une position relevée. Les
-          autres sont listés à la fin : une case vide est une lacune de ce site, pas un silence du
+          {couverts.length} {pluriel(couverts.length, 'thème renseigné', 'thèmes renseignés')} sur{' '}
+          {themes.length}. Un thème absent est une lacune de nos relevés, pas un silence du
           candidat.
         </p>
 

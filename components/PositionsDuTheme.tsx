@@ -116,8 +116,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
               >
                 <th scope="row" className="block p-3 pb-1.5 text-left align-top font-normal sm:table-cell sm:pb-3">
                   <span
-                    className="flex items-center gap-2.5 border-l-[3px] pl-2"
-                    style={{ borderLeftColor: candidat.parti?.couleur ?? 'transparent' }}
+                    className="flex items-center gap-2.5"
                   >
                     <PortraitCandidat candidat={candidat} taille={32} />
                     <span className="min-w-0">
@@ -171,7 +170,7 @@ export default function PositionsDuTheme({ lignes }: { lignes: LigneTheme[] }) {
                   }
                 >
                   {propositions.length === 0 ? (
-                    <span aria-hidden="true" className="text-stone-400">
+                    <span aria-hidden="true" className="text-stone-600 dark:text-stone-400">
                       -
                     </span>
                   ) : (

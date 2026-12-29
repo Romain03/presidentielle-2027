@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import LienRetour from '@/components/LienRetour';
 import DerniereMiseAJour from '@/components/DerniereMiseAJour';
@@ -6,6 +7,7 @@ import PositionsDuTheme, { type LigneTheme } from '@/components/PositionsDuTheme
 import { candidats, derniereMiseAJour, getTheme, propositionsDuCandidat, themes } from '@/lib/data';
 import { pluriel } from '@/lib/format';
 import { enLice } from '@/lib/schemas';
+import { questionsActives } from '@/lib/test';
 import { resumeDuCandidat } from '@/lib/vues';
 
 export function generateStaticParams() {
@@ -68,7 +70,7 @@ export default async function PageTheme({ params }: { params: Promise<{ slug: st
           lui-même, et pas seulement dans la méthodologie.
         */}
         {releves < SEUIL_COLLECTE && (
-          <p className="max-w-2xl rounded-xl border border-amber-700/20 bg-amber-50/70 p-4 text-sm leading-relaxed text-stone-700 dark:border-amber-500/20 dark:bg-amber-950/20 dark:text-stone-300">
+          <p className="max-w-2xl note text-sm leading-relaxed text-stone-700 dark:text-stone-300">
             <strong className="font-semibold">Collecte en cours sur ce thème.</strong>{' '}
             {relevesEnLice === 0
               ? 'Aucune position n’y a été relevée chez les candidatures encore en course.'
@@ -83,11 +85,27 @@ export default async function PageTheme({ params }: { params: Promise<{ slug: st
                 )}{' '}
               </>
             )}
-            Les propositions du site proviennent d’articles de presse, et ce sujet y est peu
-            traité : l’absence mesure la couverture de ces articles, pas le silence des candidats.
+            L’absence mesure nos relevés, pas le silence des candidats.
           </p>
         )}
       </header>
+
+      {questionsActives().some((q) => q.question.theme_id === theme.id) && (
+        <nav aria-label="Pour ou contre sur ce thème" className="space-y-2">
+          <h2 className="text-lg font-semibold">Pour ou contre</h2>
+          <ul>
+            {questionsActives()
+              .filter((q) => q.question.theme_id === theme.id)
+              .map(({ question }) => (
+                <li key={question.id}>
+                  <Link href={`/pour-ou-contre/${question.id}/`} className="lien inline-block py-1">
+                    {question.intitule}
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </nav>
+      )}
 
       <PositionsDuTheme lignes={lignes} />
     </article>

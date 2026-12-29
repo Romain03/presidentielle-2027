@@ -10,7 +10,7 @@ const STYLES: Record<Statut, { glyphe: string; classes: string }> = {
   investi: {
     glyphe: '◆',
     classes:
-      'bg-emerald-50 text-emerald-900 ring-emerald-800/20 dark:bg-emerald-950/40 dark:text-emerald-100 dark:ring-emerald-400/25',
+      'bg-stone-800 text-stone-50 ring-stone-800 dark:bg-stone-200 dark:text-stone-900 dark:ring-stone-200',
   },
   declare: {
     glyphe: '●',
@@ -20,7 +20,7 @@ const STYLES: Record<Statut, { glyphe: string; classes: string }> = {
   pressenti: {
     glyphe: '○',
     classes:
-      'bg-amber-50 text-amber-900 ring-amber-800/20 dark:bg-amber-950/30 dark:text-amber-100 dark:ring-amber-400/25',
+      'bg-transparent text-stone-700 ring-stone-900/30 dark:text-stone-300 dark:ring-white/30',
   },
   retire: {
     glyphe: '✕',

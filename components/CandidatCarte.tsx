@@ -14,13 +14,6 @@ export default function CandidatCarte({ candidat }: { candidat: CandidatResume }
         href={`/candidats/${candidat.id}/`}
         className="carte carte-interactive relative flex h-full flex-col gap-3.5 overflow-hidden p-5"
       >
-        {/* Filet de couleur du parti : repère visuel, jamais porteur unique d'information. */}
-        <span
-          aria-hidden="true"
-          className="absolute inset-y-0 left-0 w-1"
-          style={{ backgroundColor: parti?.couleur ?? 'transparent' }}
-        />
-
         <div className="flex items-start gap-3.5">
           <PortraitCandidat candidat={candidat} taille={48} />
           <span className="min-w-0">

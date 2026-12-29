@@ -24,7 +24,7 @@ const REPERES: Record<StatutLigne, { glyphe: string; libelle: string; classes: s
   comparable: {
     glyphe: '⇄',
     libelle: 'Comparable : un chiffre commun est aligné ci-dessous',
-    classes: 'text-amber-900 dark:text-amber-200',
+    classes: 'text-stone-900 dark:text-stone-100',
   },
   juxtaposee: {
     glyphe: '≠',
@@ -103,11 +103,6 @@ export default function ComparateurInteractif({
             <span
               key={candidat.id}
               className="inline-flex items-center gap-2 rounded-full bg-stone-100 py-1 pl-2.5 pr-1.5 text-sm dark:bg-stone-800"
-              style={
-                candidat.parti
-                  ? { boxShadow: `inset 3px 0 0 0 ${candidat.parti.couleur}` }
-                  : undefined
-              }
             >
               {nomComplet(candidat)}
               <button
@@ -219,8 +214,7 @@ export default function ComparateurInteractif({
                       return (
                         <li
                           key={candidat.id}
-                          className="border-l-[3px] pl-2.5"
-                          style={{ borderLeftColor: candidat.parti?.couleur ?? 'transparent' }}
+                          className="border-l-2 border-stone-900/15 pl-3 dark:border-white/20"
                         >
                           <p className="text-sm font-medium">{nomComplet(candidat)}</p>
                           {propositionsCellule.length === 0 ? (
@@ -247,7 +241,7 @@ export default function ComparateurInteractif({
                           <dt className="text-stone-600 dark:text-stone-400">
                             {indicateur.libelle}
                             {indicateur.divergent && (
-                              <span className="ml-1.5 text-amber-800 dark:text-amber-300">
+                              <span className="ml-1.5 text-stone-900 dark:text-stone-100">
                                 <span aria-hidden="true">⇄</span>
                                 <span className="sr-only">valeurs différentes</span>
                               </span>
@@ -296,10 +290,7 @@ export default function ComparateurInteractif({
                   {selectionnes.map((candidat) => (
                     <th key={candidat.id} scope="col" className="p-3 align-bottom font-semibold">
                       <span
-                        className="block border-l-[3px] pl-2"
-                        style={{
-                          borderLeftColor: candidat.parti?.couleur ?? 'transparent',
-                        }}
+                        className="block"
                       >
                         <Link href={`/candidats/${candidat.id}/`} className="underline-offset-2 hover:underline">
                           {nomComplet(candidat)}
@@ -364,7 +355,7 @@ export default function ComparateurInteractif({
                           >
                             {indicateur.libelle}
                             {indicateur.divergent && (
-                              <span className="ml-1.5 text-amber-800 dark:text-amber-300">
+                              <span className="ml-1.5 text-stone-900 dark:text-stone-100">
                                 <span aria-hidden="true">⇄</span>
                                 <span className="sr-only">valeurs différentes</span>
                               </span>

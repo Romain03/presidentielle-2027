@@ -2,50 +2,67 @@ import Link from 'next/link';
 import { derniereMiseAJour, statistiques } from '@/lib/data';
 import { formaterDate } from '@/lib/format';
 
+const GROUPES = [
+  {
+    titre: 'Explorer',
+    liens: [
+      { href: '/programmes/', libelle: 'Programmes publiés' },
+      { href: '/partis/', libelle: 'Partis' },
+      { href: '/familles/', libelle: 'Familles politiques' },
+    ],
+  },
+  {
+    titre: 'Comprendre le site',
+    liens: [
+      { href: '/methodologie/', libelle: 'Méthodologie et limites' },
+      { href: '/a-propos/', libelle: 'À propos, signaler une erreur' },
+      { href: '/journal/', libelle: 'Journal des données' },
+    ],
+  },
+];
+
 export default function PiedDePage() {
   return (
-    <footer className="zone-sure-bas border-t border-stone-900/8 bg-white dark:border-nuit-bord dark:bg-nuit-clair">
-      <div className="gouttiere mx-auto w-full max-w-6xl space-y-2 py-8 text-sm text-stone-600 dark:text-stone-400">
-        <p>
-          Dernier relevé le {formaterDate(derniereMiseAJour)} · {statistiques.enLice} candidatures
-          engagées, {statistiques.pressentis} pressentis, {statistiques.retires} retraits ·{' '}
-          {statistiques.propositions} propositions sourcées.
-        </p>
-        <p>
-          Chaque information renvoie à sa source. Aucune proposition n’est reformulée en
-          jugement, et les candidats sont présentés par ordre alphabétique.
-        </p>
-        <nav aria-label="Liens de bas de page">
-          <ul className="flex flex-wrap gap-x-5 gap-y-1">
-            <li>
-              <Link href="/methodologie/" className="underline underline-offset-2">
-                Méthodologie et limites
-              </Link>
-            </li>
-            <li>
-              <Link href="/a-propos/" className="underline underline-offset-2">
-                À propos et signaler une erreur
-              </Link>
-            </li>
-            <li>
-              <Link href="/journal/" className="underline underline-offset-2">
-                Journal des données
-              </Link>
-            </li>
-            <li>
-              <a
-                href="https://github.com/Romain03/presidentielle-2027"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline underline-offset-2"
-              >
-                Code et données
-                <span aria-hidden="true"> ↗</span>
-                <span className="sr-only"> (nouvelle fenêtre)</span>
-              </a>
-            </li>
-          </ul>
-        </nav>
+    <footer className="zone-sure-bas mt-8 border-t border-stone-900/10 bg-creme-ombre dark:border-nuit-bord dark:bg-nuit-clair">
+      <div className="gouttiere mx-auto grid w-full max-w-6xl gap-8 py-10 text-sm text-stone-700 sm:grid-cols-[2fr_1fr_1fr] dark:text-stone-300">
+        <div className="max-w-sm space-y-2">
+          <p className="font-serif text-lg font-semibold">Présidentielle 2027</p>
+          <p>
+            Site indépendant, sans publicité. Chaque information renvoie à sa source.
+          </p>
+          <p>
+            {statistiques.propositions} propositions relevées. Mis à jour le{' '}
+            {formaterDate(derniereMiseAJour)}.
+          </p>
+        </div>
+        {GROUPES.map((groupe) => (
+          <nav key={groupe.titre} aria-label={groupe.titre}>
+            <p className="font-semibold">{groupe.titre}</p>
+            <ul className="mt-1">
+              {groupe.liens.map((lien) => (
+                <li key={lien.href}>
+                  <Link href={lien.href} className="lien inline-block py-1.5">
+                    {lien.libelle}
+                  </Link>
+                </li>
+              ))}
+              {groupe.titre === 'Comprendre le site' && (
+                <li>
+                  <a
+                    href="https://github.com/Romain03/presidentielle-2027"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="lien inline-block py-1.5"
+                  >
+                    Code et données
+                    <span aria-hidden="true"> ↗</span>
+                    <span className="sr-only"> (nouvelle fenêtre)</span>
+                  </a>
+                </li>
+              )}
+            </ul>
+          </nav>
+        ))}
       </div>
     </footer>
   );

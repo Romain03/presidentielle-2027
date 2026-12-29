@@ -24,7 +24,7 @@ export default function PageFamilles() {
           plusieurs d’entre eux avancent le même chiffre, il est regroupé sur une seule ligne :
           c’est le moyen le plus direct de voir où une famille converge et où elle se divise.
         </p>
-        <p className="max-w-2xl rounded-xl border border-amber-700/20 bg-amber-50/70 p-4 text-sm leading-relaxed text-stone-700 dark:border-amber-500/20 dark:bg-amber-950/20 dark:text-stone-300">
+        <p className="max-w-2xl note text-sm leading-relaxed text-stone-700 dark:text-stone-300">
           <strong className="font-semibold">Ces regroupements sont une convention de ce site</strong>,
           construite à partir des nuances du ministère de l’Intérieur et expliquée dans la{' '}
           <Link href="/methodologie/" className="lien">
